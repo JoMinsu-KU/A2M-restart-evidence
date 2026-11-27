@@ -61,6 +61,8 @@ The original study scheduled 5,760 main autonomous runs and 7,680 report continu
 
 For the measurements from real equipment, `data/eol_holdout.py` downloads Mendeley Data v2, constructs the acquisition-level holdout and verifies file provenance. Follow the upstream dataset terms. The original split excludes acquisitions identified in the earlier study manifest in the sibling `diecast_twin` directory.
 
+The original public v2 metadata snapshot is included in `data/sources/eol-v2-snapshot.json`. It identifies the contributors, dataset version and CC BY 4.0 license of [Pneumatic Pressure and Electrical Current Time Series in Manufacturing](https://doi.org/10.17632/ypzswhhzh9.2). The fetch command uses this snapshot and obtains the ZIP and file inventory from Mendeley. The build checks the 468 CSVs against the inventory.
+
 ```sh
 python -B data/eol_holdout.py fetch
 python -B data/eol_holdout.py build
