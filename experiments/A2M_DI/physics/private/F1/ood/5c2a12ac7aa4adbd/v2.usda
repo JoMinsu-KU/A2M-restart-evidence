@@ -1,0 +1,58 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+)
+
+def Xform "World"
+{
+    def "Ports"
+    {
+        def Xform "A"
+        {
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "B"
+        {
+            double3 xformOp:translate = (1, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "C"
+        {
+            double3 xformOp:translate = (2, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "Header"
+        {
+            custom rel circuit:children = [
+                </World/Ports/A>,
+                </World/Ports/B>,
+                </World/Ports/C>,
+            ]
+        }
+    }
+
+    def "Instruments"
+    {
+        def Xform "M1"
+        {
+            custom rel instrument:physicalPort = </World/Ports/C>
+            double3 xformOp:translate = (2, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "IndependentProbe"
+        {
+            custom rel instrument:physicalPort = </World/Ports/A>
+        }
+
+        def Xform "Spare"
+        {
+            custom rel instrument:physicalPort = </World/Ports/A>
+        }
+    }
+}
+

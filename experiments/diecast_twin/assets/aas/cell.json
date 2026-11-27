@@ -1,0 +1,762 @@
+{
+  "assetAdministrationShells": [
+    {
+      "modelType": "AssetAdministrationShell",
+      "id": "urn:a2m:diecast:aas:DieCastingCooling",
+      "idShort": "DieCastingCooling",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "urn:a2m:diecast:asset:cell250"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "urn:a2m:diecast:sm:process"
+            }
+          ]
+        },
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "urn:a2m:diecast:sm:maintenance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelType": "AssetAdministrationShell",
+      "id": "urn:a2m:diecast:aas:Die250",
+      "idShort": "Die250",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "urn:a2m:diecast:asset:die250"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "urn:a2m:diecast:sm:cooling"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "submodels": [
+    {
+      "id": "urn:a2m:diecast:sm:process",
+      "idShort": "ManufacturingProcess",
+      "modelType": "Submodel",
+      "submodelElements": [
+        {
+          "modelType": "Property",
+          "idShort": "ProcessName",
+          "valueType": "xs:string",
+          "value": "DieCastingCooling"
+        },
+        {
+          "modelType": "Property",
+          "idShort": "EvaluatedAt",
+          "valueType": "xs:dateTime",
+          "value": "2026-01-01T08:00:00.000Z"
+        },
+        {
+          "modelType": "Property",
+          "idShort": "ChillerReady",
+          "valueType": "xs:boolean",
+          "value": "true"
+        },
+        {
+          "modelType": "SubmodelElementCollection",
+          "idShort": "ReviewPolicy",
+          "value": [
+            {
+              "modelType": "Property",
+              "idShort": "Version",
+              "valueType": "xs:string",
+              "value": "sim-demo-1"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "LowerFlow",
+              "valueType": "xs:double",
+              "value": "1.6",
+              "semanticId": {
+                "type": "ModelReference",
+                "keys": [
+                  {
+                    "type": "ConceptDescription",
+                    "value": "urn:a2m:diecast:cd:Flow"
+                  }
+                ]
+              }
+            },
+            {
+              "modelType": "Property",
+              "idShort": "UpperFlow",
+              "valueType": "xs:double",
+              "value": "2.4",
+              "semanticId": {
+                "type": "ModelReference",
+                "keys": [
+                  {
+                    "type": "ConceptDescription",
+                    "value": "urn:a2m:diecast:cd:Flow"
+                  }
+                ]
+              }
+            },
+            {
+              "modelType": "Property",
+              "idShort": "MaxAgeSeconds",
+              "valueType": "xs:double",
+              "value": "4.0"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "RequiredConsecutiveSamples",
+              "valueType": "xs:integer",
+              "value": "3"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "SampleIntervalSeconds",
+              "valueType": "xs:double",
+              "value": "1"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "FinalAuthority",
+              "valueType": "xs:string",
+              "value": "operator"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "Scope",
+              "valueType": "xs:string",
+              "value": "Synthetic circulation test only"
+            }
+          ]
+        },
+        {
+          "modelType": "ReferenceElement",
+          "idShort": "MaintenanceRecord",
+          "value": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:maintenance"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "Order"
+              }
+            ]
+          }
+        },
+        {
+          "modelType": "ReferenceElement",
+          "idShort": "CoolingConfiguration",
+          "value": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:cooling"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "urn:a2m:diecast:sm:maintenance",
+      "idShort": "Maintenance",
+      "modelType": "Submodel",
+      "submodelElements": [
+        {
+          "modelType": "SubmodelElementCollection",
+          "idShort": "Order",
+          "value": [
+            {
+              "modelType": "Property",
+              "idShort": "WorkOrder",
+              "valueType": "xs:string",
+              "value": "WO-DT-0411"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "CompletedAt",
+              "valueType": "xs:dateTime"
+            }
+          ]
+        },
+        {
+          "modelType": "RelationshipElement",
+          "idShort": "MaintainedCircuit",
+          "first": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:maintenance"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "Order"
+              }
+            ]
+          },
+          "second": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:cooling"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "C02"
+              }
+            ]
+          }
+        },
+        {
+          "modelType": "SubmodelElementCollection",
+          "idShort": "BenchmarkContext",
+          "value": [
+            {
+              "modelType": "Property",
+              "idShort": "ScenarioId",
+              "valueType": "xs:integer",
+              "value": "411"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "Chiller",
+              "valueType": "xs:string",
+              "value": "CWC04009"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "CalendarYear",
+              "valueType": "xs:integer",
+              "value": "2017"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "BundleWindowDays",
+              "valueType": "xs:integer",
+              "value": "14"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "Source",
+              "valueType": "xs:string",
+              "value": "https://huggingface.co/datasets/ibm-research/AssetOpsBench/commit/3633e060716680ff9d78f1decef3ac009895b44e"
+            },
+            {
+              "modelType": "Property",
+              "idShort": "Scope",
+              "valueType": "xs:string",
+              "value": "Work-order bundling context; the downstream synthetic work order and restart task are local."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urn:a2m:diecast:sm:cooling",
+      "idShort": "DieCooling",
+      "modelType": "Submodel",
+      "submodelElements": [
+        {
+          "modelType": "SubmodelElementCollection",
+          "idShort": "Die",
+          "value": [
+            {
+              "modelType": "Property",
+              "idShort": "AssetId",
+              "valueType": "xs:string",
+              "value": "urn:a2m:diecast:asset:die250"
+            }
+          ]
+        },
+        {
+          "modelType": "SubmodelElementCollection",
+          "idShort": "C01",
+          "value": [
+            {
+              "modelType": "Property",
+              "idShort": "AssetId",
+              "valueType": "xs:string",
+              "value": "urn:a2m:diecast:branch:C01"
+            }
+          ]
+        },
+        {
+          "modelType": "SubmodelElementCollection",
+          "idShort": "FT_C01",
+          "value": [
+            {
+              "modelType": "Property",
+              "idShort": "AssetId",
+              "valueType": "xs:string",
+              "value": "urn:a2m:diecast:sensor:FT_C01"
+            }
+          ]
+        },
+        {
+          "modelType": "RelationshipElement",
+          "idShort": "FeedsDie_C01",
+          "first": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:cooling"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "C01"
+              }
+            ]
+          },
+          "second": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:cooling"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "Die"
+              }
+            ]
+          }
+        },
+        {
+          "modelType": "RelationshipElement",
+          "idShort": "Measures_C01",
+          "first": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:cooling"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "FT_C01"
+              }
+            ]
+          },
+          "second": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:cooling"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "C01"
+              }
+            ]
+          }
+        },
+        {
+          "modelType": "SubmodelElementCollection",
+          "idShort": "C02",
+          "value": [
+            {
+              "modelType": "Property",
+              "idShort": "AssetId",
+              "valueType": "xs:string",
+              "value": "urn:a2m:diecast:branch:C02"
+            }
+          ]
+        },
+        {
+          "modelType": "SubmodelElementCollection",
+          "idShort": "FT_C02",
+          "value": [
+            {
+              "modelType": "Property",
+              "idShort": "AssetId",
+              "valueType": "xs:string",
+              "value": "urn:a2m:diecast:sensor:FT_C02"
+            }
+          ]
+        },
+        {
+          "modelType": "RelationshipElement",
+          "idShort": "FeedsDie_C02",
+          "first": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:cooling"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "C02"
+              }
+            ]
+          },
+          "second": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:cooling"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "Die"
+              }
+            ]
+          }
+        },
+        {
+          "modelType": "RelationshipElement",
+          "idShort": "Measures_C02",
+          "first": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:cooling"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "FT_C02"
+              }
+            ]
+          },
+          "second": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:sm:cooling"
+              },
+              {
+                "type": "SubmodelElementCollection",
+                "value": "C02"
+              }
+            ]
+          }
+        },
+        {
+          "modelType": "SubmodelElementCollection",
+          "idShort": "Observations",
+          "value": [
+            {
+              "modelType": "SubmodelElementCollection",
+              "idShort": "Reading0000",
+              "value": [
+                {
+                  "modelType": "Property",
+                  "idShort": "RecordId",
+                  "valueType": "xs:string",
+                  "value": "C01.-3"
+                },
+                {
+                  "modelType": "ReferenceElement",
+                  "idShort": "Sensor",
+                  "value": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "Submodel",
+                        "value": "urn:a2m:diecast:sm:cooling"
+                      },
+                      {
+                        "type": "SubmodelElementCollection",
+                        "value": "FT_C01"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "ObservedAt",
+                  "valueType": "xs:dateTime",
+                  "value": "2026-01-01T07:59:57.000Z"
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "Context",
+                  "valueType": "xs:string",
+                  "value": "pre_maintenance_test"
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "Valid",
+                  "valueType": "xs:boolean",
+                  "value": "true"
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "Flow",
+                  "valueType": "xs:double",
+                  "value": "2.0",
+                  "semanticId": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "ConceptDescription",
+                        "value": "urn:a2m:diecast:cd:Flow"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "InletTemperature",
+                  "valueType": "xs:double",
+                  "value": "69.7",
+                  "semanticId": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "ConceptDescription",
+                        "value": "urn:a2m:diecast:cd:InletTemperature"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "OutletTemperature",
+                  "valueType": "xs:double",
+                  "value": "70.5",
+                  "semanticId": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "ConceptDescription",
+                        "value": "urn:a2m:diecast:cd:OutletTemperature"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "modelType": "SubmodelElementCollection",
+              "idShort": "Reading0001",
+              "value": [
+                {
+                  "modelType": "Property",
+                  "idShort": "RecordId",
+                  "valueType": "xs:string",
+                  "value": "C02.-3"
+                },
+                {
+                  "modelType": "ReferenceElement",
+                  "idShort": "Sensor",
+                  "value": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "Submodel",
+                        "value": "urn:a2m:diecast:sm:cooling"
+                      },
+                      {
+                        "type": "SubmodelElementCollection",
+                        "value": "FT_C02"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "ObservedAt",
+                  "valueType": "xs:dateTime",
+                  "value": "2026-01-01T07:59:57.000Z"
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "Context",
+                  "valueType": "xs:string",
+                  "value": "pre_maintenance_test"
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "Valid",
+                  "valueType": "xs:boolean",
+                  "value": "true"
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "Flow",
+                  "valueType": "xs:double",
+                  "value": "2.0",
+                  "semanticId": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "ConceptDescription",
+                        "value": "urn:a2m:diecast:cd:Flow"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "InletTemperature",
+                  "valueType": "xs:double",
+                  "value": "69.7",
+                  "semanticId": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "ConceptDescription",
+                        "value": "urn:a2m:diecast:cd:InletTemperature"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "modelType": "Property",
+                  "idShort": "OutletTemperature",
+                  "valueType": "xs:double",
+                  "value": "70.5",
+                  "semanticId": {
+                    "type": "ModelReference",
+                    "keys": [
+                      {
+                        "type": "ConceptDescription",
+                        "value": "urn:a2m:diecast:cd:OutletTemperature"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "conceptDescriptions": [
+    {
+      "modelType": "ConceptDescription",
+      "idShort": "Flow",
+      "id": "urn:a2m:diecast:cd:Flow",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "modelType": "DataSpecificationIec61360",
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Volumetric coolant flow"
+              }
+            ],
+            "definition": [
+              {
+                "language": "en",
+                "text": "Volumetric coolant flow for the simulated die cooling branch."
+              }
+            ],
+            "dataType": "REAL_MEASURE",
+            "unit": "L/min"
+          }
+        }
+      ]
+    },
+    {
+      "modelType": "ConceptDescription",
+      "idShort": "InletTemperature",
+      "id": "urn:a2m:diecast:cd:InletTemperature",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "modelType": "DataSpecificationIec61360",
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Coolant inlet temperature"
+              }
+            ],
+            "definition": [
+              {
+                "language": "en",
+                "text": "Coolant inlet temperature for the simulated die cooling branch."
+              }
+            ],
+            "dataType": "REAL_MEASURE",
+            "unit": "°C"
+          }
+        }
+      ]
+    },
+    {
+      "modelType": "ConceptDescription",
+      "idShort": "OutletTemperature",
+      "id": "urn:a2m:diecast:cd:OutletTemperature",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "modelType": "DataSpecificationIec61360",
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Coolant outlet temperature"
+              }
+            ],
+            "definition": [
+              {
+                "language": "en",
+                "text": "Coolant outlet temperature for the simulated die cooling branch."
+              }
+            ],
+            "dataType": "REAL_MEASURE",
+            "unit": "°C"
+          }
+        }
+      ]
+    }
+  ]
+}

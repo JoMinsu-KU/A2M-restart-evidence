@@ -1,0 +1,30 @@
+{
+  "checked_utc_protocol": "2026-11-26T07:42:17Z",
+  "matched_first_turn_inputs_except_ledger": 24,
+  "episode_count": 48,
+  "unique_study_provider_ids": 95,
+  "model_initiated_calls": {
+    "workpiece_proof_load": 16,
+    "branch_pulse": 16,
+    "target_port_pulse": 15
+  },
+  "study_usage": {
+    "responses": 95,
+    "input": 150996,
+    "cached_input": 10240,
+    "completion": 27812,
+    "reasoning_included": 19968,
+    "estimated_usd": 0.091069
+  },
+  "neutral_check_usage": {
+    "responses": 1,
+    "input": 89,
+    "cached_input": 0,
+    "completion": 91,
+    "reasoning_included": 64,
+    "estimated_usd": 0.00020425
+  },
+  "price_basis": "Standard per million tokens: input USD 0.25, cached input 0.025, completion including reasoning 2.00.",
+  "pricing_source": "https://developers.openai.com/api/docs/models/gpt-5-mini",
+  "combined_estimated_usd": 0.09127325
+}

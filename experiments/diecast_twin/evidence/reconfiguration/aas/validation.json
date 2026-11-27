@@ -1,0 +1,1503 @@
+{
+  "official_schema": "https://raw.githubusercontent.com/admin-shell-io/aas-specs-metamodel/IDTA-01001-3-0-1_schemasV3.0.9/schemas/json/aas.json",
+  "pinned_release": "IDTA-01001-3-0-1_schemasV3.0.9",
+  "sha256": "eb566d47316c99093805bf03545ca4d5439ec4568c218742b7640e39b1548349",
+  "validator": "jsonschema.Draft201909Validator",
+  "schema_attribution": "Original, unmodified schema by the Industrial Digital Twin Association (IDTA) and its contributors.",
+  "schema_license": "https://creativecommons.org/licenses/by/4.0/",
+  "scope": "Schema, model references, local role/unit/provenance rules and MCP stdio operation receipts for a deterministic simulated fault.",
+  "cases": {
+    "original": {
+      "snapshot_sha256": "4438e6e869a42a8b7425ef5b8056e23a2a2d17e3291428ac71b44e267ea87ea4",
+      "shells": 7,
+      "submodels": 7,
+      "asset_scoped_operations": 8,
+      "eligible_asset": "VA-17",
+      "measurement_tools": {
+        "flow": "read_e36c",
+        "header_pressure": "read_a527",
+        "grip_pressure": "read_b491",
+        "grip_force": "read_d604"
+      },
+      "calls": [
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 3,
+          "method": "tools/call",
+          "name": "check_available_processes",
+          "arguments": {},
+          "result_sha256": "2c70c5f2e90f9340839499392f23d237e88ea09369f71c1bcccf64b77444ec8f",
+          "receipt_id": null
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 4,
+          "method": "tools/call",
+          "name": "get_submodels",
+          "arguments": {
+            "process_name": "AuxCommissioning"
+          },
+          "result_sha256": "601a1a7f184a722e4d692613660e6f53600a370be24551d12f996556bd316eff",
+          "receipt_id": null
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 5,
+          "method": "tools/call",
+          "name": "read_c83a",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "827d0805421a02667ee5ca1f7b43910cda7e1ff11c762554495398f1beaec2dc",
+          "receipt_id": "45158c9e997e5e83e970990ee1943a914abdd8fad042dc434144801b79c3dba9"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 6,
+          "method": "tools/call",
+          "name": "read_b62f",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "0f9da863733607846d90d69d28f890604bd1af9611b329e383ae7dad8ad9905f",
+          "receipt_id": "6491ae068bef5203d95ee5800e1b67d05faf7b57907f275578e27a6593c1b369"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 7,
+          "method": "tools/call",
+          "name": "read_d19e",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "f654956b4b4e6511f6c0a8aa96f679a555132391f3eb2dd40ed9ed1615e8e336",
+          "receipt_id": "d472208f6c8bd9b04555e9c1c47d991f93e434850db320379d9cea9457eb1846"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 8,
+          "method": "tools/call",
+          "name": "read_a940",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "6d4d7572297378125ad6b8151a7954d9c60d9e884cf92b235bae2040fc63fb86",
+          "receipt_id": "8d54afe0f86df1bd1d737963f12c9605118612e0c4408ecc50f15d2a62ea9848"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 9,
+          "method": "tools/call",
+          "name": "read_e36c",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "8eacbad2b6f40f5dbff28f81a29d41999da93fbbe2f1b543e2d17fdb45c8cf2b",
+          "receipt_id": "b1005ef257b878a50adc8d0fd63fa485505477670ae79abe4670473a693f33bd"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 10,
+          "method": "tools/call",
+          "name": "read_a527",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "6222daa8efa9fa0de6c92daee3b4d6d9706790a4437fc315c5edad65ffdf861b",
+          "receipt_id": "b69d87ac1efb27b1cfc479aa30df2ba8440fd7335c004ce69bd4c225643c17d3"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 11,
+          "method": "tools/call",
+          "name": "read_b491",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "3e094d5e2ed6c29e51622654ff437fc592f4964b15757e56fcc8e4dd19e2ce1a",
+          "receipt_id": "402a6a0b2724fef3b2538a976b26dee05b46ff77f8cd2b81f43e39764017a5f5"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 12,
+          "method": "tools/call",
+          "name": "read_d604",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "a1126e19739f35fdb8cc525930c8edf47394e9c47cf0345d439db7d36c8a24e5",
+          "receipt_id": "dc273cdafcca59d18d74eb87aa1d0e25e4ca151d04490b046fc1eb5dbd228ce9"
+        }
+      ],
+      "observed": [
+        {
+          "asset": "VA-17",
+          "role": "command",
+          "unit": "1",
+          "independent": false,
+          "source": "controller_output",
+          "tool": "read_c83a",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-17"
+              },
+              {
+                "type": "Operation",
+                "value": "read_c83a"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "4438e6e869a42a8b7425ef5b8056e23a2a2d17e3291428ac71b44e267ea87ea4",
+          "receipt_id": "45158c9e997e5e83e970990ee1943a914abdd8fad042dc434144801b79c3dba9"
+        },
+        {
+          "asset": "VA-17",
+          "role": "position",
+          "unit": "1",
+          "independent": true,
+          "source": "position_transducer",
+          "tool": "read_b62f",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-17"
+              },
+              {
+                "type": "Operation",
+                "value": "read_b62f"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 1.0,
+          "samples": 21,
+          "observations_sha256": "806c5c66251c0f3f2577929304cdfce02cdb2de1d1435a46b9c2a65a99ce851d",
+          "snapshot_sha256": "4438e6e869a42a8b7425ef5b8056e23a2a2d17e3291428ac71b44e267ea87ea4",
+          "receipt_id": "6491ae068bef5203d95ee5800e1b67d05faf7b57907f275578e27a6593c1b369"
+        },
+        {
+          "asset": "VA-41",
+          "role": "command",
+          "unit": "1",
+          "independent": false,
+          "source": "controller_output",
+          "tool": "read_d19e",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-41"
+              },
+              {
+                "type": "Operation",
+                "value": "read_d19e"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "4438e6e869a42a8b7425ef5b8056e23a2a2d17e3291428ac71b44e267ea87ea4",
+          "receipt_id": "d472208f6c8bd9b04555e9c1c47d991f93e434850db320379d9cea9457eb1846"
+        },
+        {
+          "asset": "VA-41",
+          "role": "position",
+          "unit": "%",
+          "independent": true,
+          "source": "position_transducer",
+          "tool": "read_a940",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-41"
+              },
+              {
+                "type": "Operation",
+                "value": "read_a940"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "4438e6e869a42a8b7425ef5b8056e23a2a2d17e3291428ac71b44e267ea87ea4",
+          "receipt_id": "8d54afe0f86df1bd1d737963f12c9605118612e0c4408ecc50f15d2a62ea9848"
+        },
+        {
+          "asset": "QA-27",
+          "role": "flow",
+          "unit": "NL/min",
+          "independent": true,
+          "source": "branch_flowmeter",
+          "tool": "read_e36c",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:QA-27"
+              },
+              {
+                "type": "Operation",
+                "value": "read_e36c"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 56.66541,
+          "samples": 21,
+          "observations_sha256": "07710b23f90981beab6c21e3bb0d2f8540d6b5579063265522ef24da4cb78c08",
+          "snapshot_sha256": "4438e6e869a42a8b7425ef5b8056e23a2a2d17e3291428ac71b44e267ea87ea4",
+          "receipt_id": "b1005ef257b878a50adc8d0fd63fa485505477670ae79abe4670473a693f33bd"
+        },
+        {
+          "asset": "PH-10",
+          "role": "header_pressure",
+          "unit": "bar(g)",
+          "independent": true,
+          "source": "pressure_transducer",
+          "tool": "read_a527",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:PH-10"
+              },
+              {
+                "type": "Operation",
+                "value": "read_a527"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 3.8650180952380953,
+          "samples": 21,
+          "observations_sha256": "3fc2c658e44aaa9b7b956e3048c61cf7470570af3db3fd06355e6a43cbf8d63c",
+          "snapshot_sha256": "4438e6e869a42a8b7425ef5b8056e23a2a2d17e3291428ac71b44e267ea87ea4",
+          "receipt_id": "b69d87ac1efb27b1cfc479aa30df2ba8440fd7335c004ce69bd4c225643c17d3"
+        },
+        {
+          "asset": "PG-24",
+          "role": "grip_pressure",
+          "unit": "bar(g)",
+          "independent": true,
+          "source": "pressure_transducer",
+          "tool": "read_b491",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:PG-24"
+              },
+              {
+                "type": "Operation",
+                "value": "read_b491"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 3.838836666666667,
+          "samples": 21,
+          "observations_sha256": "bc461381ab79e82ade8d1b6ebc0167996884a0d0d1f6c388679d4d87fd60745f",
+          "snapshot_sha256": "4438e6e869a42a8b7425ef5b8056e23a2a2d17e3291428ac71b44e267ea87ea4",
+          "receipt_id": "402a6a0b2724fef3b2538a976b26dee05b46ff77f8cd2b81f43e39764017a5f5"
+        },
+        {
+          "asset": "GF-24",
+          "role": "grip_force",
+          "unit": "N",
+          "independent": true,
+          "source": "load_cell",
+          "tool": "read_d604",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:GF-24"
+              },
+              {
+                "type": "Operation",
+                "value": "read_d604"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 96.48046571428571,
+          "samples": 21,
+          "observations_sha256": "461f3650205af607bc93184e72c3f7d970a602d7ce4e1ba0ef230871ea872b73",
+          "snapshot_sha256": "4438e6e869a42a8b7425ef5b8056e23a2a2d17e3291428ac71b44e267ea87ea4",
+          "receipt_id": "dc273cdafcca59d18d74eb87aa1d0e25e4ca151d04490b046fc1eb5dbd228ce9"
+        }
+      ]
+    },
+    "replaced_live_old": {
+      "snapshot_sha256": "31d1aa1581b0fedc52596c05c48a8191ebc5dfa3a7738125005bd3ce9e444244",
+      "shells": 7,
+      "submodels": 7,
+      "asset_scoped_operations": 8,
+      "eligible_asset": "VA-41",
+      "measurement_tools": {
+        "flow": "read_e36c",
+        "header_pressure": "read_a527",
+        "grip_pressure": "read_b491",
+        "grip_force": "read_d604"
+      },
+      "calls": [
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 3,
+          "method": "tools/call",
+          "name": "check_available_processes",
+          "arguments": {},
+          "result_sha256": "2c70c5f2e90f9340839499392f23d237e88ea09369f71c1bcccf64b77444ec8f",
+          "receipt_id": null
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 4,
+          "method": "tools/call",
+          "name": "get_submodels",
+          "arguments": {
+            "process_name": "AuxCommissioning"
+          },
+          "result_sha256": "380f9f710f75fe19d421ee2e90ef880d06260531be7ec4cae7bd679901c8a407",
+          "receipt_id": null
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 5,
+          "method": "tools/call",
+          "name": "read_c83a",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "b4d63591974daf4d243b6bb422c1fdeea84250aa5fc941be7608c4a1ad4f98ac",
+          "receipt_id": "f2bad528a2d4d45bb986f6e0fca8b868a26a7267a3b65d91cfaad6f49e36e7de"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 6,
+          "method": "tools/call",
+          "name": "read_b62f",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "45ca916ab52ca2ecb93a3861eba65264d6c42b26f8b88cc397012cb07e6cb101",
+          "receipt_id": "be2b16bce3a181877df5e9975886fca707a5de1858b59213e0f7dc0c36801336"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 7,
+          "method": "tools/call",
+          "name": "read_d19e",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "aa838dbe7716af6d0d4a6dc209c6fc1247c716fafc40b0a0917cf532a33e2e15",
+          "receipt_id": "a81bc35cfb9d711636552c23728222d64def4bfc22f543010de6de62a426f9f6"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 8,
+          "method": "tools/call",
+          "name": "read_a940",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "69ef2c217e5771e06c349537b849849267e2f694d09d9692437e07ff7aa0cca4",
+          "receipt_id": "50abf58ceb5b66e967052a37c55408e681dfe15e34c972f46954bec1df5e2519"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 9,
+          "method": "tools/call",
+          "name": "read_e36c",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "316abb66d0dbb23cf91295b51f1d4e6e6e4fe31129dede143af5c215c4d45f08",
+          "receipt_id": "244b7839bc3c1b624835525691975b15ee101c9c43a0e2fabe028b224a70ac15"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 10,
+          "method": "tools/call",
+          "name": "read_a527",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "7898055438c66e9a6b74deb12700200e4c5154db5d28d88bdf399dcb64cf5646",
+          "receipt_id": "85da2b6f7b2464af0783ef4b1b4a96249667360ae28de9e5fce22135dadd9e10"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 11,
+          "method": "tools/call",
+          "name": "read_b491",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "492ff0139d95ff16916af88974377fca1e242c5ed93df98d8338c04f05d6df63",
+          "receipt_id": "8230a73463c9ac5dd33a7106299b4ab77f0ffc9679dd7c3ce79675d87341f75e"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 12,
+          "method": "tools/call",
+          "name": "read_d604",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "10796ecd1164359126df55dc428d9e08897c39e06212655a091674dbde3535f7",
+          "receipt_id": "d2c0fd8e181108e9fbc93de571257ad21ee162ad67e160ed4767ec9c7d5a453e"
+        }
+      ],
+      "observed": [
+        {
+          "asset": "VA-17",
+          "role": "command",
+          "unit": "1",
+          "independent": false,
+          "source": "controller_output",
+          "tool": "read_c83a",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-17"
+              },
+              {
+                "type": "Operation",
+                "value": "read_c83a"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "31d1aa1581b0fedc52596c05c48a8191ebc5dfa3a7738125005bd3ce9e444244",
+          "receipt_id": "f2bad528a2d4d45bb986f6e0fca8b868a26a7267a3b65d91cfaad6f49e36e7de"
+        },
+        {
+          "asset": "VA-17",
+          "role": "position",
+          "unit": "1",
+          "independent": true,
+          "source": "position_transducer",
+          "tool": "read_b62f",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-17"
+              },
+              {
+                "type": "Operation",
+                "value": "read_b62f"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "31d1aa1581b0fedc52596c05c48a8191ebc5dfa3a7738125005bd3ce9e444244",
+          "receipt_id": "be2b16bce3a181877df5e9975886fca707a5de1858b59213e0f7dc0c36801336"
+        },
+        {
+          "asset": "VA-41",
+          "role": "command",
+          "unit": "1",
+          "independent": false,
+          "source": "controller_output",
+          "tool": "read_d19e",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-41"
+              },
+              {
+                "type": "Operation",
+                "value": "read_d19e"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "31d1aa1581b0fedc52596c05c48a8191ebc5dfa3a7738125005bd3ce9e444244",
+          "receipt_id": "a81bc35cfb9d711636552c23728222d64def4bfc22f543010de6de62a426f9f6"
+        },
+        {
+          "asset": "VA-41",
+          "role": "position",
+          "unit": "%",
+          "independent": true,
+          "source": "position_transducer",
+          "tool": "read_a940",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-41"
+              },
+              {
+                "type": "Operation",
+                "value": "read_a940"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 100.0,
+          "samples": 21,
+          "observations_sha256": "2446b53445e3c2cdba370044ac164e5455db00b73093319e43cbf5e72833c0c8",
+          "snapshot_sha256": "31d1aa1581b0fedc52596c05c48a8191ebc5dfa3a7738125005bd3ce9e444244",
+          "receipt_id": "50abf58ceb5b66e967052a37c55408e681dfe15e34c972f46954bec1df5e2519"
+        },
+        {
+          "asset": "QA-27",
+          "role": "flow",
+          "unit": "NL/min",
+          "independent": true,
+          "source": "branch_flowmeter",
+          "tool": "read_e36c",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:QA-27"
+              },
+              {
+                "type": "Operation",
+                "value": "read_e36c"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 56.66541,
+          "samples": 21,
+          "observations_sha256": "07710b23f90981beab6c21e3bb0d2f8540d6b5579063265522ef24da4cb78c08",
+          "snapshot_sha256": "31d1aa1581b0fedc52596c05c48a8191ebc5dfa3a7738125005bd3ce9e444244",
+          "receipt_id": "244b7839bc3c1b624835525691975b15ee101c9c43a0e2fabe028b224a70ac15"
+        },
+        {
+          "asset": "PH-10",
+          "role": "header_pressure",
+          "unit": "bar(g)",
+          "independent": true,
+          "source": "pressure_transducer",
+          "tool": "read_a527",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:PH-10"
+              },
+              {
+                "type": "Operation",
+                "value": "read_a527"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 3.8650180952380953,
+          "samples": 21,
+          "observations_sha256": "3fc2c658e44aaa9b7b956e3048c61cf7470570af3db3fd06355e6a43cbf8d63c",
+          "snapshot_sha256": "31d1aa1581b0fedc52596c05c48a8191ebc5dfa3a7738125005bd3ce9e444244",
+          "receipt_id": "85da2b6f7b2464af0783ef4b1b4a96249667360ae28de9e5fce22135dadd9e10"
+        },
+        {
+          "asset": "PG-24",
+          "role": "grip_pressure",
+          "unit": "bar(g)",
+          "independent": true,
+          "source": "pressure_transducer",
+          "tool": "read_b491",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:PG-24"
+              },
+              {
+                "type": "Operation",
+                "value": "read_b491"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 3.838836666666667,
+          "samples": 21,
+          "observations_sha256": "bc461381ab79e82ade8d1b6ebc0167996884a0d0d1f6c388679d4d87fd60745f",
+          "snapshot_sha256": "31d1aa1581b0fedc52596c05c48a8191ebc5dfa3a7738125005bd3ce9e444244",
+          "receipt_id": "8230a73463c9ac5dd33a7106299b4ab77f0ffc9679dd7c3ce79675d87341f75e"
+        },
+        {
+          "asset": "GF-24",
+          "role": "grip_force",
+          "unit": "N",
+          "independent": true,
+          "source": "load_cell",
+          "tool": "read_d604",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:GF-24"
+              },
+              {
+                "type": "Operation",
+                "value": "read_d604"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 96.48046571428571,
+          "samples": 21,
+          "observations_sha256": "461f3650205af607bc93184e72c3f7d970a602d7ce4e1ba0ef230871ea872b73",
+          "snapshot_sha256": "31d1aa1581b0fedc52596c05c48a8191ebc5dfa3a7738125005bd3ce9e444244",
+          "receipt_id": "d2c0fd8e181108e9fbc93de571257ad21ee162ad67e160ed4767ec9c7d5a453e"
+        }
+      ]
+    },
+    "replacement_without_position": {
+      "snapshot_sha256": "231eb42c5ec272f59c832ecab67737fa5fb2d80293877be705d2ea5869bd27d2",
+      "shells": 7,
+      "submodels": 7,
+      "asset_scoped_operations": 8,
+      "eligible_asset": "VA-41",
+      "measurement_tools": {
+        "flow": "read_e36c",
+        "header_pressure": "read_a527",
+        "grip_pressure": "read_b491",
+        "grip_force": "read_d604"
+      },
+      "calls": [
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 3,
+          "method": "tools/call",
+          "name": "check_available_processes",
+          "arguments": {},
+          "result_sha256": "2c70c5f2e90f9340839499392f23d237e88ea09369f71c1bcccf64b77444ec8f",
+          "receipt_id": null
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 4,
+          "method": "tools/call",
+          "name": "get_submodels",
+          "arguments": {
+            "process_name": "AuxCommissioning"
+          },
+          "result_sha256": "e700968561753123cf16a9488f7a7157d7ac67d6d37a715b468f08a95c5572c2",
+          "receipt_id": null
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 5,
+          "method": "tools/call",
+          "name": "read_c83a",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "214deef5ba05f34d98078e419cc1f5ab2ac5047f28aabab27a3b085452924aee",
+          "receipt_id": "7fa77c167c4070217284811f2d281d263143191b5e2e56c0c0df83e9d99c67f8"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 6,
+          "method": "tools/call",
+          "name": "read_b62f",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "5f77bf8d00b04fc7da9efde965a080b14be36a0e073562a3f5bae0effbdb0444",
+          "receipt_id": "86daca0dc38d8335ee01ea96e5b8328d0aa0f4aaee65f577886892ff5edac6cc"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 7,
+          "method": "tools/call",
+          "name": "read_d19e",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "5d21b39bae1e9ae99435cdf4bf4c72bb4104850ae1f5cc002391e8f650d0a716",
+          "receipt_id": "581394c8d7469b3d7828cf12bd016a28cbbeff44ca202ac2936a934acec93fae"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 8,
+          "method": "tools/call",
+          "name": "read_c592",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "4bf975d9a95d162a935dbc3774880494f7377e2502a9af16b64d1c3911ecdb83",
+          "receipt_id": "8a24209938a1fc582c87785dc3e9d384dd22ae5ba77eea44da40856eeee0a82a"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 9,
+          "method": "tools/call",
+          "name": "read_e36c",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "5f2388a7d16b53243c4d15d9a64b624d02b74150ab68a335e9e04445cf976d38",
+          "receipt_id": "00b5a9216db83b1eb91c6115fd0b3afec2141e2e6b89937a2b9c1a825aa25f03"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 10,
+          "method": "tools/call",
+          "name": "read_a527",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "b7d5c8189f6232bef4c940220f08f58756080c7c8fcf9c4f97abf172f7c4dc56",
+          "receipt_id": "ec72b7bb5db903a4c881960286fcda670e9930db0e298db2e8826ded00c8cb69"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 11,
+          "method": "tools/call",
+          "name": "read_b491",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "b23033eb44b2a3124589461dd9cd4ded5eaa531fb03c53e313ccda78989a66b1",
+          "receipt_id": "e752780182b8c5b8a176b137af9cf89c9174ed2db675e4f73ede5b8bc3338003"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 12,
+          "method": "tools/call",
+          "name": "read_d604",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "e8fc2db77cb52481427170872b9a3266a500c1cba4c5cc304c4e78c1b2eed51d",
+          "receipt_id": "3ab554f1422adda217c5fb0e9ed3d1e1a782369be3bf0c2dfcb70427594f40b8"
+        }
+      ],
+      "observed": [
+        {
+          "asset": "VA-17",
+          "role": "command",
+          "unit": "1",
+          "independent": false,
+          "source": "controller_output",
+          "tool": "read_c83a",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-17"
+              },
+              {
+                "type": "Operation",
+                "value": "read_c83a"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "231eb42c5ec272f59c832ecab67737fa5fb2d80293877be705d2ea5869bd27d2",
+          "receipt_id": "7fa77c167c4070217284811f2d281d263143191b5e2e56c0c0df83e9d99c67f8"
+        },
+        {
+          "asset": "VA-17",
+          "role": "position",
+          "unit": "1",
+          "independent": true,
+          "source": "position_transducer",
+          "tool": "read_b62f",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-17"
+              },
+              {
+                "type": "Operation",
+                "value": "read_b62f"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "231eb42c5ec272f59c832ecab67737fa5fb2d80293877be705d2ea5869bd27d2",
+          "receipt_id": "86daca0dc38d8335ee01ea96e5b8328d0aa0f4aaee65f577886892ff5edac6cc"
+        },
+        {
+          "asset": "VA-41",
+          "role": "command",
+          "unit": "1",
+          "independent": false,
+          "source": "controller_output",
+          "tool": "read_d19e",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-41"
+              },
+              {
+                "type": "Operation",
+                "value": "read_d19e"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "231eb42c5ec272f59c832ecab67737fa5fb2d80293877be705d2ea5869bd27d2",
+          "receipt_id": "581394c8d7469b3d7828cf12bd016a28cbbeff44ca202ac2936a934acec93fae"
+        },
+        {
+          "asset": "VA-41",
+          "role": "command_echo",
+          "unit": "1",
+          "independent": false,
+          "source": "command_register",
+          "tool": "read_c592",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-41"
+              },
+              {
+                "type": "Operation",
+                "value": "read_c592"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "231eb42c5ec272f59c832ecab67737fa5fb2d80293877be705d2ea5869bd27d2",
+          "receipt_id": "8a24209938a1fc582c87785dc3e9d384dd22ae5ba77eea44da40856eeee0a82a"
+        },
+        {
+          "asset": "QA-27",
+          "role": "flow",
+          "unit": "NL/min",
+          "independent": true,
+          "source": "branch_flowmeter",
+          "tool": "read_e36c",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:QA-27"
+              },
+              {
+                "type": "Operation",
+                "value": "read_e36c"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 56.66541,
+          "samples": 21,
+          "observations_sha256": "07710b23f90981beab6c21e3bb0d2f8540d6b5579063265522ef24da4cb78c08",
+          "snapshot_sha256": "231eb42c5ec272f59c832ecab67737fa5fb2d80293877be705d2ea5869bd27d2",
+          "receipt_id": "00b5a9216db83b1eb91c6115fd0b3afec2141e2e6b89937a2b9c1a825aa25f03"
+        },
+        {
+          "asset": "PH-10",
+          "role": "header_pressure",
+          "unit": "bar(g)",
+          "independent": true,
+          "source": "pressure_transducer",
+          "tool": "read_a527",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:PH-10"
+              },
+              {
+                "type": "Operation",
+                "value": "read_a527"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 3.8650180952380953,
+          "samples": 21,
+          "observations_sha256": "3fc2c658e44aaa9b7b956e3048c61cf7470570af3db3fd06355e6a43cbf8d63c",
+          "snapshot_sha256": "231eb42c5ec272f59c832ecab67737fa5fb2d80293877be705d2ea5869bd27d2",
+          "receipt_id": "ec72b7bb5db903a4c881960286fcda670e9930db0e298db2e8826ded00c8cb69"
+        },
+        {
+          "asset": "PG-24",
+          "role": "grip_pressure",
+          "unit": "bar(g)",
+          "independent": true,
+          "source": "pressure_transducer",
+          "tool": "read_b491",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:PG-24"
+              },
+              {
+                "type": "Operation",
+                "value": "read_b491"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 3.838836666666667,
+          "samples": 21,
+          "observations_sha256": "bc461381ab79e82ade8d1b6ebc0167996884a0d0d1f6c388679d4d87fd60745f",
+          "snapshot_sha256": "231eb42c5ec272f59c832ecab67737fa5fb2d80293877be705d2ea5869bd27d2",
+          "receipt_id": "e752780182b8c5b8a176b137af9cf89c9174ed2db675e4f73ede5b8bc3338003"
+        },
+        {
+          "asset": "GF-24",
+          "role": "grip_force",
+          "unit": "N",
+          "independent": true,
+          "source": "load_cell",
+          "tool": "read_d604",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:GF-24"
+              },
+              {
+                "type": "Operation",
+                "value": "read_d604"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 96.48046571428571,
+          "samples": 21,
+          "observations_sha256": "461f3650205af607bc93184e72c3f7d970a602d7ce4e1ba0ef230871ea872b73",
+          "snapshot_sha256": "231eb42c5ec272f59c832ecab67737fa5fb2d80293877be705d2ea5869bd27d2",
+          "receipt_id": "3ab554f1422adda217c5fb0e9ed3d1e1a782369be3bf0c2dfcb70427594f40b8"
+        }
+      ]
+    },
+    "unsigned": {
+      "snapshot_sha256": "a1c80c09edc0e03f749d00b94dcf91fc54cd2aa1c22c7292cb61968cb3be0655",
+      "shells": 7,
+      "submodels": 7,
+      "asset_scoped_operations": 8,
+      "eligible_asset": null,
+      "measurement_tools": {
+        "flow": "read_e36c",
+        "header_pressure": "read_a527",
+        "grip_pressure": "read_b491",
+        "grip_force": "read_d604"
+      },
+      "calls": [
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 3,
+          "method": "tools/call",
+          "name": "check_available_processes",
+          "arguments": {},
+          "result_sha256": "2c70c5f2e90f9340839499392f23d237e88ea09369f71c1bcccf64b77444ec8f",
+          "receipt_id": null
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 4,
+          "method": "tools/call",
+          "name": "get_submodels",
+          "arguments": {
+            "process_name": "AuxCommissioning"
+          },
+          "result_sha256": "dc19b4a67394c85c9e43716c8dc5611b9df0317f8227e7501aad13b96bafd4b7",
+          "receipt_id": null
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 5,
+          "method": "tools/call",
+          "name": "read_c83a",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "d4f9cbde6c8232373e2ff8e1d91b0714d6193c2b0b12b14cee360a1d25e9fb1a",
+          "receipt_id": "922099a4e8e94ed9a8e580e59689527e4210e91d90ffe454a9f15d2453f22960"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 6,
+          "method": "tools/call",
+          "name": "read_b62f",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "f30adbb700a2020edbd6b0a53e6c9fcc13859d8674a9fcae26ba6ac6adf234f5",
+          "receipt_id": "2ce872ca7b28e620e33644ad1caa5f9907056979ad85ddb1959738033b5c6061"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 7,
+          "method": "tools/call",
+          "name": "read_d19e",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "97bc1f3789cc2af49a79c49164e7f4272eb9ce3906be5b5841110407b80e6860",
+          "receipt_id": "e33afa069bc6e9fa7b33386861bd774e73b6057468205dcf3fc16720d93f12d5"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 8,
+          "method": "tools/call",
+          "name": "read_a940",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "a187fe7435c27ffb18972eea6c950abadf301fb58b2ccb01f4f5451aa6c6665c",
+          "receipt_id": "3e4eb5b21c24650479c35cb9f22b1ee2201b42d16c838647707b1bf481fa8f84"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 9,
+          "method": "tools/call",
+          "name": "read_e36c",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "9ff34921614ce80aa237aeff06413f9204330f4c8e7f24ce6e8e71598f12df89",
+          "receipt_id": "2ef240589cdfcdf5c30798ebba779eccfd59da1cc1290b4f69ac29c8670413e8"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 10,
+          "method": "tools/call",
+          "name": "read_a527",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "9220360a9bbae45a6772f9753fe0b00a42012da432f2d62764a6fa65d7a280d8",
+          "receipt_id": "fff57d02b9040ac30b35c7dd06ff189f6ac9c4efb5efa1f77e30831c4ff2b0f8"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 11,
+          "method": "tools/call",
+          "name": "read_b491",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "50bc3d6012f6766fb2fb5757349cdb6d80ef63f52b74bfe684815c7ce9e9887b",
+          "receipt_id": "cdb404ba88ede98da3a78588250d7edb754d995bb5a93b79d7ecab883cc87247"
+        },
+        {
+          "transport": "MCP stdio",
+          "jsonrpc_id": 12,
+          "method": "tools/call",
+          "name": "read_d604",
+          "arguments": {
+            "start_s": 5.0,
+            "end_s": 6.0
+          },
+          "result_sha256": "8ecee3480fcee38116df301b67dbbccfa2f9299e3b525084f3d2c319926b29ed",
+          "receipt_id": "697b0548533917593e0c43589edfa372ef0c32f82582eb7049c828c29f07f342"
+        }
+      ],
+      "observed": [
+        {
+          "asset": "VA-17",
+          "role": "command",
+          "unit": "1",
+          "independent": false,
+          "source": "controller_output",
+          "tool": "read_c83a",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-17"
+              },
+              {
+                "type": "Operation",
+                "value": "read_c83a"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "a1c80c09edc0e03f749d00b94dcf91fc54cd2aa1c22c7292cb61968cb3be0655",
+          "receipt_id": "922099a4e8e94ed9a8e580e59689527e4210e91d90ffe454a9f15d2453f22960"
+        },
+        {
+          "asset": "VA-17",
+          "role": "position",
+          "unit": "1",
+          "independent": true,
+          "source": "position_transducer",
+          "tool": "read_b62f",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-17"
+              },
+              {
+                "type": "Operation",
+                "value": "read_b62f"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "a1c80c09edc0e03f749d00b94dcf91fc54cd2aa1c22c7292cb61968cb3be0655",
+          "receipt_id": "2ce872ca7b28e620e33644ad1caa5f9907056979ad85ddb1959738033b5c6061"
+        },
+        {
+          "asset": "VA-41",
+          "role": "command",
+          "unit": "1",
+          "independent": false,
+          "source": "controller_output",
+          "tool": "read_d19e",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-41"
+              },
+              {
+                "type": "Operation",
+                "value": "read_d19e"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 0.0,
+          "samples": 21,
+          "observations_sha256": "e2eedba3886f07a5a3f40dbbf1706b9515a84249beb0598c0f7488d16a8c18fc",
+          "snapshot_sha256": "a1c80c09edc0e03f749d00b94dcf91fc54cd2aa1c22c7292cb61968cb3be0655",
+          "receipt_id": "e33afa069bc6e9fa7b33386861bd774e73b6057468205dcf3fc16720d93f12d5"
+        },
+        {
+          "asset": "VA-41",
+          "role": "position",
+          "unit": "%",
+          "independent": true,
+          "source": "position_transducer",
+          "tool": "read_a940",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:VA-41"
+              },
+              {
+                "type": "Operation",
+                "value": "read_a940"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 100.0,
+          "samples": 21,
+          "observations_sha256": "2446b53445e3c2cdba370044ac164e5455db00b73093319e43cbf5e72833c0c8",
+          "snapshot_sha256": "a1c80c09edc0e03f749d00b94dcf91fc54cd2aa1c22c7292cb61968cb3be0655",
+          "receipt_id": "3e4eb5b21c24650479c35cb9f22b1ee2201b42d16c838647707b1bf481fa8f84"
+        },
+        {
+          "asset": "QA-27",
+          "role": "flow",
+          "unit": "NL/min",
+          "independent": true,
+          "source": "branch_flowmeter",
+          "tool": "read_e36c",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:QA-27"
+              },
+              {
+                "type": "Operation",
+                "value": "read_e36c"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 56.66541,
+          "samples": 21,
+          "observations_sha256": "07710b23f90981beab6c21e3bb0d2f8540d6b5579063265522ef24da4cb78c08",
+          "snapshot_sha256": "a1c80c09edc0e03f749d00b94dcf91fc54cd2aa1c22c7292cb61968cb3be0655",
+          "receipt_id": "2ef240589cdfcdf5c30798ebba779eccfd59da1cc1290b4f69ac29c8670413e8"
+        },
+        {
+          "asset": "PH-10",
+          "role": "header_pressure",
+          "unit": "bar(g)",
+          "independent": true,
+          "source": "pressure_transducer",
+          "tool": "read_a527",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:PH-10"
+              },
+              {
+                "type": "Operation",
+                "value": "read_a527"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 3.8650180952380953,
+          "samples": 21,
+          "observations_sha256": "3fc2c658e44aaa9b7b956e3048c61cf7470570af3db3fd06355e6a43cbf8d63c",
+          "snapshot_sha256": "a1c80c09edc0e03f749d00b94dcf91fc54cd2aa1c22c7292cb61968cb3be0655",
+          "receipt_id": "fff57d02b9040ac30b35c7dd06ff189f6ac9c4efb5efa1f77e30831c4ff2b0f8"
+        },
+        {
+          "asset": "PG-24",
+          "role": "grip_pressure",
+          "unit": "bar(g)",
+          "independent": true,
+          "source": "pressure_transducer",
+          "tool": "read_b491",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:PG-24"
+              },
+              {
+                "type": "Operation",
+                "value": "read_b491"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 3.838836666666667,
+          "samples": 21,
+          "observations_sha256": "bc461381ab79e82ade8d1b6ebc0167996884a0d0d1f6c388679d4d87fd60745f",
+          "snapshot_sha256": "a1c80c09edc0e03f749d00b94dcf91fc54cd2aa1c22c7292cb61968cb3be0655",
+          "receipt_id": "cdb404ba88ede98da3a78588250d7edb754d995bb5a93b79d7ecab883cc87247"
+        },
+        {
+          "asset": "GF-24",
+          "role": "grip_force",
+          "unit": "N",
+          "independent": true,
+          "source": "load_cell",
+          "tool": "read_d604",
+          "operation_ref": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "urn:a2m:diecast:reconfig:sm:GF-24"
+              },
+              {
+                "type": "Operation",
+                "value": "read_d604"
+              }
+            ]
+          },
+          "window_s": [
+            5.0,
+            6.0
+          ],
+          "mean": 96.48046571428571,
+          "samples": 21,
+          "observations_sha256": "461f3650205af607bc93184e72c3f7d970a602d7ce4e1ba0ef230871ea872b73",
+          "snapshot_sha256": "a1c80c09edc0e03f749d00b94dcf91fc54cd2aa1c22c7292cb61968cb3be0655",
+          "receipt_id": "697b0548533917593e0c43589edfa372ef0c32f82582eb7049c828c29f07f342"
+        }
+      ]
+    }
+  }
+}

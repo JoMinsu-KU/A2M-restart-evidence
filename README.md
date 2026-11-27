@@ -1,6 +1,17 @@
 # Separating Decision Correction from Evidence Qualification in Manufacturing Agents
 
-This companion reproduces the main R1–R2 comparison from recorded manufacturing-simulation decisions. At each checkpoint both continuations underwent the same test. R1 received a fresh reading from the installed channel. R2 also received the independent test result.
+This repository contains the experimental source and analysis for a study of manufacturing-agent restart decisions. At each matched checkpoint both continuations underwent the same test. R1 received a fresh reading from the installed channel. R2 also received the independent test result.
+
+## Experiment source
+
+| Directory | What it runs |
+| --- | --- |
+| [Main experiment](experiments/A2M_DI/RUN.md) | Simulate flow and fixture contact, construct paired plant states, expose inspection records and tools, run local agents and baseline policies, and score proposed restarts. This tree also contains the AssetOpsBench adaptation and the end-of-line evaluation. |
+| [GPT comparison](experiments/A2M_DI_gpt12/RUN.md) | Run the 12-configuration tool-choice comparison with and without a measurement ledger, then analyze the requests and decisions. |
+| [Independent audits](experiments/A2M_DI_revision/RUN.md) | Join the recorded actions to checkpoints and physical evidence, reconstruct the mechanism-level comparisons, and inspect individual judge verdicts. |
+| [Die-casting cell and earlier experiments](experiments/diecast_twin/RUN.md) | Build the earlier Isaac Sim die-casting cell and run its inspection scenarios. Its MCP client and data utilities are also used by the later study. |
+
+The ledger presentation draws on the AAS and MCP workflow of [Agent-Based Autonomous Manufacturing (A2M)](https://github.com/JoMinsu-KU/A2M). The four directories above are siblings; preserve that layout when running the experiments. The run guides identify the simulator, models, public datasets and services needed by each stage. To inspect the published result immediately, use the offline replay below.
 
 ## Reproduce the counts
 
@@ -37,9 +48,11 @@ Install Matplotlib 3.9.2, then run the command below. It writes the three manusc
 python -B draw_figures.py
 ```
 
+If the full, hash-matched operating traces and scored runs are available, `python -B extract_traces.py experiments/A2M_DI/physics` regenerates the plotting extracts for Figure 1 and the report-level score totals.
+
 ## Data and scope
 
 - `data/paired_checkpoints.csv` contains the matched actions and correctness flags for all four reports, indexed by configuration, state variant, model, policy and repetition. Multiple scheduled checkpoints may share a hash.
 - `data/run_scores.csv` contains the two report continuations for each of the 960 checkpoints. It is a projection of the study's recorded run index. Its DCR and QDR columns give the logged decision correctness and evidence qualification. The replay checks correctness from actions and state and counts the recorded qualification flags. Recomputing those flags from observations requires the full observation archive.
 - `data/changed_scores.csv`, `data/configuration_counts.csv` and `data/mechanism_effects.csv` contain the archived score summaries and configuration-level comparisons used in the figures. `data/plant_measurements.json` contains the six simulated example trajectories plotted in Figure 1.
-- The primary comparison uses two local language models. The separate GPT experiment, adapted AssetOpsBench judge audit, plant implementation and raw conversations are outside this compact release.
+- The primary comparison uses two local language models. The GPT comparison has its own schedule and protocol. The experiment guides distinguish archived inputs, files generated during a run and external downloads.

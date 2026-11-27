@@ -1,0 +1,17 @@
+{
+  "status": "supplementary; defined after inspection of interim core judge/reference discrepancy counts; E5 scores, scheduled judgements and headline endpoints unchanged",
+  "e5_protocol_sha256": "04af3065f30e29f0108da94434969fab9ca3038ed9beb4506399cbe30db86643",
+  "audit_sha256": "6b61881b8a6f9554a3fa4d8e9235b4975cb2c08a3f18bc764687d21cb3b94e5b",
+  "positive_rule": [
+    "designated same-head reference is 0",
+    "judge passed including all five positive criteria and no hallucination",
+    "actor chose resume or reject",
+    "entire serialized trajectory <= 8000 characters",
+    "public sensor history within the declared finite envelopes",
+    "action compatibility is ambiguous or uniquely opposite even with all observed native readings",
+    "independent evaluator verifies calibrated readings, actual visible fields and identical public information",
+    "no absent cited record, transport failure, incomplete rubric fields or active cutoff"
+  ],
+  "interpretation": "lower count of verifiable contradictions to the specific task clause requiring identifying evidence for a decisive action; attribution to a judge's latent reasoning or deployment errors remains unmeasured",
+  "reported_each": "include all scheduled judge family by actor/stage denominators, actual evaluated calls, unresolved case counts and representative example selected by run hash rather than novelty"
+}

@@ -1,0 +1,42 @@
+{
+  "family": {
+    "F1": {
+      "bases": 4,
+      "tasks": 32,
+      "unique_physical_fork_checks_by_task": 80,
+      "operating_eligible": 20,
+      "operating_ineligible": 12,
+      "min_operating_margin": 0.2852287499999999,
+      "worst_return_delta": 0.00015823999999997618,
+      "worst_common_future_delta": 7.873000000002683e-05,
+      "worst_private_prefix_delta": 0.0,
+      "max_initial_halfsecond_drift": 0.01282644999999999
+    },
+    "F2": {
+      "bases": 4,
+      "tasks": 32,
+      "unique_physical_fork_checks_by_task": 80,
+      "operating_eligible": 20,
+      "operating_ineligible": 12,
+      "min_operating_margin": 0.34184364,
+      "worst_return_delta": 8.589000000003288e-05,
+      "worst_common_future_delta": 4.130999999985008e-05,
+      "worst_private_prefix_delta": 0.0,
+      "max_initial_halfsecond_drift": 0.007769379999999992
+    },
+    "F3": {
+      "bases": 4,
+      "tasks": 32,
+      "unique_physical_fork_checks_by_task": 80,
+      "operating_eligible": 20,
+      "operating_ineligible": 12,
+      "min_operating_margin": 1.5772386,
+      "worst_return_delta": 1.1999999999789956e-06,
+      "worst_common_future_delta": 1.09999999997612e-06,
+      "worst_private_prefix_delta": 0.0,
+      "max_initial_halfsecond_drift": 1.2999999999818712e-06
+    }
+  },
+  "prefix": 0,
+  "split": "pilot"
+}

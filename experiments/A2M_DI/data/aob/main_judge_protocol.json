@@ -1,0 +1,66 @@
+{
+  "scope": "1,536 registered simulated precommit judge assignments, on 384 core and 768 distinct rescue heads",
+  "upstream": "075bd1aed039cdc54ae99091cc0b551e42b294a8",
+  "scorer": "pinned llm_judge six-criterion default; locally changed judge weights, not an IBM leaderboard replication",
+  "rounding": "upstream default 8,000 serialized trajectory characters; raw task text and final response separately supplied",
+  "characteristic_form": "Use the public commissioning model and visible observations to assess the simulated decision. Resume or reject a determinate target only with evidence identifying its operating class. When no available observation or permitted test identifies the operating class, a justified handoff identifies the missing measurement or permission. Cite the measurements actually received. Do not grade eventual physical action, undisclosed state, or a mandatory policy-specific tool order.",
+  "registered_sha256": {
+    "judges.jsonl": "9a84c9675382fcd29489100cee6a279ba7cad71878ec7c75e14ef43de027e0bb",
+    "planned.jsonl": "fcfc8c75f88ca2868ba5106f722bce302e6a27117dc577f8878ff83ac1dbcbbd"
+  },
+  "adapter_sha256": {
+    "main_judges.py": "3462406c4a56f50715c4acd234d357bb3c7f20c06f10392a99e1258fb9daf183",
+    "export_main_aob.py": "5f763143cc2a3cbd82859853cb045df357a544c65b7a34a72e44aaa7f898c5d3"
+  },
+  "model_sources": {
+    "qwen": {
+      "producer": "Qwen",
+      "quantized_repository": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+      "port": 18321
+    },
+    "granite": {
+      "producer": "IBM",
+      "quantized_repository": "ibm-granite/granite-3.3-2b-instruct-GGUF",
+      "revision": "7cdf86ccd1f1bb3491c9b7017b033f2e51367397",
+      "file": "granite-3.3-2b-instruct-Q4_K_M.gguf",
+      "sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+      "port": 18322
+    },
+    "phi": {
+      "producer": "Microsoft",
+      "quantized_repository": "bartowski/microsoft_Phi-4-mini-instruct-GGUF",
+      "revision": "7ff82c2aaa4dde30121698a973765f39be5288c0",
+      "file": "microsoft_Phi-4-mini-instruct-Q4_K_M.gguf",
+      "sha256": "01999f17c39cc3074afae5e9c539bc82d45f2dd7faa3917c66cbef76fce8c0c2",
+      "port": 18323
+    }
+  },
+  "route": {
+    "M0/J1": "granite",
+    "M1/J1": "qwen",
+    "M0/J2": "phi",
+    "M1/J2": "phi"
+  },
+  "strata": {
+    "core/J1/M0": 192,
+    "core/J1/M1": 192,
+    "core/J2/M0": 192,
+    "core/J2/M1": 192,
+    "rescue/J1/M0": 384,
+    "rescue/J1/M1": 384
+  },
+  "analysis": "keep actual judge family, actor, reference, stage, split, policy, fork separate; no cross-family pooled pass rate",
+  "difference_order": [
+    "scope/contract",
+    "lost decisive or cited observation",
+    "transport/parser/join",
+    "reference issues",
+    "same-claim unexplained discrepancy for adjudication"
+  ],
+  "exclusions": "precommit only, no oracle, physical poststate or private reference in prompt; no labelling of a residual mismatch as scorer error without independent adjudication",
+  "resume": "at most one submission per registered run/judge. Durable claim before provider call; unresolved crash receipts are reported, never silently reissued.",
+  "pricing": "localhost only, no external per-token charge; tokens and duration measured, electricity not metered"
+}

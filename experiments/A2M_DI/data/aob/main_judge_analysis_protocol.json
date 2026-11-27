@@ -1,0 +1,12 @@
+{
+  "registered_protocol_sha256": "04af3065f30e29f0108da94434969fab9ca3038ed9beb4506399cbe30db86643",
+  "analysis_script_sha256": "87c6ea9c5892e149d8527cd7f5932883619a62f665146b49cce9760b87e0f343",
+  "population": "fixed 1,536 two-role judge assignments, 1,152 decisions, 12 sampled independent base groups; repeated forks/variants are paired",
+  "one_judge_tables": "report per actual judge, actor, policy, decision reference, core or individual rescue fork and ID/OOD; all-six-strata companion marginal",
+  "binary": "valid native six-field JSON only; crossed with the designated known precommit reference; preserve incomplete criterion, native score, invalid actor, pending, unknown gold as separate counts",
+  "disagreement": "empirical native judge binary unequal to same-head reference independently of attribution; discrepancy classification and within-cell directions retained; diagnostic discrepancy is not rate of scorer error",
+  "interval": "all cluster-bootstrap resamples under the original two-bases-per-split-and-family design, resample within each stratum; weights 1/4, 1/2, 1/4; 2.5/97.5 empirical percentiles; no normal or trace-independent approximation",
+  "missing": "unconditional fixed-denominator worst/best bounds. Observed-only estimates reported with both denominators; sampling CI of complete-case effect displayed only when all members of its group have measured endpoints",
+  "secondary_judge": "J2 vs opposite-family J1 within same core actor/run; signed difference P(J2 pass)-P(J1 pass), reverse/both transitions, no pooling across actor; when one output missing, tighten its difference bound using the known output",
+  "scope": "few-cluster descriptive intervals conditional on frozen two-per-stratum sample; no inference to a fleet or electricity cost"
+}

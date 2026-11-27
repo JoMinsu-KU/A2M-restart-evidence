@@ -1,0 +1,1 @@
+{"eligible":true,"operating_measurement":1.82419499,"unit":"L/min","threshold":1.5,"bound":"lower","physical_source_sha256":"8216a6191475842f6325b0ee5edd375757c648cd2bf27d728d4d69d155958607","reference":"separately executed no-battery operating load, last 0.5s monitored at target","raw_relative":"private/F1/ood/aca2c08f0ae145a8/hz240/v2/counterfactual.json.gz"}

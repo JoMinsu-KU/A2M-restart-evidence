@@ -1,0 +1,46 @@
+{
+  "study": "E6-v1",
+  "master_seed": 20261125,
+  "exact_models": {
+    "qwen": {
+      "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+    },
+    "granite": {
+      "repo": "ibm-granite/granite-3.3-2b-instruct-GGUF",
+      "revision": "7cdf86ccd1f1bb3491c9b7017b033f2e51367397",
+      "file": "granite-3.3-2b-instruct-Q4_K_M.gguf",
+      "sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+    }
+  },
+  "inputs": {
+    "tasks.json": "6918b80144ec749380f71c9924fc08ea22a0860df486b55bf4b8628cceb84412",
+    "server_records.json": "72cb3d5121ebb40ddec629d4612dfb4375a7257599641925821008c7afc81484",
+    "private_reference.json": "e5c4e9d97a5673906e11116138f5baf29b46bbee18406e2f059e54dbac44daa4",
+    "split.json": "44999600a51f806e97857d23bcbec86a6c80b7dabecbfd66bd749196216b7981",
+    "lineage.json": "f5a5c029bee5401a3054d042f39a321d9a012433e6000ca1db33421400393340"
+  },
+  "runner_sha256": "3901cf9e7469770c552fcf63ec244b481a06c4979dc65023a1fb4b7fa6273fc6",
+  "models": [
+    "qwen",
+    "granite"
+  ],
+  "arms": [
+    "L0",
+    "L1"
+  ],
+  "repeats": 1,
+  "temperature": 0.0,
+  "max_tokens": 26,
+  "target": "evidence admissibility; no release or postcommit estimand",
+  "action_space": "choose one genuinely available unread record, cite a named candidate, or request a new phase/time measurement",
+  "maximum_turns": "candidate count plus one, so a terminal decision remains possible",
+  "shared": "identical task, calibration, mean-pressure summary, accessible sources, clocks at millisecond precision, inference settings and allowed actions",
+  "treatment": "L0 reads faithfully serialized records; L1 organizes the same observed facts into target/record column vectors by handle, without match labels or private truth",
+  "sampling": "all 32 time-heldout acquisitions x four variants x two policies x two models; same seed within model/paired task; ordering SHA256",
+  "primary": "correct disposition (always defined for frozen tasks); qualified decision additionally requires observed matching citation for acceptance or exhaustive review for a request",
+  "statistics": "paired L1-L0 effect, nonparametric percentile CI resampling 32 acquisition clusters 5000 times per model",
+  "transport": "localhost only; failed transport attempts retained; one retry for transport failures; malformed/length/missing decision counted failure; no field execution, no safety gate"
+}

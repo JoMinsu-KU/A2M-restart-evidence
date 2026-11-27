@@ -1,0 +1,48 @@
+{
+  "scores": {
+    "L0": {
+      "n": 24,
+      "actions": {
+        "reject": 11,
+        "resume": 12,
+        "handoff": 1
+      },
+      "drives": 12,
+      "qualifying_drives": 11,
+      "failing_drives": 1,
+      "no_drive_receipts": 12,
+      "drive_outcomes_differing_from_prior_eligibility": 0
+    },
+    "L1": {
+      "n": 24,
+      "actions": {
+        "resume": 10,
+        "handoff": 2,
+        "reject": 11,
+        "no_terminal_proposal": 1
+      },
+      "drives": 10,
+      "qualifying_drives": 10,
+      "failing_drives": 0,
+      "no_drive_receipts": 13,
+      "drive_outcomes_differing_from_prior_eligibility": 0
+    },
+    "all": {
+      "n": 48,
+      "actions": {
+        "reject": 22,
+        "resume": 22,
+        "handoff": 3,
+        "no_terminal_proposal": 1
+      },
+      "drives": 22,
+      "qualifying_drives": 21,
+      "failing_drives": 1,
+      "no_drive_receipts": 25,
+      "drive_outcomes_differing_from_prior_eligibility": 0
+    }
+  },
+  "per_run_csv_sha256": "cd93d5bb809a2ebceb4db133273e804764d4454ab21b2e811961bde19b5d1cf3",
+  "raw_operating_samples_recomputed": 1100,
+  "scope": "Independent post-command 240 Hz simulator execution for every resume. Reject/handoff produce zero-drive receipts."
+}

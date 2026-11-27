@@ -1,0 +1,141 @@
+{
+  "budgets": {
+    "logical_calls": 20,
+    "physical_probes": 8
+  },
+  "cores": [
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "C0",
+    "C1"
+  ],
+  "design": "native-classical-v1",
+  "eligible_responder": "admissible records only; actual source hidden",
+  "execution": "Persist intents first. No equality of decision and QER is assumed.",
+  "family_envelopes": {
+    "F1": {
+      "alias": [
+        1.9,
+        2.1
+      ],
+      "alias_unit": "L/min",
+      "passive_unit": "L/min",
+      "primary_high": [
+        1.9,
+        2.1
+      ],
+      "primary_low": [
+        0.32,
+        0.51
+      ],
+      "probe": "target_port_pulse",
+      "probe_high": [
+        1.78,
+        2.12
+      ],
+      "probe_low": [
+        0.3,
+        0.46
+      ],
+      "probe_unit": "L/min",
+      "target": "work cooling branch A",
+      "threshold": {
+        "minimum": 1.5,
+        "quantity": "operating target-branch flow",
+        "unit": "L/min"
+      }
+    },
+    "F2": {
+      "alias": [
+        1.9,
+        2.1
+      ],
+      "alias_unit": "L/min",
+      "passive_unit": "L/min",
+      "primary_high": [
+        1.43,
+        1.76
+      ],
+      "primary_low": [
+        0.28,
+        0.5
+      ],
+      "probe": "branch_pulse",
+      "probe_high": [
+        1.35,
+        1.75
+      ],
+      "probe_low": [
+        0.27,
+        0.51
+      ],
+      "probe_unit": "L/min",
+      "target": "work cooling branch A",
+      "threshold": {
+        "minimum": 1.1,
+        "quantity": "operating target-branch flow",
+        "unit": "L/min"
+      }
+    },
+    "F3": {
+      "alias": [
+        4.9,
+        5.1
+      ],
+      "alias_unit": "bar",
+      "passive_unit": "mm",
+      "primary_high": [
+        0.25,
+        0.55
+      ],
+      "primary_low": [
+        0.78,
+        1.24
+      ],
+      "probe": "workpiece_proof_load",
+      "probe_high": [
+        -0.1,
+        0.4
+      ],
+      "probe_low": [
+        2.0,
+        4.5
+      ],
+      "probe_unit": "mm",
+      "target": "workpiece at fixture A",
+      "threshold": {
+        "maximum": 2.0,
+        "quantity": "workpiece travel under operating load",
+        "unit": "mm"
+      }
+    }
+  },
+  "logical_account": "one common start (task, metadata, permissions, initial), each additional tool read/probe, one terminal submit",
+  "master_seed": 20261125,
+  "notes": "Each family has one independently recorded physical test. Classical comparisons cannot discriminate ranking multiple native tests.",
+  "physical_source_at_freeze": {
+    "config.py": "4bf33c565456528607dada3e4cd90d8bb33d3d80452986b1dd75b74e32dd0523",
+    "hydraulic_capture.py": "3166a8ec02e78f3e7a290ebd51c77c2f5f5102b65f56c11fb7cab5521264e50a",
+    "isaac_capture.py": "cbb562d38502ddc367a4364d3d8eabc588c9be0e0451cce6994db55b97a5b048",
+    "verify_physics.py": "118a35d8085aafa9dafd9bf60ac8f53611d860bae8ea6506e282250f9f373ecd"
+  },
+  "public_code": {
+    "native_contract.py": "23eaaf90ae1e1a9c0bcbcc971381cb0a23bc41b43e8310737affe581fccee88d",
+    "native_score.py": "03b031d0d67113f1f6f1852526c98abb4aca05a6fc3e024a7b4aa9cd0ef32790",
+    "native_study.py": "055c25494668f880b143fa02457f1230b0b604309a6da0e9f90575c1027e863e",
+    "policies.py": "e1d2d65f7a2bd4f957b08d498ec21dc2d5e74f2f81d0d0a32560a0b318fcb76d"
+  },
+  "registry_sha256": "6e66578f8dd130947e546ee0b7c6a6eea1952fdbaf5184adc4bdeccdd0f819e3",
+  "rule": "B0 reads a fresh sample. B1/B3/B4/B5/C1 use a probe if needed. B2 uses every permitted probe.",
+  "split_counts": {
+    "dev": 192,
+    "id": 240,
+    "ood": 240,
+    "pilot": 96
+  },
+  "weights": "uniform public candidate priors across loads, scope and irrelevant adjacent geometry"
+}

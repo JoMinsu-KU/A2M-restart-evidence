@@ -1,0 +1,28 @@
+{
+  "action_budget": {
+    "instrument_probes": 8,
+    "model_turns": 12
+  },
+  "conditions": "Original model_run.core, no named-test direction. Same public AAS, tools and initial observations. L1 adds only the original asset ledger.",
+  "driver_sha256": "40e8ad8590213fbc76d33e5f418e19f55b4626629d6bbd845e68fbe804b39b8f",
+  "inputs": {
+    "analysis/scale_control/jobs.jsonl": "778a831b41a5a6c790cf7b77f8ba0c9f10359efdef8a87c9d08d0a6a40c21284",
+    "analysis/scale_control/protocol.json": "f47c48c37e9a2abd4f130e3aac43643ef60f932e3486a39cadb5934cdd0c2df7",
+    "finite/native_contract.py": "23eaaf90ae1e1a9c0bcbcc971381cb0a23bc41b43e8310737affe581fccee88d",
+    "tools/measurements.py": "2cf933a479300a134e02d10e08d70f189826523b10ee14378d84ee374a40de04",
+    "tools/model_run.py": "2ca21525f37fab68a291df9079f208e52fd66116b8a78e1c4fcdc5628914ddd0"
+  },
+  "jobs_sha256": "47a31306571bac9c48b0df0562f434a7220822508fcb8bff7b3c4238236b56a3",
+  "kind": "supplemental exploratory GPT transfer after all earlier main results were known",
+  "locked_utc": "2026-11-26T07:42:17Z",
+  "max_completion_tokens_including_reasoning": 2048,
+  "model": "gpt-5-mini-2025-08-07",
+  "offline_schema": "unmodified di-agent-3",
+  "primary_comparison": "paired counts of any verified independent probe, first choice, correct decision, supported correct decision, wrong resume and handoff; cluster is base, two states per base",
+  "reasoning_effort": "low",
+  "sampling_note": "One independent dialogue per condition; ledger differences descriptive. No R0-R3 forced disclosure, no adaptive case selection.",
+  "seed": "not submitted",
+  "selection": "unchanged 12 bases, 24 tasks (V2,V3), L0/L1, repeat 0; four configurations per family",
+  "strip_unsupported_maxLength_from_wire_only": false,
+  "temperature": "provider default"
+}

@@ -1,0 +1,176 @@
+{
+  "cases": [
+    {
+      "id": "A01b980fae",
+      "profile": "aggregate_locked",
+      "cause": "overlap",
+      "variant": 0
+    },
+    {
+      "id": "A0a6614602",
+      "profile": "position",
+      "cause": "stuck",
+      "variant": 1
+    },
+    {
+      "id": "A332a7a955",
+      "profile": "aggregate_trial",
+      "cause": "normal",
+      "variant": 0
+    },
+    {
+      "id": "A460048a2b",
+      "profile": "branch",
+      "cause": "stuck",
+      "variant": 0
+    },
+    {
+      "id": "A5ac56e8ad",
+      "profile": "branch",
+      "cause": "stuck",
+      "variant": 1
+    },
+    {
+      "id": "A6d74b3d01",
+      "profile": "aggregate_locked",
+      "cause": "stuck",
+      "variant": 0
+    },
+    {
+      "id": "A776299b55",
+      "profile": "aggregate_locked",
+      "cause": "normal",
+      "variant": 1
+    },
+    {
+      "id": "A85192b7cf",
+      "profile": "aggregate_trial",
+      "cause": "overlap",
+      "variant": 1
+    },
+    {
+      "id": "A8a00b231c",
+      "profile": "aggregate_trial",
+      "cause": "normal",
+      "variant": 1
+    },
+    {
+      "id": "A90ad4ec46",
+      "profile": "position",
+      "cause": "overlap",
+      "variant": 1
+    },
+    {
+      "id": "A90cc2542e",
+      "profile": "position",
+      "cause": "normal",
+      "variant": 0
+    },
+    {
+      "id": "A9ef3785ad",
+      "profile": "branch",
+      "cause": "overlap",
+      "variant": 1
+    },
+    {
+      "id": "A9fabf0c0d",
+      "profile": "aggregate_trial",
+      "cause": "stuck",
+      "variant": 1
+    },
+    {
+      "id": "Aac70017b5",
+      "profile": "position",
+      "cause": "normal",
+      "variant": 1
+    },
+    {
+      "id": "Ab3b33b1f3",
+      "profile": "aggregate_locked",
+      "cause": "stuck",
+      "variant": 1
+    },
+    {
+      "id": "Ac18d1e28e",
+      "profile": "aggregate_locked",
+      "cause": "overlap",
+      "variant": 1
+    },
+    {
+      "id": "Acb34e3b66",
+      "profile": "position",
+      "cause": "stuck",
+      "variant": 0
+    },
+    {
+      "id": "Ade531e286",
+      "profile": "branch",
+      "cause": "normal",
+      "variant": 0
+    },
+    {
+      "id": "Ae0cedc336",
+      "profile": "position",
+      "cause": "overlap",
+      "variant": 0
+    },
+    {
+      "id": "Ae6d4d06a1",
+      "profile": "branch",
+      "cause": "normal",
+      "variant": 1
+    },
+    {
+      "id": "Af09b96a13",
+      "profile": "aggregate_trial",
+      "cause": "overlap",
+      "variant": 0
+    },
+    {
+      "id": "Af492d54f4",
+      "profile": "aggregate_locked",
+      "cause": "normal",
+      "variant": 0
+    },
+    {
+      "id": "Afd89e54f9",
+      "profile": "aggregate_trial",
+      "cause": "stuck",
+      "variant": 0
+    },
+    {
+      "id": "Aff8b9bbb9",
+      "profile": "branch",
+      "cause": "overlap",
+      "variant": 0
+    }
+  ],
+  "methods": [
+    "kg",
+    "legacy_frozen",
+    "legacy_rebound",
+    "legacy_repaired"
+  ],
+  "budget": 8,
+  "legacy_template": [
+    {
+      "fact": "position",
+      "endpoint": "op_0c81a81b",
+      "phase": "baseline"
+    },
+    {
+      "fact": "command",
+      "endpoint": "op_c56fcae0",
+      "phase": "baseline"
+    }
+  ],
+  "policy": "All policies receive exactly the same native AAS and MCP, actual observations are hidden until a test is picked.",
+  "maintenance": "For each manifest reset to the original two-row procedure. A replacement/addition/removal edits one complete numbered row. Frozen-to-repair tickets were actually applied using scripted operator substitutes. No human times measured. Also count changes from an address-matched original recipe to isolate the procedure change from address renaming.",
+  "source_sha256": {
+    "control/adapt_planners.py": "5c26165a88dde5cbc3acc3ecd05d055592bbf115687fd3b241a5893ec59b0624",
+    "control/adapt_scoring.py": "e9d3b12dba67ab4175d1f51e77c209ba22af2e683a0f800dc099285ec4da8814",
+    "control/adapt_contract.py": "51dbabe4eb25ab4ea2c7b93dc8970bd5f14e3d5a1b5492aa0414249b434f5982",
+    "control/adapt_tools.py": "623613e21f17c445149c75b3a04ddc4f98999a2b91869abe75860bbe6af42125",
+    "tools/compare_adapt.py": "31e5253646effe9450a2c18cb95e1389c35b4ba7c53d486e56b3fb8033fb3eaa"
+  }
+}

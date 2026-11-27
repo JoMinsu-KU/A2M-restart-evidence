@@ -1,0 +1,3 @@
+# Source fingerprints and data manifests are computed over the archived bytes.
+/experiments/** -text
+/data/** -text

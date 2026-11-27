@@ -1,0 +1,10 @@
+{
+  "sessions": 48,
+  "identical_nonledger_first_requests": 24,
+  "verified_unique_provider_responses": 95,
+  "finish_reasons": {
+    "stop": 94,
+    "length": 1
+  },
+  "all_executed_model_tool_choices_verified_against_mcp_receipts": true
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "units": "m, m2, m3, kg",
+  "source": "jaibirphour, HPDC Mold Assemble, CC BY 4.0, Cad Crowd",
+  "source_mesh": "/Mold/Moving/CADmm/Default_54/tn__Trackhousingspikepart_wLDJ/Mesh",
+  "source_photo": "comp.png / comp1.png in original ZIP",
+  "cavity_count": 2,
+  "per_part_volume_m3": 4.610237968463575e-05,
+  "volume_m3": 9.22047593692715e-05,
+  "cavity_volume_m3": 9.22047593692715e-05,
+  "per_part_projected_area_m2": 0.006128480000000001,
+  "cavities_projected_area_m2": 0.012256960000000003,
+  "projected_area_m2": 0.02610948,
+  "shot_projected_area_m2": 0.02610948,
+  "runner_volume_m3": 0.0001947686456044836,
+  "runner_includes_biscuit": true,
+  "biscuit_region_volume_m3": 6.169245322308657e-05,
+  "shot_volume_m3": 0.0002869734049737551,
+  "gate_area_m2": 0.00012599999999963302,
+  "gate_area_scope": "Sum for BOTH sides. 1 mm raster Z spacing times throat height of each thin gate land next to the measured CAD housing border. Interrupted sections excluded. Approximation of effective flow area.",
+  "gate_area_by_side_m2": {
+    "-1": 6.299999999981357e-05,
+    "1": 6.299999999981944e-05
+  },
+  "biscuit_region_scope": "Portion of reconstructed feed inside r<=37.5 mm around sleeve centre, includes transition into runner; rear plane x=45 mm is assumed.",
+  "geometry_source": {
+    "Primary": "Watertight positive Parasolid, 11406 original source faces; volume enclosed by triangle mesh.",
+    "Paired": "Mirrored primary in the matching second cavity; positive part absent on that side. Moving-tool face depth symmetry checked within the product envelope.",
+    "Runner": "Cavity-facing depth sampled on the original moving steel, capped at nominal x=0 parting plane; circular biscuit capped at the lesser of stationary face and x=45 mm. Outboard overflows excluded.",
+    "projected_area": "Union of both positive parts and connected feed normal to X, rasterized at 0.1 and 0.2 mm and extrapolated.",
+    "fill_order": "Mass-ranked connected-distance ordering within the reconstructed runner and original housing shell. Geometric visualization, not CFD."
+  },
+  "paired_face_symmetry_p95_mm": 0.013957404302604597,
+  "section_pitch_mm": 1.0,
+  "primary_bounds_m": [
+    [
+      -0.03216120147704779,
+      -0.15216018913567936,
+      -0.04804862629033225
+    ],
+    [
+      0.032158802032473705,
+      -0.08784018944085512,
+      0.06250137196325171
+    ]
+  ],
+  "paired_bounds_m": [
+    [
+      -0.03216120147704779,
+      0.08784018944085512,
+      -0.04804862629033225
+    ],
+    [
+      0.032158802032473705,
+      0.15216018913567936,
+      0.06250137196325171
+    ]
+  ],
+  "runner_bounds_m": [
+    [
+      -0.017208727358701083,
+      -0.0995,
+      -0.1605
+    ],
+    [
+      0.045,
+      0.0995,
+      0.0495
+    ]
+  ],
+  "shot_bounds_m": [
+    [
+      -0.03216120147704779,
+      -0.15216018913567936,
+      -0.1605
+    ],
+    [
+      0.045,
+      0.15216018913567936,
+      0.06250137196325171
+    ]
+  ],
+  "primary_center_of_mass_m": [
+    0.00024022870235053045,
+    -0.12003828774351315,
+    0.009695416346296969
+  ],
+  "assumed_aluminium_density_kg_m3": 2680.0,
+  "per_part_mass_kg": 0.1235543775548238,
+  "shot_mass_kg": 0.7690887253296637,
+  "fill_samples": 13692,
+  "component_ids": {
+    "0": "runner and biscuit",
+    "1": "original housing",
+    "2": "paired housing"
+  },
+  "pose": "Closed die at origin; positive X faces shot end, moving half opens toward negative X. Add cell mount +1.35 m to local Z."
+}
