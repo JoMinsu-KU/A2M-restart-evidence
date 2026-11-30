@@ -154,12 +154,13 @@ def decision_changes():
     line(ax,.025,-.015,6.96,-.015,color=RULE,lw=.65)
     label(ax,.03,-.17,"(c)  Restart requests by operating eligibility",size=11,bold=True)
     label(ax,6.94,-.17,"480 checkpoints per group and arm",color=SUB,ha="right")
-    xstart,span=1.55,4.55
-    for variant,state,y in (("V2","Eligible",-.48),("V3","Ineligible",-.77)):
+    xstart,span=2.20,4.50
+    for variant,outcome,y in (("V2","Correct restart request (eligible)",-.48),
+                              ("V3","Wrong restart request (ineligible)",-.77)):
         den,first,last = restarts[variant]
         x1=xstart+span*first/den
         x2=xstart+span*last/den
-        label(ax,.03,y,state,bold=True)
+        label(ax,.03,y,outcome,bold=True)
         line(ax,x1,y,x2,y,color=SUB,lw=1.2)
         ax.plot(x1,y,marker="o",markersize=5.7,markerfacecolor="white",markeredgecolor=INK,markeredgewidth=1.15)
         ax.plot(x2,y,marker="o",markersize=5.7,markerfacecolor=INK,markeredgecolor=INK)
