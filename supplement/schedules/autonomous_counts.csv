@@ -1,0 +1,5 @@
+model,presentation,n,correct,qualified,wrong_restart,handoff,handoff_resolvable,handoff_unresolvable
+M0,L0,1440,837,526,488,114,38,76
+M0,L1,1440,861,523,511,63,32,31
+M1,L0,1440,489,274,65,590,444,146
+M1,L1,1440,303,186,33,944,706,238

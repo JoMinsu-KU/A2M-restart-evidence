@@ -1,3 +1,7 @@
 # Source fingerprints and data manifests are computed over the archived bytes.
 /experiments/** -text
 /data/** -text
+/supplement/** -text
+/draw_figures.py -text
+/paired_audit.py -text
+/recheck_report_collisions.py -text
