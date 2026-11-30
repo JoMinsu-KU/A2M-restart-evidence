@@ -1,0 +1,11 @@
+# Sensor-interval audit of the bundled IBM demos
+
+Run `python -B audit_ibm_intervals.py` from this directory. Python 3.10+ and the standard library suffice. The script inventories the numbered demos under `src/couchdb/scenarios_data` at IBM AssetOpsBench commit `075bd1aed039cdc54ae99091cc0b551e42b294a8`, classifies their reference formats, filters observations by asset and named sensor, and recomputes the observed endpoints. `verified_intervals.json` contains the expected result. Supplying `--checkout PATH` also checks the inventory and every included file against the original Git objects, independent of Git checkout line endings.
+
+The numbered demos are scenarios 1, 2 and 3. The first two have scalar count references. Scenario 3 asks for observations of a single named channel throughout its full available history. The default, unnumbered prompt has no reference file. The suite runner accepts an external corpus. Its selectors, later releases and separate Hugging Face task descriptions are outside this file-based census.
+
+`ibm_demo_inputs.zip` provides IBM's unchanged questions, references, scenario manifests and the sensor, registry and work-order fixtures needed for the interval calculation. The embedded `LICENSE` is the upstream Apache-2.0 license. The study added `upstream_index.json`, which lists the entire tracked scenario-fixture tree and SHA-256 digests for all supplied upstream files. Original fixture paths are preserved.
+
+`recorded_native_score.json` contains the procedural answer and recorded native static scorer fields from the original evaluation run. The Python replay recomputes the six fields determined by the records and checks the scorer's field-by-field outcome. The recorded seventh field is the output of the preceding anomaly detector. The full detector and scorer can be rerun with the existing `native_examples.py` reproduction script and its upstream environment.
+
+[IBM scenario files at the pinned revision](https://github.com/IBM/AssetOpsBench/tree/075bd1aed039cdc54ae99091cc0b551e42b294a8/src/couchdb/scenarios_data) · [Reference answer](https://raw.githubusercontent.com/IBM/AssetOpsBench/075bd1aed039cdc54ae99091cc0b551e42b294a8/src/couchdb/scenarios_data/scenario_3/groundtruth.txt)

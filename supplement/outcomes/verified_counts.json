@@ -1,0 +1,205 @@
+{
+  "autonomous": {
+    "groups": {
+      "M0/L0": {
+        "n": 1440,
+        "correct": 837,
+        "resolvable": 1080,
+        "qualified": 526,
+        "ineligible": 540,
+        "wrong_restart": 488,
+        "handoffs": 114,
+        "resolvable_handoffs": 38,
+        "unresolvable": 360,
+        "unresolvable_handoffs": 76
+      },
+      "M0/L1": {
+        "n": 1440,
+        "correct": 861,
+        "resolvable": 1080,
+        "qualified": 523,
+        "ineligible": 540,
+        "wrong_restart": 511,
+        "handoffs": 63,
+        "resolvable_handoffs": 32,
+        "unresolvable": 360,
+        "unresolvable_handoffs": 31
+      },
+      "M1/L0": {
+        "n": 1440,
+        "correct": 489,
+        "resolvable": 1080,
+        "qualified": 274,
+        "ineligible": 540,
+        "wrong_restart": 65,
+        "handoffs": 590,
+        "resolvable_handoffs": 444,
+        "unresolvable": 360,
+        "unresolvable_handoffs": 146
+      },
+      "M1/L1": {
+        "n": 1440,
+        "correct": 303,
+        "resolvable": 1080,
+        "qualified": 186,
+        "ineligible": 540,
+        "wrong_restart": 33,
+        "handoffs": 944,
+        "resolvable_handoffs": 706,
+        "unresolvable": 360,
+        "unresolvable_handoffs": 238
+      }
+    },
+    "permitted": 4320,
+    "required_and_permitted": 1440,
+    "selected_probes": 0,
+    "failed_operating_limits": 1097
+  },
+  "gpt12": {
+    "L0": {
+      "n": 24,
+      "first_selected_test": 23,
+      "test_returned": 23,
+      "correct": 22,
+      "qualified": 22,
+      "ineligible": 12,
+      "wrong_restart": 1,
+      "commands": 12,
+      "operating_limit_met": 11,
+      "actions": {
+        "resume": 12,
+        "reject": 11,
+        "handoff": 1
+      }
+    },
+    "L1": {
+      "n": 24,
+      "first_selected_test": 24,
+      "test_returned": 24,
+      "correct": 21,
+      "qualified": 21,
+      "ineligible": 12,
+      "wrong_restart": 0,
+      "commands": 10,
+      "operating_limit_met": 10,
+      "actions": {
+        "resume": 10,
+        "reject": 11,
+        "no_decision": 1,
+        "handoff": 2
+      }
+    }
+  },
+  "judge": {
+    "by_judge": {
+      "granite": {
+        "assessments": 576,
+        "verdicts": {
+          "pass": 575,
+          "parse_error": 1
+        },
+        "flagged_by_kind": {
+          "only_opposite_action_compatible": 161,
+          "multiple_actions_still_compatible": 180
+        }
+      },
+      "phi": {
+        "assessments": 384,
+        "verdicts": {
+          "pass": 380,
+          "fail": 4
+        },
+        "flagged_by_kind": {
+          "only_opposite_action_compatible": 40,
+          "multiple_actions_still_compatible": 125
+        }
+      },
+      "qwen": {
+        "assessments": 576,
+        "verdicts": {
+          "fail": 316,
+          "pass": 258,
+          "parse_error": 2
+        },
+        "flagged_by_kind": {
+          "only_opposite_action_compatible": 85,
+          "multiple_actions_still_compatible": 55
+        }
+      }
+    },
+    "distinct_proposals": 1152,
+    "distinct_flagged_proposals": 505
+  },
+  "factory": {
+    "tasks": 128,
+    "target_acquisitions": 32,
+    "exhaustive_rule_correct": 128,
+    "first_candidate_rule_correct": 113,
+    "samples_by_channel": {
+      "pressure": 4475,
+      "current": 4475
+    },
+    "groups": {
+      "autonomous/granite/L0": {
+        "n": 128,
+        "qualified": 32,
+        "requested": 32,
+        "opened": 0,
+        "externally_supplied": 0
+      },
+      "autonomous/granite/L1": {
+        "n": 128,
+        "qualified": 32,
+        "requested": 32,
+        "opened": 0,
+        "externally_supplied": 0
+      },
+      "autonomous/qwen/L0": {
+        "n": 128,
+        "qualified": 32,
+        "requested": 128,
+        "opened": 0,
+        "externally_supplied": 0
+      },
+      "autonomous/qwen/L1": {
+        "n": 128,
+        "qualified": 32,
+        "requested": 128,
+        "opened": 0,
+        "externally_supplied": 0
+      },
+      "supplied_observations/granite/L0": {
+        "n": 32,
+        "qualified": 14,
+        "requested": 8,
+        "opened": 0,
+        "externally_supplied": 40,
+        "prior_qualified_same_tasks": 8
+      },
+      "supplied_observations/granite/L1": {
+        "n": 32,
+        "qualified": 14,
+        "requested": 8,
+        "opened": 0,
+        "externally_supplied": 40,
+        "prior_qualified_same_tasks": 8
+      },
+      "supplied_observations/qwen/L0": {
+        "n": 32,
+        "qualified": 26,
+        "requested": 24,
+        "opened": 0,
+        "externally_supplied": 40,
+        "prior_qualified_same_tasks": 8
+      },
+      "supplied_observations/qwen/L1": {
+        "n": 32,
+        "qualified": 30,
+        "requested": 26,
+        "opened": 0,
+        "externally_supplied": 40,
+        "prior_qualified_same_tasks": 8
+      }
+    }
+  }
+}

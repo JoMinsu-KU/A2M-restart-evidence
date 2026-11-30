@@ -8,7 +8,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
-from matplotlib.patches import FancyArrowPatch
+from matplotlib.patches import FancyArrowPatch, Patch
 from matplotlib.ticker import FixedLocator
 
 HERE = Path(__file__).resolve().parent
@@ -67,7 +67,7 @@ def fork_design():
     arms=[("R0","Test notice and elapsed time"),
           ("R1","R0 + fresh installed-channel reading"),
           ("R2","R1 + independent test response"),
-          ("R3","R2 + public-model interpretation")]
+          ("R3","R2 + calibration-model interpretation")]
     mid=(ys[0]+ys[-1])/2
     line(ax,1.51,mid,1.79,mid,color=SUB)
     line(ax,1.79,ys[-1],1.79,ys[0],color=SUB)
@@ -112,64 +112,50 @@ def outcome_data():
 
 
 def decision_changes():
-    cells,primary,recorded,restarts=outcome_data()
-    extension=1.17
-    fig,ax=canvas(2.13+extension)
-    ax.set_ylim(-extension,2.13)
-    label(ax,.03,1.99,"(a)  Paired decisions",size=11,bold=True)
-    label(ax,3.48,1.99,"(b)  Change in score",size=11,bold=True)
-    line(ax,3.30,.14,3.30,1.92,color=GRID,lw=.7)
-    cx=[1.65,2.64]; cy=[1.00,.41]
-    label(ax,2.14,1.66,"With independent reading (R2)",ha="center",size=8.7)
-    for x,s in zip(cx,("Correct","Other")):
-        label(ax,x,1.40,s,ha="center",size=8.6,bold=True)
-    label(ax,.03,1.42,"Installed",size=8.6)
-    label(ax,.03,1.23,"reading (R1)",size=8.6)
-    for y,s in zip(cy,("Correct","Other")):
-        label(ax,1.02,y,s,ha="right",size=8.5,bold=True)
-    line(ax,1.14,1.26,3.13,1.26,color=SUB,lw=.8)
-    line(ax,1.14,.705,3.13,.705,color=GRID,lw=.6)
-    line(ax,1.14,.13,3.13,.13,color=SUB,lw=.8)
-    for i,row in enumerate((1,0)):
-        for j,col in enumerate((1,0)):
-            x,y=cx[j],cy[i]
-            label(ax,x,y,str(cells[row,col]),size=17,bold=True,ha="center")
-    n=sum(cells.values()); r1=cells[1,1]+cells[1,0]; r2=cells[1,1]+cells[0,1]
-    qual1,qual2 = recorded[0][1],recorded[1][1]
-    actions=100*(r2-r1)/n; evidence=100*(qual2-qual1)/n
-    if abs(actions-float(primary["difference_pp"]))>1e-9:raise ValueError("Contrast mismatch")
-    x0=3.51; unit=.0455
-    for y,val,name,detail in [(1.14,actions,"Correct decisions",f"{r1} to {r2} of {n}"),
-                              (.48,evidence,"Evidence-qualified decisions",f"{qual1} to {qual2} of {n}")]:
-        label(ax,x0,y+.40,name,size=9.3,bold=True)
-        label(ax,x0,y+.205,detail,color=SUB,size=8.4)
-        line(ax,x0,y,x0+val*unit,y,color=INK,lw=3.8)
-        label(ax,x0+val*unit+.12,y,f"+{val:.2f} pp",bold=True,size=9.05,
-              bbox=dict(facecolor="white",edgecolor="none",pad=.55))
-    line(ax,x0,.267,x0+60*unit,.267,color=RULE,lw=.6)
-    for tick in (0,20,40,60):
-        x=x0+tick*unit
-        line(ax,x,.267,x,.225,color=RULE,lw=.6)
-        label(ax,x,.115,str(tick),ha="center",color=SUB)
-    line(ax,.025,-.015,6.96,-.015,color=RULE,lw=.65)
-    label(ax,.03,-.17,"(c)  Restart requests by operating eligibility",size=11,bold=True)
-    label(ax,6.94,-.17,"480 checkpoints per group and arm",color=SUB,ha="right")
-    xstart,span=1.55,4.55
-    for variant,state,y in (("V2","Eligible",-.48),("V3","Ineligible",-.77)):
-        den,first,last = restarts[variant]
-        x1=xstart+span*first/den
-        x2=xstart+span*last/den
-        label(ax,.03,y,state,bold=True)
-        line(ax,x1,y,x2,y,color=SUB,lw=1.2)
-        ax.plot(x1,y,marker="o",markersize=5.7,markerfacecolor="white",markeredgecolor=INK,markeredgewidth=1.15)
-        ax.plot(x2,y,marker="o",markersize=5.7,markerfacecolor=INK,markeredgecolor=INK)
-        label(ax,x1-.10,y,f"R1  {first} ({100*first/den:.1f}%)",ha="right")
-        label(ax,x2+.10,y,f"R2  {last} ({100*last/den:.1f}%)",bold=True)
-    line(ax,xstart,-.94,xstart+span,-.94,color=RULE,lw=.65)
-    for percent in (0,25,50,75,100):
-        x=xstart+span*percent/100
-        line(ax,x,-.94,x,-.98,color=RULE,lw=.65)
-        label(ax,x,-1.075,f"{percent}%",ha="center",color=SUB)
+    cells, _, _, restarts = outcome_data()
+    with (DATA / "paired_checkpoints.csv").open(encoding="utf-8-sig", newline="") as stream:
+        records = list(csv.DictReader(stream))
+    fig = plt.figure(figsize=(WIDTH, 2.96))
+    arms = ("R0", "R1", "R2", "R3")
+    xpos = range(len(arms))
+    for i, (model, name) in enumerate((("M0", "Qwen2.5-3B"), ("M1", "Granite-3.3-2B"))):
+        ax = fig.add_axes([.102 + .491*i, .278, .390, .485])
+        ax.set_axisbelow(True)
+        ax.set_ylim(0,105)
+        ax.set_xlim(-.51, 3.51)
+        ax.set_yticks([0,25,50,75,100])
+        ax.set_xticks(list(xpos), arms)
+        ax.set_title(name, fontsize=11, fontweight="bold", loc="left", pad=3)
+        if i == 0:
+            ax.set_ylabel("Restart requests (%)", fontsize=10)
+        for variant, offset, fill in (("V2", -.155, "white"), ("V3", .155, SUB)):
+            group = [r for r in records if r["model"] == model and r["variant"] == variant]
+            if len(group) != 240:
+                raise ValueError("Unbalanced state/model group")
+            rates = [100 * sum(r[arm + "_action"] == "resume" for r in group) / len(group)
+                     for arm in arms]
+            ax.bar([x + offset for x in xpos], rates, width=.285, color=fill,
+                   edgecolor=INK, linewidth=1.05, zorder=2)
+        ax.grid(axis="y", color=GRID, linewidth=.65)
+        ax.tick_params(axis="both", length=2.2, width=.65, pad=2.5, labelsize=10)
+        for name in ("bottom", "left"):
+            ax.spines[name].set_linewidth(.65)
+            ax.spines[name].set_color(RULE)
+        ax.spines[["top","right"]].set_visible(False)
+    legend = [Patch(facecolor="white",edgecolor=INK,label="Eligible state"),
+              Patch(facecolor=SUB,edgecolor=INK,label="Ineligible state")]
+    fig.legend(handles=legend,loc="upper center",bbox_to_anchor=(.52,.992),ncol=2,
+               frameon=False,handlelength=1.4,columnspacing=2.1,handletextpad=.5,fontsize=10)
+    fig.add_artist(Line2D([.01,.99],[.153,.153],transform=fig.transFigure,linewidth=.65,color=RULE))
+    # The primary contrast is a pooled result; the state split is exploratory.
+    first = cells[1,1] + cells[1,0]
+    last = cells[1,1] + cells[0,1]
+    n = sum(cells.values())
+    n_bad, before, after = restarts["V3"]
+    fig.text(.014,.077, "R1 to R2", fontsize=10, fontweight="bold", va="center")
+    fig.text(.137,.077, f"Correct decisions   {first}/{n} to {last}/{n}",fontsize=10,va="center")
+    fig.text(.530,.077, f"Wrong restart requests   {before}/{n_bad} to {after}/{n_bad}",
+             fontsize=10,va="center")
     save(fig,"decision_changes")
 
 
@@ -215,7 +201,7 @@ def plant_measurements():
             ax.set_xlim(xlimits);ax.xaxis.set_major_locator(FixedLocator(xticks))
             ax.tick_params(axis="both",length=2.3,pad=2.5,width=.65,labelsize=10)
             if i<2:ax.tick_params(axis="x",labelbottom=False)
-            ax.set_ylabel("L/min" if i<2 else ("bar" if j==0 else "mm"),fontsize=10,labelpad=2.1)
+            ax.set_ylabel("L/min" if i<2 else ("bar" if j==0 else "Δx (mm)" if j==1 else "x (mm)"),fontsize=10,labelpad=2.1)
             ax.spines[["top","right"]].set_visible(False)
             for sp in ("left","bottom"):
                 ax.spines[sp].set_color(RULE);ax.spines[sp].set_linewidth(.65)
@@ -236,3 +222,4 @@ if __name__=="__main__":
     fork_design()
     decision_changes()
     plant_measurements()
+

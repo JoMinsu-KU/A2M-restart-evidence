@@ -2,6 +2,12 @@
 
 This repository contains the experimental source and analysis for a study of manufacturing-agent restart decisions. At each matched checkpoint both continuations underwent the same test. R1 received a fresh reading from the installed channel. R2 also received the independent test result.
 
+## Review checks for state discrimination
+
+R0 through R3 all tell the model that the same independent test was applied. R1 reports the installed channel, R2 adds the independent result, and R3 adds a calibration-based interpretation. Among 960 scheduled model decisions, restart requests rose from 235 under R1 to 640 under R2. At R2 the models requested restart in 338/480 eligible and 302/480 ineligible states. The 7.5 percentage point gap is a post hoc state comparison.
+
+Run `python -B paired_audit.py` for the configuration-cluster bootstrap, opposite-state twins and duplicate-checkpoint checks. [Figure sources](FIGURES.md) document the three plots. The [review supplement](supplement/README.md) includes row-level outcome extracts, initial-to-report decision counts, complete report packets, the 14B state split, the identical-report control, and a self-contained replay of the three bundled IBM demonstrations.
+
 ## Experiment source
 
 | Directory | What it runs |

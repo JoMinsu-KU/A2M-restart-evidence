@@ -1,0 +1,60 @@
+{
+  "scheduled_completions": 96,
+  "valid": 96,
+  "unique_response_ids": 96,
+  "archive_input_sha256": "8b7d279578789e5539d88d074fd8e5f19254dc020dfeb2ca01208a76738452e1",
+  "completion_file_sha256": "2159d5be59bf22f1bc51f685bb6f56cecc69f86ae62b82a830c2cb3826d7a418",
+  "comparisons": {
+    "ALL": {
+      "same_R1": {
+        "comparisons": 24,
+        "different_actions": 3,
+        "different_correctness": 3
+      },
+      "same_R2": {
+        "comparisons": 24,
+        "different_actions": 2,
+        "different_correctness": 2
+      },
+      "different_R1_R2_shared_seed": {
+        "comparisons": 48,
+        "different_actions": 23,
+        "different_correctness": 23
+      }
+    },
+    "M0": {
+      "same_R1": {
+        "comparisons": 12,
+        "different_actions": 3,
+        "different_correctness": 3
+      },
+      "same_R2": {
+        "comparisons": 12,
+        "different_actions": 1,
+        "different_correctness": 1
+      },
+      "different_R1_R2_shared_seed": {
+        "comparisons": 24,
+        "different_actions": 16,
+        "different_correctness": 16
+      }
+    },
+    "M1": {
+      "same_R1": {
+        "comparisons": 12,
+        "different_actions": 0,
+        "different_correctness": 0
+      },
+      "same_R2": {
+        "comparisons": 12,
+        "different_actions": 1,
+        "different_correctness": 1
+      },
+      "different_R1_R2_shared_seed": {
+        "comparisons": 24,
+        "different_actions": 7,
+        "different_correctness": 7
+      }
+    }
+  }
+}

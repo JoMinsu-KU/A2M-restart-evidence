@@ -1,0 +1,72 @@
+{
+  "commit": "075bd1aed039cdc54ae99091cc0b551e42b294a8",
+  "collection": "src/couchdb/scenarios_data",
+  "numbered_demos_screened": 3,
+  "inventory": [
+    {
+      "scenario": "scenario_1",
+      "reference_type": "scalar count",
+      "reference": 2
+    },
+    {
+      "scenario": "scenario_2",
+      "reference_type": "scalar count",
+      "reference": 1
+    },
+    {
+      "scenario": "scenario_3",
+      "reference_type": "full-history interval"
+    }
+  ],
+  "unscored_default_has_reference": false,
+  "eligible_full_history_intervals": 1,
+  "discrepancies": 1,
+  "intervals": [
+    {
+      "scenario": "scenario_3",
+      "computed": {
+        "work_order": "1000045",
+        "asset": "Chiller 6",
+        "sensor": "Chiller 6 Condenser Water Flow",
+        "observations": 2876,
+        "start": "2020-06-01T00:00:00",
+        "end": "2020-06-30T23:45:00"
+      },
+      "reference_start": "2020-06-01T00:00:00",
+      "reference_end": "2020-06-26T11:14:36",
+      "asset_rows": 2896,
+      "distinct_channel_timestamps": 2876,
+      "observations_before_reference_start": 0,
+      "observations_after_reference_end": 435,
+      "source_rows_at_reference_end": [
+        {
+          "source": "shared/iot/chiller_6.json",
+          "zero_based_row": 2895,
+          "fields": [
+            "Chiller 6 Run Status",
+            "asset_id",
+            "timestamp"
+          ]
+        }
+      ],
+      "last_stored_asset_row_time": "2020-06-26T11:14:36",
+      "first_channel_record": [
+        "shared/iot/chiller_6.json",
+        0
+      ],
+      "last_channel_record": [
+        "shared/iot/chiller_6.json",
+        2875
+      ],
+      "differs_from_full_observed_interval": true,
+      "native_recorded_scorer": "static_json",
+      "native_recorded_pass": false,
+      "native_recorded_score": 0.857,
+      "accepted_fields": 6,
+      "fields": 7,
+      "rejected_fields": [
+        "answer.end"
+      ]
+    }
+  ]
+}

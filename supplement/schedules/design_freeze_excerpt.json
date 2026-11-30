@@ -1,0 +1,21 @@
+{
+  "design_reference": {
+    "file": "A2M_Final_Experiment_Spec_KO.md",
+    "sha256": "97c5f7022e65d6a84bc607badab868cb59b1738a166374d4788fd2116c63d522",
+    "location": "Section 5.4, line 293 (1-based)",
+    "source_file_mtime_utc": "2026-11-25T13:42:34+00:00",
+    "verbatim_ko": "실용적 효과의 참고 기준은 E3의 절대 차이 **10%p**로 둔다. 이는 데이터 확인 전 정한 해석 기준이며, 10%p를 넘으면 자동으로 좋은 논문이 되는 것은 아니다. 작은 효과라도 비용·실행 실패 구조에 새로운 의미가 있으면 별도 논증이 필요하다. CI가 넓으면 “효과 없음”이 아니라 “현재 설계의 정밀도로 결론 불충분”이라고 쓴다.",
+    "translation_en": "The reference for a practically relevant effect is an absolute E3 difference of 10 percentage points. The full passage describes it as an interpretation criterion chosen before examining the data."
+  },
+  "analysis_freeze": {
+    "file": "protocols/main_rescue.json",
+    "local_file_mtime_utc": "2026-11-25T14:23:49.815272+00:00",
+    "canonical_protocol_sha256": "0495bf4739febecff5caff3ea9794a7a96e1202299a176fb17b08b00f20e4a34",
+    "algorithm_path": "tools/primary.py",
+    "algorithm_sha256_at_freeze": "0c587eb2d3a147615e152847e73c98aacb3658e9d0826c4cc32a32c7b036f7f8",
+    "first_fork_attempt_utc": "2026-11-25T14:36:15.489407+00:00",
+    "matching_attempt_rows": 7680,
+    "attempt_rows": 7680
+  },
+  "scope": "This is a retrospective excerpt of the original local design record. File timestamps and run-ledger protocol digests are internal provenance, not a publicly timestamped preregistration."
+}

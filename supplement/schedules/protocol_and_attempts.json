@@ -1,0 +1,9 @@
+{
+  "first_core_attempt_utc_epoch": 1795616630.682383,
+  "first_fork_attempt_utc_epoch": 1795617375.4894073,
+  "pinned_primary_py_sha256": "0c587eb2d3a147615e152847e73c98aacb3658e9d0826c4cc32a32c7b036f7f8",
+  "main_rescue_protocol_canonical_sha256": "0495bf4739febecff5caff3ea9794a7a96e1202299a176fb17b08b00f20e4a34",
+  "interruption_reasons": {
+    "MCP server closed before replying to initialize": 297
+  }
+}

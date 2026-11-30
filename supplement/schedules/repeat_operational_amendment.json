@@ -1,0 +1,5 @@
+{
+  "updated_utc": "2026-11-30T10:48:42.196046+00:00",
+  "valid_completions_at_amendment": 0,
+  "reason": "The first fully GPU-offloaded request timed out after 170 seconds under concurrent VRAM pressure. Original weights, runtime, per-slot context, requests, draw seeds and sample stay fixed. Use partial GPU offload (12 layers) and 8 CPU threads for the new assay; group executions by checkpoint and arm to reuse prefix cache. All within-report and between-report comparisons use the same backend for each model."
+}
