@@ -1,0 +1,17 @@
+{
+  "bootstrap": 10000,
+  "estimands": [
+    "qdec amongst resolvable per base",
+    "mean probes on all tasks per base"
+  ],
+  "frozen_before_main_policy_run": true,
+  "planned": [
+    "B1-B0",
+    "B4-B0",
+    "B4-B1",
+    "B4-B2",
+    "B5-B1"
+  ],
+  "seed": 20261125,
+  "source_sha256": "a3b6276df178c882ba11db105b717be5f7fde467f92b661685e6d3b4d4c9be64"
+}

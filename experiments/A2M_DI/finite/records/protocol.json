@@ -1,0 +1,76 @@
+{
+  "budget": {
+    "max_independent_queries": 3,
+    "weighted_budget_after_common_read": 8
+  },
+  "design": "discrete-fixture-v1",
+  "families": [
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "methods": [
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "C0",
+    "C1"
+  ],
+  "passive": [
+    "fresh read",
+    "public metadata",
+    "catalog",
+    "list_records"
+  ],
+  "rescue": {
+    "arms": [
+      "R0",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "battery": [
+      "inspect",
+      "challenge",
+      "local"
+    ],
+    "final": "fresh deterministic decision; no extra tests",
+    "prefix": "all pilot V0-V3, B0-B5; original proposal saved"
+  },
+  "scope": "finite_exact discrete development and held-out pilot only; not native simulation",
+  "seed": 20261125,
+  "sources_sha256": {
+    "independent_audit.py": "b89083d0cec104960a545d829288642b937bd3562c9e7dadd0b2babec192db77",
+    "model.py": "858c4b2aef87405d79ac9756414fbfac1f36e3e337e612d64910ee6d7da85bca",
+    "plant.py": "bcae3040eae9757b8a4c4f1b2b55ce77f2eb78491115382b6c61e36a9e556fea",
+    "policies.py": "e1d2d65f7a2bd4f957b08d498ec21dc2d5e74f2f81d0d0a32560a0b318fcb76d",
+    "run_study.py": "4f3fc604fab2843776865a2c0e1d77d4fc68673bf9675afface12a023c869492"
+  },
+  "splits": {
+    "dev": 8,
+    "pilot": 4
+  },
+  "stress": {
+    "passive_bias_bins": [
+      9,
+      17
+    ],
+    "pilot_variants": [
+      2,
+      3
+    ]
+  },
+  "variants": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ]
+}

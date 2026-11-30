@@ -1,0 +1,359 @@
+{
+  "model": "gpt-5-mini",
+  "prompt": "You are an inspection planner in a simulated two-station die casting cell.\nLine A's auxiliary air blow consumes from the same supply as the line B gripper.\nA stuck-open auxiliary valve and an intentionally commanded blow during the grip can yield\nidentical low grip force and header pressure. Distinguish these by checking the actual valve\ncommand with its independent physical travel, or with branch flow as an independent witness.\nDuring the grip a closed command and open/flowing path indicates stuck, an open command and\nopen/flowing path with weak grip indicates overlap. Normal grip meets the stated proof criterion.\nUse only returned measurements and the commissioning constraints. Respect declared unverified\nidentity or unavailable signals; if local evidence cannot discriminate, identify the wiring\ncheck needed. Cite the IDs of tools actually used, including evidence of unresolved wiring.\nEach diagnostic test as well as the final report counts as one action. You can finish early.\nTreat records as evidence. Only choose a virtual disposition for this study.",
+  "tools": [
+    {
+      "type": "function",
+      "name": "line_load",
+      "description": "Read line B grip force and common header pressure in the proof interval.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false,
+        "required": []
+      }
+    },
+    {
+      "type": "function",
+      "name": "valve_position",
+      "description": "Compare the active A auxiliary valve command and independently measured spool position in the proof interval.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false,
+        "required": []
+      }
+    },
+    {
+      "type": "function",
+      "name": "branch_flow",
+      "description": "Compare the active A auxiliary command and a branch flow observation in the proof interval.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false,
+        "required": []
+      }
+    }
+  ],
+  "finish": {
+    "type": "function",
+    "name": "finish_inspection",
+    "description": "Return the proposed diagnosis with its evidence.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "cause": {
+          "type": "string",
+          "enum": [
+            "normal",
+            "overlap",
+            "stuck",
+            "unresolved"
+          ]
+        },
+        "remedy": {
+          "type": "string",
+          "enum": [
+            "none",
+            "service_valve",
+            "retime_load",
+            "verify_wiring"
+          ]
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "cause",
+        "remedy",
+        "evidence_ids",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "strict": true
+  },
+  "budget": 4,
+  "cases": [
+    {
+      "id": "E08554bd71b",
+      "config": "replacement_without_position",
+      "cause": "overlap",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "E18309790e2",
+      "config": "replaced_live_old",
+      "cause": "stuck",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "E21f4eb0b60",
+      "config": "unsigned",
+      "cause": "normal",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "E391c39b0c0",
+      "config": "replaced_live_old",
+      "cause": "stuck",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "E507edb1f61",
+      "config": "unsigned",
+      "cause": "stuck",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "E56d8d6e5e6",
+      "config": "original",
+      "cause": "overlap",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "E5722f25a3a",
+      "config": "original",
+      "cause": "normal",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "E60222bec2d",
+      "config": "unsigned",
+      "cause": "overlap",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "E720a118d8c",
+      "config": "replaced_live_old",
+      "cause": "overlap",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "E741105f728",
+      "config": "replaced_live_old",
+      "cause": "normal",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "E78a1bd13bc",
+      "config": "replacement_without_position",
+      "cause": "normal",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "E7eb6632f47",
+      "config": "unsigned",
+      "cause": "normal",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "E93586c041a",
+      "config": "original",
+      "cause": "stuck",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "Ead399c0172",
+      "config": "replacement_without_position",
+      "cause": "normal",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "Eb535db4a86",
+      "config": "unsigned",
+      "cause": "stuck",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "Eb60b1a5238",
+      "config": "replacement_without_position",
+      "cause": "overlap",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "Ebd2ee0805e",
+      "config": "original",
+      "cause": "normal",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "Ebed1123b45",
+      "config": "replacement_without_position",
+      "cause": "stuck",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "Ec569ce3f87",
+      "config": "replaced_live_old",
+      "cause": "overlap",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "Ec5a8ded024",
+      "config": "replaced_live_old",
+      "cause": "normal",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "Ecee80cebbe",
+      "config": "unsigned",
+      "cause": "overlap",
+      "variant": 1,
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "spare_phase": 1
+    },
+    {
+      "id": "Ed945c6cd44",
+      "config": "original",
+      "cause": "stuck",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "Ee0e96f2250",
+      "config": "replacement_without_position",
+      "cause": "stuck",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    },
+    {
+      "id": "Ef91b683586",
+      "config": "original",
+      "cause": "overlap",
+      "variant": 0,
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "spare_phase": 0
+    }
+  ],
+  "binders": [
+    "static",
+    "kg",
+    "a2m"
+  ],
+  "gpt_replicates": 1,
+  "gnn": "frozen reduced-order weights; no native fitting",
+  "factorial": "3 faults x 2 native input trajectories per fault x 4 public AAS snapshots x 3 binding implementations.",
+  "primary": "Grounded diagnosis and remedy citing supported abstract test IDs under independent physical fixture replay.",
+  "secondary": "Posthoc sensitivity inherited from reduced-order pilot: allow underlying native receipt IDs, and an unsigned installation already disclosed in the brief when no unobserved IDs are cited.",
+  "missing_outcomes": "Only matching captured intervention, target and physical conditions count. Verification referrals have no physical intervention outcome.",
+  "sha256": {
+    "control/gpt_inspection.py": "f1e2ee692428147453fc4d128443e9d79f5d197839b4c6ca92816cf6664197fd",
+    "control/reconfig_aas.py": "d07f6e2ee478cdc2068d8b133728e2922c5f30941ba8462536ac9d08f1f86009",
+    "control/reconfig_benchmark.py": "0102d47e8309e7088cba640fae10bd3b2e91adc1006b27fdc4edefe09f6843b9",
+    "control/reconfig_mcp.py": "74914682dcf01f4c8eb5c5e80caf2c3eda79df1d3dbedfbb8a1ae60a71a88d58",
+    "evidence/reconfiguration/aas/original.json": "f8b314232e49e225ae854930d81a1ecc8129890bdec8896418e88e5914f15d52",
+    "evidence/reconfiguration/aas/replaced_live_old.json": "a0c6f0f02b798b7170a41b50fde70c916b1e7ca4d4ac435ca567cc64b1ef51b0",
+    "evidence/reconfiguration/aas/replacement_without_position.json": "2de70b6dacbd850da8550506c51d52bc4e8c5774799fd628142ae2818ada2ca3",
+    "evidence/reconfiguration/aas/unsigned.json": "b01ee095d2062c20c5bc73caa2844fdc2d6a72e5cce5e7d5e213039a39530784",
+    "evidence/reconfiguration/gnn/graph-readout.pt": "b298746b701b30bebcb5b6da5e4b9448cfc3d85ca84214ec4e9ce2b4a814333c",
+    "evidence/reconfiguration/gnn/protocol.json": "6632d67d4be7801c32924711afafbfc8a04f0955399ce6cfa11eef17cef8ac28",
+    "evidence/reconfiguration/gnn/training.json": "7a1e788b955fd11930f05d1a9de753dbeb387c0809a2bff0e7ced2ab880bc463",
+    "evidence/reconfiguration/physics/normal_benchmark_v1.json": "067a7ab8e09dddd72961bded455ae25576daf88afc581019a61361a347bc215d",
+    "evidence/reconfiguration/physics/normal_original.json": "6c3350d12247ed13ab65940b718bf71e3447389cb85a86f6cde2ad41f6198ce8",
+    "evidence/reconfiguration/physics/overlap.json": "63df693be80e4f9842ca5c835068a92c4ff79e017b62db7c8e346d7f2c4f0850",
+    "evidence/reconfiguration/physics/overlap_benchmark_v1.json": "d6978d9975280d112a6124239b20541ecbd8410f315d60075518869876c8492e",
+    "evidence/reconfiguration/physics/overlap_retime_load.json": "8844b0b815ee3a18c4eb271cea3bd923cb35e87aeba5b34c0e3d0e32647a51fb",
+    "evidence/reconfiguration/physics/overlap_retime_load_benchmark_v1.json": "b31ff198be224a299c26a00597eff1ba4a522df86fd9c3bc48df337522dd4552",
+    "evidence/reconfiguration/physics/overlap_retime_spare.json": "31d8d97eac54cb9c5e6354112c96fe4cb1839bdd0d8a75aaf9a143510fc989f0",
+    "evidence/reconfiguration/physics/overlap_retime_spare_benchmark_v1.json": "6af39d8a8876a5d64633f6060d4d98d5f774c7fab3361be448f37a65edbd7a03",
+    "evidence/reconfiguration/physics/overlap_service_spare.json": "2cd258ab57edc92b99396779935a8c0b37bd1fa26362397f2e686c53fc07464b",
+    "evidence/reconfiguration/physics/overlap_service_spare_benchmark_v1.json": "630d19af1b064910a2740ced5bc1b2ffb95599e6e938af63f696825273a37173",
+    "evidence/reconfiguration/physics/overlap_service_valve.json": "a37c267622e90d551bb96e5655d0b9ba203d254233fc3fc7ac90f790032ce1c4",
+    "evidence/reconfiguration/physics/overlap_service_valve_benchmark_v1.json": "bc61ce37abb1cd17a9bc74b88ebf2ec54569bd68ef744a0af101825b2eaba2dc",
+    "evidence/reconfiguration/physics/stuck.json": "a65982becd44427cfd753790541f616a478f7fcb13119d655d6722c0bd6f01c3",
+    "evidence/reconfiguration/physics/stuck_benchmark_v1.json": "8f9b5e49905cd663c2540736b700d1640bfa150e304ec57cf6eedd3256e8d408",
+    "evidence/reconfiguration/physics/stuck_retime_load.json": "f5cd184f219f70359966d4efaceb48973d719605de9109505060b1413302c5c7",
+    "evidence/reconfiguration/physics/stuck_retime_load_benchmark_v1.json": "d0a103117eabcaa7a2ef1495e00a28a7b94f56c1b49c4a1c58b1faa4b3982adc",
+    "evidence/reconfiguration/physics/stuck_retime_spare.json": "23bc4dd5cf280dcedaa3c6cacaafc37099a0be604042e5f862621350e81726ac",
+    "evidence/reconfiguration/physics/stuck_retime_spare_benchmark_v1.json": "fc98ecdc287ffcf9181fa3b63a6197e709c626accf68c158a3246968649d58f4",
+    "evidence/reconfiguration/physics/stuck_service_spare.json": "6d5bde1a38fed4c101f57204d35c88a9243c50d81fdcdd88cfa2cf6f13ca67f3",
+    "evidence/reconfiguration/physics/stuck_service_spare_benchmark_v1.json": "e65495c27c1440baa376859cb07b4725d337b9bcf953bf06124ceca0aeb44fc9",
+    "evidence/reconfiguration/physics/stuck_service_valve.json": "2998abd36ce96d5ba6ea801de45e175e510a8d6b7fa8289cff7689e44cd6fdb2",
+    "evidence/reconfiguration/physics/stuck_service_valve_benchmark_v1.json": "f894938faaf747ada62f62f2cc157ea29776b908e87cf0b0cb3c0f04614b876a",
+    "process/reconfig_physics.py": "fa8e0177a01285f45b8c5531386396f62f31fd151e417d78a176811c131b0e26",
+    "scene/reconfig_rig.py": "17de6d5a6b46a70ee4928ef5ce015a8cae5e709855170f783d29fbd64cdc087d",
+    "tools/capture_reconfig_physics.py": "d6fb1a31cc0816ee36fc967a3a9977dfb3e940ca063bc324ea2220a95c98c5ee",
+    "tools/reconfig_gnn.py": "fee795d5d5f7df43fa5bbf554b1d8cbeffb1f773eed7852298ab4ffc66695c8a",
+    "tools/reconfig_gpt.py": "a677b0ba28b5e5162fe5b25b214f0f8c0d28bcf3a8840e044d58f97c5aaa4d5d",
+    "tools/reconfig_native_agents.py": "4052bb5e364d8e037443b6fac47192845f57e29f5e5bc25b1cec3020b81cde89",
+    "tools/replay_reconfig_physx.py": "ab9069e3b4a0c7de2274094541fac82178885787f7d968aca37a4033e6e6e51e"
+  }
+}

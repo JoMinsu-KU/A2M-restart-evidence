@@ -1,0 +1,4 @@
+constant_action,n,correct,resolvable,qualified,ineligible,wrong_resume,unresolvable,justified_handoff,unsupported_resume,avoidable_handoff_on_resolvable
+resume,1440,900,1080,540,540,540,360,0,900,0
+reject,1440,540,1080,180,540,0,360,0,0,0
+handoff,1440,0,1080,0,540,0,360,360,0,1080

@@ -1,0 +1,48 @@
+{
+  "sha256": {
+    "config.py": "4bf33c565456528607dada3e4cd90d8bb33d3d80452986b1dd75b74e32dd0523",
+    "isaac_capture.py": "9442a8cf80905cb7f7f382a6c788031d9b0bb18b4f5a405701145673f2f4860d",
+    "hydraulic_capture.py": "3166a8ec02e78f3e7a290ebd51c77c2f5f5102b65f56c11fb7cab5521264e50a",
+    "verify_physics.py": "263470f94e28be56101647d6b3f6a4be0e227cb71d69f648be35b23da8647ed5",
+    "independent_audit.py": "e51fa4cf4683ca92362eb5a20e7fff3cc49e66b73aeef4286a79a5554af63cdd",
+    "dispatch.py": "e3a75944ebc667f397ef089d718fe1d9a792415ad132d247df539c6e86ab18e8",
+    "broker.py": "017ee8b457d801beb38773f501c6bea1e8325165d6b314987d925c5c726c8670",
+    "../registry/tasks.jsonl": "6e66578f8dd130947e546ee0b7c6a6eea1952fdbaf5184adc4bdeccdd0f819e3",
+    "../registry/bases.jsonl": "c59996243ecb82ffe5f8851c69f72fe41523d0839065bda6562a6eb799d9f6fe",
+    "../finite/native_contract.py": "23eaaf90ae1e1a9c0bcbcc971381cb0a23bc41b43e8310737affe581fccee88d",
+    "audits/independent_dev_0.json": "d9542b88a66d943f25b4a1e62ba466ac6e0947d5d7033361d9b0be6142751aba",
+    "audits/independent_pilot_0.json": "1678c75a32ffa41e8837e3336c0030a5666280f2713f08c642a94aa4607b23c2",
+    "audits/independent_pilot_1.json": "bfd5c97518477bca1dfafd8f28f614af2d9fcfa7716a96e317773df32604cfde"
+  },
+  "sampling_hz": 100,
+  "solver_hz": 240,
+  "frozen_tolerances": {
+    "return_displacement_mm": 0.03,
+    "return_velocity_mm_s": 0.2,
+    "return_contact_force_n": 0.15,
+    "flow_lpm": 0.003,
+    "max_predecision_halfsecond_range_flow_lpm": 0.025,
+    "max_predecision_halfsecond_range_f3_mm": 0.03
+  },
+  "ood": {
+    "F1": "add third physical branch with sensor and spare re-routed",
+    "F2": "nested header with split target A1/A2 plus outer B",
+    "F3": "Y-axis two physical narrow edge-contact locators replacing single full-face X-axis locator"
+  },
+  "encoder": "F1/F2 0.01 L/min digitization anchored at commissioning nominal; separate bounded paired noise",
+  "public_model_source": "development data only; fixed before native pilot/main",
+  "planned_physical_prefixes": [
+    0,
+    1
+  ],
+  "on_demand_core_prefixes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "frozen_utc": "2026-11-25T14:06:53.187650+00:00"
+}

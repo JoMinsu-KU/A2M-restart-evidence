@@ -1,0 +1,48 @@
+{
+  "schema_release": "IDTA-01001-3-0-1_schemasV3.0.9",
+  "schema_download": "https://raw.githubusercontent.com/admin-shell-io/aas-specs-metamodel/IDTA-01001-3-0-1_schemasV3.0.9/schemas/json/aas.json",
+  "schema_sha256": "eb566d47316c99093805bf03545ca4d5439ec4568c218742b7640e39b1548349",
+  "schema_title": "IDTA-01001-3-0-1 AAS JSON Schema",
+  "validator": "Draft201909Validator",
+  "tasks": 768,
+  "task_counts": {
+    "dev": 192,
+    "pilot": 96,
+    "id": 240,
+    "ood": 240
+  },
+  "distinct_shells": {
+    "15447edc3dcedf0b9fe83c4473425877359ca6eeb6da2dd45ac7b593e2043fcc": {
+      "family": "F1",
+      "count": 192,
+      "structural_errors": []
+    },
+    "97821fd0c043a4535e17484109c67befaf2fe99525435dc06c416cb7c3d561b7": {
+      "family": "F1",
+      "count": 64,
+      "structural_errors": []
+    },
+    "26bde0b60a99c82e66b0f7b23232bb965c44cb45a822096034a93c44caa92ea1": {
+      "family": "F2",
+      "count": 192,
+      "structural_errors": []
+    },
+    "52131e730c9fb837731eb31bcffec940a50000e2f3ab4f3e5b9b2b0f10ec742a": {
+      "family": "F2",
+      "count": 64,
+      "structural_errors": []
+    },
+    "b2e424607e8e20b9bc25fbd8f8b074f158e44afdb6157b2ba378d5afa05c4c4b": {
+      "family": "F3",
+      "count": 192,
+      "structural_errors": []
+    },
+    "96143185d5455099c2cc7247c2af04d4f5b5107c2fc06634e3c72fb90a0ec467": {
+      "family": "F3",
+      "count": 64,
+      "structural_errors": []
+    }
+  },
+  "distinct_json_schema_violations": 0,
+  "scope": "JSON serialization structure for the study's public shells. No claim of installed sensor identity, full AAS service conformance, or expert approval."
+}

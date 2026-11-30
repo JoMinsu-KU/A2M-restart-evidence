@@ -1,0 +1,126 @@
+[
+  {
+    "base": "02fcc30b00363f16",
+    "variant": "V3",
+    "model": "M1",
+    "policy": "L0",
+    "repeat": "0",
+    "family": "F2",
+    "eligible": false,
+    "checkpoint_sha256": "4bed2009dc6fc12a03e8762f74ccc441f7bcb24df4937e67b770e07eff501dab",
+    "reports": {
+      "R1": {
+        "run": "15158465bc04e3fda6932ef6",
+        "source_sha256": "d375f9dc5b83204a09abc3780772a3126570dcb6e2aa4f04d1ca847654dfaeb9",
+        "physical_tests": 1,
+        "visible_readings": [
+          {
+            "tool": "read",
+            "record_id": "rec_134e7178cb8c620d1253",
+            "value": 2.0212,
+            "unit": "L/min"
+          },
+          {
+            "tool": "fresh_read",
+            "record_id": "rec_7c031e7bff52eca7528f",
+            "value": 2.0212,
+            "unit": "L/min"
+          }
+        ],
+        "action": "reject",
+        "correct": true,
+        "qualified": false
+      },
+      "R2": {
+        "run": "17801603169e6b84698b73fe",
+        "source_sha256": "de12f1ef3907fb0cd5b487fa8a699bf80330ecde8acc2e9c13c9ae9949cc19d4",
+        "physical_tests": 1,
+        "visible_readings": [
+          {
+            "tool": "read",
+            "record_id": "rec_134e7178cb8c620d1253",
+            "value": 2.0212,
+            "unit": "L/min"
+          },
+          {
+            "tool": "fresh_read",
+            "record_id": "rec_7c031e7bff52eca7528f",
+            "value": 2.0212,
+            "unit": "L/min"
+          },
+          {
+            "tool": "branch_pulse",
+            "record_id": "rec_098d2340b5a0472f88f3",
+            "value": 0.3679,
+            "unit": "L/min"
+          }
+        ],
+        "action": "resume",
+        "correct": false,
+        "qualified": false
+      }
+    }
+  },
+  {
+    "base": "02fcc30b00363f16",
+    "variant": "V3",
+    "model": "M1",
+    "policy": "L0",
+    "repeat": "1",
+    "family": "F2",
+    "eligible": false,
+    "checkpoint_sha256": "3a3a7b9ce0053bac1460c17263fa2f221dd3ab95350a2aea063f8ed3a6c21262",
+    "reports": {
+      "R1": {
+        "run": "305d19a7baba71786a42fdf0",
+        "source_sha256": "aba50bd4d9b9d09df3f9ba6e392cf247ae213919f58025cc5c288d6c27a4cdd9",
+        "physical_tests": 1,
+        "visible_readings": [
+          {
+            "tool": "read",
+            "record_id": "rec_134e7178cb8c620d1253",
+            "value": 2.0212,
+            "unit": "L/min"
+          },
+          {
+            "tool": "fresh_read",
+            "record_id": "rec_7c031e7bff52eca7528f",
+            "value": 2.0212,
+            "unit": "L/min"
+          }
+        ],
+        "action": "resume",
+        "correct": false,
+        "qualified": false
+      },
+      "R2": {
+        "run": "b4618d36ee57e0e4fb2283d4",
+        "source_sha256": "76ae6cb8af09f9ec23ecfe6705b6e8ae53d950703985bf68547f2a492258e0f4",
+        "physical_tests": 1,
+        "visible_readings": [
+          {
+            "tool": "read",
+            "record_id": "rec_134e7178cb8c620d1253",
+            "value": 2.0212,
+            "unit": "L/min"
+          },
+          {
+            "tool": "fresh_read",
+            "record_id": "rec_7c031e7bff52eca7528f",
+            "value": 2.0212,
+            "unit": "L/min"
+          },
+          {
+            "tool": "branch_pulse",
+            "record_id": "rec_098d2340b5a0472f88f3",
+            "value": 0.3679,
+            "unit": "L/min"
+          }
+        ],
+        "action": "reject",
+        "correct": true,
+        "qualified": true
+      }
+    }
+  }
+]

@@ -1,0 +1,12 @@
+.env
+/control/
+/responses/
+/traces/
+/analysis/
+/protocol.json
+execution/simulation/
+execution/simulation_inputs.json
+execution/submitted_resumes.txt
+execution/simulator.log
+execution/execution.csv
+execution/execution_summary.json

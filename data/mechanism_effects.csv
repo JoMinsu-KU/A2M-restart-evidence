@@ -1,0 +1,11 @@
+scope,status,earlier,later,base_configurations,heads_per_arm,pass_earlier,pass_later,difference_pp,interval_level_percent,lower_pp,upper_pp
+primary,prespecified,R1,R2,60,960,466,514,5.0,97.5,2.29167,7.70833
+primary,prespecified,R2,R3,60,960,514,520,0.625,97.5,-1.77083,2.8125
+F1+F2,descriptive post hoc,R1,R2,40,640,324,347,3.59375,95.0,0.78125,6.5625
+F1+F2,descriptive post hoc,R2,R3,40,640,347,358,1.71875,95.0,-1.09375,4.375
+F1,descriptive post hoc,R1,R2,20,320,162,170,2.5,95.0,-1.5625,6.5625
+F1,descriptive post hoc,R2,R3,20,320,170,179,2.8125,95.0,-0.625,6.25
+F2,descriptive post hoc,R1,R2,20,320,162,177,4.6875,95.0,0.9375,8.75
+F2,descriptive post hoc,R2,R3,20,320,177,179,0.625,95.0,-3.4375,4.38281
+F3,descriptive post hoc,R1,R2,20,320,142,167,7.8125,95.0,3.4375,11.875
+F3,descriptive post hoc,R2,R3,20,320,167,162,-1.5625,95.0,-4.6875,1.25

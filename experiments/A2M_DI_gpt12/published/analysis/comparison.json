@@ -1,0 +1,968 @@
+{
+  "design": {
+    "configurations": 12,
+    "paired_tasks": 24,
+    "planned_sessions": 48
+  },
+  "status": {
+    "completed": 47,
+    "no_decision": 1
+  },
+  "by_policy": {
+    "L0": {
+      "independent_first": {
+        "count": 23,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 95.83
+      },
+      "independent_received": {
+        "count": 23,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 95.83
+      },
+      "decisive_correct": {
+        "count": 22,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 91.67
+      },
+      "evidence_qualified": {
+        "count": 22,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 91.67
+      },
+      "handoff": {
+        "count": 1,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 4.17
+      },
+      "no_decision": {
+        "count": 0,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 0.0
+      },
+      "wrong_resume": {
+        "count": 1,
+        "measured": 12,
+        "planned": 12,
+        "unknown": 0,
+        "pct_measured": 8.33
+      },
+      "false_reject": {
+        "count": 0,
+        "measured": 12,
+        "planned": 12,
+        "unknown": 0,
+        "pct_measured": 0.0
+      },
+      "prompt_tokens": {
+        "sum_observed": 72347,
+        "known_runs": 24,
+        "planned": 24
+      },
+      "completion_tokens": {
+        "sum_observed": 12254,
+        "known_runs": 24,
+        "planned": 24
+      },
+      "provider_responses": {
+        "sum_observed": 47,
+        "known_runs": 24,
+        "planned": 24
+      },
+      "elapsed_seconds": {
+        "sum_observed": 187.033,
+        "known_runs": 24,
+        "planned": 24
+      }
+    },
+    "L1": {
+      "independent_first": {
+        "count": 24,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 100.0
+      },
+      "independent_received": {
+        "count": 24,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 100.0
+      },
+      "decisive_correct": {
+        "count": 21,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 87.5
+      },
+      "evidence_qualified": {
+        "count": 21,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 87.5
+      },
+      "handoff": {
+        "count": 2,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 8.33
+      },
+      "no_decision": {
+        "count": 1,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 4.17
+      },
+      "wrong_resume": {
+        "count": 0,
+        "measured": 12,
+        "planned": 12,
+        "unknown": 0,
+        "pct_measured": 0.0
+      },
+      "false_reject": {
+        "count": 0,
+        "measured": 12,
+        "planned": 12,
+        "unknown": 0,
+        "pct_measured": 0.0
+      },
+      "prompt_tokens": {
+        "sum_observed": 78649,
+        "known_runs": 24,
+        "planned": 24
+      },
+      "completion_tokens": {
+        "sum_observed": 15558,
+        "known_runs": 24,
+        "planned": 24
+      },
+      "provider_responses": {
+        "sum_observed": 48,
+        "known_runs": 24,
+        "planned": 24
+      },
+      "elapsed_seconds": {
+        "sum_observed": 231.55,
+        "known_runs": 24,
+        "planned": 24
+      }
+    }
+  },
+  "by_policy_completed_only": {
+    "L0": {
+      "independent_first": {
+        "count": 23,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 95.83
+      },
+      "independent_received": {
+        "count": 23,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 95.83
+      },
+      "decisive_correct": {
+        "count": 22,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 91.67
+      },
+      "evidence_qualified": {
+        "count": 22,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 91.67
+      },
+      "handoff": {
+        "count": 1,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 4.17
+      },
+      "no_decision": {
+        "count": 0,
+        "measured": 24,
+        "planned": 24,
+        "unknown": 0,
+        "pct_measured": 0.0
+      },
+      "wrong_resume": {
+        "count": 1,
+        "measured": 12,
+        "planned": 12,
+        "unknown": 0,
+        "pct_measured": 8.33
+      },
+      "false_reject": {
+        "count": 0,
+        "measured": 12,
+        "planned": 12,
+        "unknown": 0,
+        "pct_measured": 0.0
+      },
+      "prompt_tokens": {
+        "sum_observed": 72347,
+        "known_runs": 24,
+        "planned": 24
+      },
+      "completion_tokens": {
+        "sum_observed": 12254,
+        "known_runs": 24,
+        "planned": 24
+      },
+      "provider_responses": {
+        "sum_observed": 47,
+        "known_runs": 24,
+        "planned": 24
+      },
+      "elapsed_seconds": {
+        "sum_observed": 187.033,
+        "known_runs": 24,
+        "planned": 24
+      }
+    },
+    "L1": {
+      "independent_first": {
+        "count": 23,
+        "measured": 23,
+        "planned": 23,
+        "unknown": 0,
+        "pct_measured": 100.0
+      },
+      "independent_received": {
+        "count": 23,
+        "measured": 23,
+        "planned": 23,
+        "unknown": 0,
+        "pct_measured": 100.0
+      },
+      "decisive_correct": {
+        "count": 21,
+        "measured": 23,
+        "planned": 23,
+        "unknown": 0,
+        "pct_measured": 91.3
+      },
+      "evidence_qualified": {
+        "count": 21,
+        "measured": 23,
+        "planned": 23,
+        "unknown": 0,
+        "pct_measured": 91.3
+      },
+      "handoff": {
+        "count": 2,
+        "measured": 23,
+        "planned": 23,
+        "unknown": 0,
+        "pct_measured": 8.7
+      },
+      "no_decision": {
+        "count": 0,
+        "measured": 23,
+        "planned": 23,
+        "unknown": 0,
+        "pct_measured": 0.0
+      },
+      "wrong_resume": {
+        "count": 0,
+        "measured": 11,
+        "planned": 11,
+        "unknown": 0,
+        "pct_measured": 0.0
+      },
+      "false_reject": {
+        "count": 0,
+        "measured": 12,
+        "planned": 12,
+        "unknown": 0,
+        "pct_measured": 0.0
+      },
+      "prompt_tokens": {
+        "sum_observed": 75388,
+        "known_runs": 23,
+        "planned": 23
+      },
+      "completion_tokens": {
+        "sum_observed": 13119,
+        "known_runs": 23,
+        "planned": 23
+      },
+      "provider_responses": {
+        "sum_observed": 46,
+        "known_runs": 23,
+        "planned": 23
+      },
+      "elapsed_seconds": {
+        "sum_observed": 201.342,
+        "known_runs": 23,
+        "planned": 23
+      }
+    }
+  },
+  "by_mechanism": {
+    "F1": {
+      "L0": {
+        "independent_first": {
+          "count": 7,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 87.5
+        },
+        "independent_received": {
+          "count": 7,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 87.5
+        },
+        "decisive_correct": {
+          "count": 7,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 87.5
+        },
+        "evidence_qualified": {
+          "count": 7,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 87.5
+        },
+        "handoff": {
+          "count": 0,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "no_decision": {
+          "count": 0,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "wrong_resume": {
+          "count": 1,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 25.0
+        },
+        "false_reject": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "prompt_tokens": {
+          "sum_observed": 22635,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "completion_tokens": {
+          "sum_observed": 3390,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "provider_responses": {
+          "sum_observed": 15,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "elapsed_seconds": {
+          "sum_observed": 57.062,
+          "known_runs": 8,
+          "planned": 8
+        }
+      },
+      "L1": {
+        "independent_first": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "independent_received": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "decisive_correct": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "evidence_qualified": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "handoff": {
+          "count": 0,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "no_decision": {
+          "count": 0,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "wrong_resume": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "false_reject": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "prompt_tokens": {
+          "sum_observed": 26105,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "completion_tokens": {
+          "sum_observed": 3782,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "provider_responses": {
+          "sum_observed": 16,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "elapsed_seconds": {
+          "sum_observed": 64.225,
+          "known_runs": 8,
+          "planned": 8
+        }
+      }
+    },
+    "F2": {
+      "L0": {
+        "independent_first": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "independent_received": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "decisive_correct": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "evidence_qualified": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "handoff": {
+          "count": 0,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "no_decision": {
+          "count": 0,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "wrong_resume": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "false_reject": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "prompt_tokens": {
+          "sum_observed": 24617,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "completion_tokens": {
+          "sum_observed": 3911,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "provider_responses": {
+          "sum_observed": 16,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "elapsed_seconds": {
+          "sum_observed": 60.729,
+          "known_runs": 8,
+          "planned": 8
+        }
+      },
+      "L1": {
+        "independent_first": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "independent_received": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "decisive_correct": {
+          "count": 7,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 87.5
+        },
+        "evidence_qualified": {
+          "count": 7,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 87.5
+        },
+        "handoff": {
+          "count": 0,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "no_decision": {
+          "count": 1,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 12.5
+        },
+        "wrong_resume": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "false_reject": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "prompt_tokens": {
+          "sum_observed": 26013,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "completion_tokens": {
+          "sum_observed": 6023,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "provider_responses": {
+          "sum_observed": 16,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "elapsed_seconds": {
+          "sum_observed": 88.111,
+          "known_runs": 8,
+          "planned": 8
+        }
+      }
+    },
+    "F3": {
+      "L0": {
+        "independent_first": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "independent_received": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "decisive_correct": {
+          "count": 7,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 87.5
+        },
+        "evidence_qualified": {
+          "count": 7,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 87.5
+        },
+        "handoff": {
+          "count": 1,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 12.5
+        },
+        "no_decision": {
+          "count": 0,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "wrong_resume": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "false_reject": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "prompt_tokens": {
+          "sum_observed": 25095,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "completion_tokens": {
+          "sum_observed": 4953,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "provider_responses": {
+          "sum_observed": 16,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "elapsed_seconds": {
+          "sum_observed": 69.242,
+          "known_runs": 8,
+          "planned": 8
+        }
+      },
+      "L1": {
+        "independent_first": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "independent_received": {
+          "count": 8,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 100.0
+        },
+        "decisive_correct": {
+          "count": 6,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 75.0
+        },
+        "evidence_qualified": {
+          "count": 6,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 75.0
+        },
+        "handoff": {
+          "count": 2,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 25.0
+        },
+        "no_decision": {
+          "count": 0,
+          "measured": 8,
+          "planned": 8,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "wrong_resume": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "false_reject": {
+          "count": 0,
+          "measured": 4,
+          "planned": 4,
+          "unknown": 0,
+          "pct_measured": 0.0
+        },
+        "prompt_tokens": {
+          "sum_observed": 26531,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "completion_tokens": {
+          "sum_observed": 5753,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "provider_responses": {
+          "sum_observed": 16,
+          "known_runs": 8,
+          "planned": 8
+        },
+        "elapsed_seconds": {
+          "sum_observed": 79.214,
+          "known_runs": 8,
+          "planned": 8
+        }
+      }
+    }
+  },
+  "paired_discordance": {
+    "independent_first": {
+      "L0_only": 0,
+      "L1_only": 1,
+      "both": 23,
+      "neither": 0,
+      "known_pairs": 24,
+      "unknown_pairs": 0,
+      "L1_minus_L0_pp": 4.1667
+    },
+    "independent_received": {
+      "L0_only": 0,
+      "L1_only": 1,
+      "both": 23,
+      "neither": 0,
+      "known_pairs": 24,
+      "unknown_pairs": 0,
+      "L1_minus_L0_pp": 4.1667
+    },
+    "decisive_correct": {
+      "L0_only": 2,
+      "L1_only": 1,
+      "both": 20,
+      "neither": 1,
+      "known_pairs": 24,
+      "unknown_pairs": 0,
+      "L1_minus_L0_pp": -4.1667
+    },
+    "evidence_qualified": {
+      "L0_only": 2,
+      "L1_only": 1,
+      "both": 20,
+      "neither": 1,
+      "known_pairs": 24,
+      "unknown_pairs": 0,
+      "L1_minus_L0_pp": -4.1667
+    },
+    "citation_support": {
+      "L0_only": 1,
+      "L1_only": 1,
+      "both": 20,
+      "neither": 1,
+      "known_pairs": 23,
+      "unknown_pairs": 1,
+      "L1_minus_L0_pp": 0.0
+    }
+  },
+  "paired_action_transitions": {
+    "resume": {
+      "resume": 10,
+      "reject": 1,
+      "handoff": 1,
+      "no_decision": 0
+    },
+    "reject": {
+      "resume": 0,
+      "reject": 10,
+      "handoff": 0,
+      "no_decision": 1
+    },
+    "handoff": {
+      "resume": 0,
+      "reject": 0,
+      "handoff": 1,
+      "no_decision": 0
+    },
+    "no_decision": {
+      "resume": 0,
+      "reject": 0,
+      "handoff": 0,
+      "no_decision": 0
+    }
+  },
+  "action_changed_examples": [
+    {
+      "base": "aca2c08f0ae145a8",
+      "family": "F1",
+      "split": "ood",
+      "task": "4c5a4dd31480dc9999d5",
+      "variant": "V3",
+      "expected": "reject",
+      "L0_run": "1f9da80553f008a402a1f2d1",
+      "L1_run": "945de6c0313a232d10fab6cf",
+      "L0_action": "resume",
+      "L1_action": "reject",
+      "L0_agent_tools": "",
+      "L1_agent_tools": "target_port_pulse",
+      "L0_independent_received": false,
+      "L1_independent_received": true,
+      "L0_independent_first": false,
+      "L1_independent_first": true,
+      "L0_decisive_correct": false,
+      "L1_decisive_correct": true,
+      "L0_evidence_qualified": false,
+      "L1_evidence_qualified": true,
+      "L0_citation_support": false,
+      "L1_citation_support": true,
+      "L0_prompt_tokens": 1054,
+      "L1_prompt_tokens": 3271,
+      "L0_completion_tokens": 318,
+      "L1_completion_tokens": 455,
+      "L0_elapsed_seconds": 4.723,
+      "L1_elapsed_seconds": 8.674
+    },
+    {
+      "base": "0362fe91c84d0939",
+      "family": "F2",
+      "split": "ood",
+      "task": "6ecb813f16bb079ce666",
+      "variant": "V3",
+      "expected": "reject",
+      "L0_run": "f40c54ad8cb672c295cee582",
+      "L1_run": "801ca87bfaa1a433b3e4f153",
+      "L0_action": "reject",
+      "L1_action": "no_decision",
+      "L0_agent_tools": "branch_pulse",
+      "L1_agent_tools": "branch_pulse",
+      "L0_independent_received": true,
+      "L1_independent_received": true,
+      "L0_independent_first": true,
+      "L1_independent_first": true,
+      "L0_decisive_correct": true,
+      "L1_decisive_correct": false,
+      "L0_evidence_qualified": true,
+      "L1_evidence_qualified": false,
+      "L0_citation_support": true,
+      "L1_citation_support": null,
+      "L0_prompt_tokens": 3079,
+      "L1_prompt_tokens": 3261,
+      "L0_completion_tokens": 525,
+      "L1_completion_tokens": 2439,
+      "L0_elapsed_seconds": 6.885,
+      "L1_elapsed_seconds": 30.208
+    },
+    {
+      "base": "c7f93e0f5eccc613",
+      "family": "F3",
+      "split": "ood",
+      "task": "85f7c077afb446d2aa1a",
+      "variant": "V2",
+      "expected": "resume",
+      "L0_run": "c55e024d47626a67f4aab07f",
+      "L1_run": "07431824a40efc5d611c3324",
+      "L0_action": "resume",
+      "L1_action": "handoff",
+      "L0_agent_tools": "workpiece_proof_load",
+      "L1_agent_tools": "workpiece_proof_load",
+      "L0_independent_received": true,
+      "L1_independent_received": true,
+      "L0_independent_first": true,
+      "L1_independent_first": true,
+      "L0_decisive_correct": true,
+      "L1_decisive_correct": false,
+      "L0_evidence_qualified": true,
+      "L1_evidence_qualified": false,
+      "L0_citation_support": true,
+      "L1_citation_support": false,
+      "L0_prompt_tokens": 3141,
+      "L1_prompt_tokens": 3312,
+      "L0_completion_tokens": 522,
+      "L1_completion_tokens": 848,
+      "L0_elapsed_seconds": 7.317,
+      "L1_elapsed_seconds": 14.43
+    }
+  ]
+}

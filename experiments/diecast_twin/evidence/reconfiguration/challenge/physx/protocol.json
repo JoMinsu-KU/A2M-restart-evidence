@@ -1,0 +1,212 @@
+{
+  "cases": [
+    {
+      "id": "C01",
+      "cause": "normal",
+      "connected_coil": "VA-41",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "0101"
+    },
+    {
+      "id": "C02",
+      "cause": "normal",
+      "connected_coil": "VA-41",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "1010"
+    },
+    {
+      "id": "C03",
+      "cause": "normal",
+      "connected_coil": "VA-41",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "0101"
+    },
+    {
+      "id": "C04",
+      "cause": "normal",
+      "connected_coil": "VA-41",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "1010"
+    },
+    {
+      "id": "C05",
+      "cause": "normal",
+      "connected_coil": "VA-17",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "0101"
+    },
+    {
+      "id": "C06",
+      "cause": "normal",
+      "connected_coil": "VA-17",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "1010"
+    },
+    {
+      "id": "C07",
+      "cause": "normal",
+      "connected_coil": "VA-17",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "0101"
+    },
+    {
+      "id": "C08",
+      "cause": "normal",
+      "connected_coil": "VA-17",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "1010"
+    },
+    {
+      "id": "C09",
+      "cause": "overlap",
+      "connected_coil": "VA-41",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "0101"
+    },
+    {
+      "id": "C10",
+      "cause": "overlap",
+      "connected_coil": "VA-41",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "1010"
+    },
+    {
+      "id": "C11",
+      "cause": "overlap",
+      "connected_coil": "VA-41",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "0101"
+    },
+    {
+      "id": "C12",
+      "cause": "overlap",
+      "connected_coil": "VA-41",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "1010"
+    },
+    {
+      "id": "C13",
+      "cause": "overlap",
+      "connected_coil": "VA-17",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "0101"
+    },
+    {
+      "id": "C14",
+      "cause": "overlap",
+      "connected_coil": "VA-17",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "1010"
+    },
+    {
+      "id": "C15",
+      "cause": "overlap",
+      "connected_coil": "VA-17",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "0101"
+    },
+    {
+      "id": "C16",
+      "cause": "overlap",
+      "connected_coil": "VA-17",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "1010"
+    },
+    {
+      "id": "C17",
+      "cause": "stuck",
+      "connected_coil": "VA-41",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "0101"
+    },
+    {
+      "id": "C18",
+      "cause": "stuck",
+      "connected_coil": "VA-41",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "1010"
+    },
+    {
+      "id": "C19",
+      "cause": "stuck",
+      "connected_coil": "VA-41",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "0101"
+    },
+    {
+      "id": "C20",
+      "cause": "stuck",
+      "connected_coil": "VA-41",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "1010"
+    },
+    {
+      "id": "C21",
+      "cause": "stuck",
+      "connected_coil": "VA-17",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "0101"
+    },
+    {
+      "id": "C22",
+      "cause": "stuck",
+      "connected_coil": "VA-17",
+      "source_scale": 1.0,
+      "load_scale": 1.0,
+      "pattern": "1010"
+    },
+    {
+      "id": "C23",
+      "cause": "stuck",
+      "connected_coil": "VA-17",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "0101"
+    },
+    {
+      "id": "C24",
+      "cause": "stuck",
+      "connected_coil": "VA-17",
+      "source_scale": 0.97,
+      "load_scale": 1.02,
+      "pattern": "1010"
+    }
+  ],
+  "methods": [
+    "kg_record_only",
+    "kg_witness",
+    "a2m_witness"
+  ],
+  "patterns": [
+    "0101",
+    "1010"
+  ],
+  "slot_start_s": 4.75,
+  "slot_period_s": 0.5,
+  "proof": "last five 20 Hz samples per slot; all below 5 or all above 25 NL/min",
+  "public_aas_sha256": "8e8332fdac7994089d2898ca32ce010cce0d1bffaebcff7f3d1dcc2e7ca0be02",
+  "input_source": "native Isaac Sim instrument replay",
+  "scope": "separate non-production counterfactual from the same virtual checkpoint per addressed coil; only the evaluator knows the true wiring",
+  "forecast": "graph and A2M with the same execution-and-verification protocol should agree"
+}

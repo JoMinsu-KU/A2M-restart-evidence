@@ -1,0 +1,56 @@
+{
+  "material": {
+    "name": "ADC12 analogue with constant density and a linear enthalpy mushy zone",
+    "density_kg_m3": 2700,
+    "cp_j_kg_k": 932.6136,
+    "latent_j_kg": 388693.6,
+    "solidus_c": 515,
+    "liquidus_c": 580,
+    "source": "Kamal et al., Design and Thermal Analysis Simulation of Gravity Die Casting on Aluminium Alloy (ADC12), Table 1. Specific heat and latent heat converted from 0.2229 cal/(g K) and 92.90 cal/g using 4.184 J/cal. The alloy table's nominal density is 2700 kg/m3. For the installed shot the geometry manifest's 2680 kg/m3 immutable-density assumption is used throughout, to match the PhysX casting mass.",
+    "url": "https://jamt.utem.edu.my/jamt/article/download/4286/3393"
+  },
+  "geometry": {
+    "source": "../assets/casting/shot.json",
+    "designed_shot_bore_m": 0.06,
+    "front_travel_to_runner_m": 0.08,
+    "residual_biscuit_length_m": 0.012,
+    "default_runner_volume_m3": 0.000032,
+    "default_runner_projected_area_m2": 0.0012,
+    "default_gate_area_m2": 0.00006,
+    "scope": "Full-scale watertight housing and reconstructed, paired feed geometry supply volumes and projected area. The installed feed reconstruction includes the biscuit. Its volume is separated into the residual sleeve mass once. Listed runner/gate defaults apply only when a supplied geometry leaves them unresolved. Two symmetric cavities share the same fill fraction; individual gate-imbalance effects are unresolved."
+  },
+  "mechanical": {
+    "max_gap_for_filling_m": 0.00035,
+    "min_gap_for_eject_m": 0.18,
+    "pack_stroke_m": 0.002,
+    "pack_pressure_pa": 36000000,
+    "filling_base_pressure_pa": 1500000,
+    "gate_loss_coefficient": 1.8,
+    "target_gate_velocity_m_s": 32.0,
+    "clamp_factor": 1.15,
+    "gate_freeze_fraction": 0.90,
+    "flow_path_freeze_fraction": 0.95,
+    "max_eject_pressure_pa": 500000,
+    "source": "Peak metal pressure times projected area gives the separating force. Pressure, fill loss, gate-freeze fraction, margin, and stroke are chosen simulation settings; no pressure-transducer calibration.",
+    "url": "https://cwmdiecast.com/wp-content/uploads/2020/06/Die-Casting-Prod-Design-NADCA-min.pdf"
+  },
+  "thermal": {
+    "pour_c": 680,
+    "initial_die_c": 180,
+    "die_effective_heat_capacity_j_k": 14800,
+    "metal_die_htc_w_m2_k": 3400,
+    "contact_area_over_projected_area": 3.0,
+    "eject_temperature_limit_c": 475,
+    "eject_solid_fraction": 0.985,
+    "integration_step_s": 0.005,
+    "reference_flow_lpm": 2.0,
+    "reference_inlet_c": 69.7,
+    "reference_outlet_c": 70.5,
+    "reference_tip_c": 171.1,
+    "water_cp_j_kg_k": 4180,
+    "water_density_kg_m3": 978,
+    "coolant_ua_flow_exponent": 0.65,
+    "source": "Bohacek et al. 2023, Table 1 Exp. 2: flow 120 L/h, water inlet 69.7 C, return 70.5 C, probe #1 171.1 C. Derive a one-branch effective NTU from those values. That local probe stands in for the single lumped die node. HTC on the metal side, area multiplier, die capacity, exponent, pour temperature and ejection limits are declared simulation assumptions. No HTC-field or shop-floor validation.",
+    "url": "https://doi.org/10.3390/jmmp7060212"
+  }
+}

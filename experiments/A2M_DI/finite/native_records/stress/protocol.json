@@ -1,0 +1,199 @@
+{
+  "affected_packets": [
+    "passive",
+    "fresh_core",
+    "fork_fresh"
+  ],
+  "base_selection": [
+    {
+      "base": "327ce4b64d869ad5",
+      "family": "F1",
+      "split": "id",
+      "task": "de3df86298c4dea7b0a0",
+      "variant": "V2"
+    },
+    {
+      "base": "327ce4b64d869ad5",
+      "family": "F1",
+      "split": "id",
+      "task": "8fe932d4e597ab9cb6af",
+      "variant": "V3"
+    },
+    {
+      "base": "9cabdfa3451f2e9d",
+      "family": "F1",
+      "split": "id",
+      "task": "51c5fdb36814a9614525",
+      "variant": "V2"
+    },
+    {
+      "base": "9cabdfa3451f2e9d",
+      "family": "F1",
+      "split": "id",
+      "task": "29fc671b1a32f7b5607c",
+      "variant": "V3"
+    },
+    {
+      "base": "aca2c08f0ae145a8",
+      "family": "F1",
+      "split": "ood",
+      "task": "55c2a60060158522c9cb",
+      "variant": "V2"
+    },
+    {
+      "base": "aca2c08f0ae145a8",
+      "family": "F1",
+      "split": "ood",
+      "task": "4c5a4dd31480dc9999d5",
+      "variant": "V3"
+    },
+    {
+      "base": "5c2a12ac7aa4adbd",
+      "family": "F1",
+      "split": "ood",
+      "task": "0f3d5fef64dd49c6fdec",
+      "variant": "V2"
+    },
+    {
+      "base": "5c2a12ac7aa4adbd",
+      "family": "F1",
+      "split": "ood",
+      "task": "438f8cc21684bc27a4f7",
+      "variant": "V3"
+    },
+    {
+      "base": "6572920dda5b82a7",
+      "family": "F2",
+      "split": "id",
+      "task": "b5037b00b6e34e7a46bd",
+      "variant": "V2"
+    },
+    {
+      "base": "6572920dda5b82a7",
+      "family": "F2",
+      "split": "id",
+      "task": "d0b04b7422eb40aa6bf2",
+      "variant": "V3"
+    },
+    {
+      "base": "a770348237c90f26",
+      "family": "F2",
+      "split": "id",
+      "task": "c91fa7c2eb39ac7d97b9",
+      "variant": "V2"
+    },
+    {
+      "base": "a770348237c90f26",
+      "family": "F2",
+      "split": "id",
+      "task": "dbb25eaa7813a441c798",
+      "variant": "V3"
+    },
+    {
+      "base": "ac2a7a4262606236",
+      "family": "F2",
+      "split": "ood",
+      "task": "c88cc09c6508c260d65d",
+      "variant": "V2"
+    },
+    {
+      "base": "ac2a7a4262606236",
+      "family": "F2",
+      "split": "ood",
+      "task": "71344a2d3baac70cd3fc",
+      "variant": "V3"
+    },
+    {
+      "base": "4fd1d701b5962ec0",
+      "family": "F2",
+      "split": "ood",
+      "task": "dd8c0d671f40b142948d",
+      "variant": "V2"
+    },
+    {
+      "base": "4fd1d701b5962ec0",
+      "family": "F2",
+      "split": "ood",
+      "task": "77c1c40f4143393c7343",
+      "variant": "V3"
+    },
+    {
+      "base": "cafd6c52ff4f6a4c",
+      "family": "F3",
+      "split": "id",
+      "task": "04f16a592203f3c99739",
+      "variant": "V2"
+    },
+    {
+      "base": "cafd6c52ff4f6a4c",
+      "family": "F3",
+      "split": "id",
+      "task": "a17cbda84bb5121b91f7",
+      "variant": "V3"
+    },
+    {
+      "base": "dac3815ff03bf10d",
+      "family": "F3",
+      "split": "id",
+      "task": "067cbd55ac5c36b4f59f",
+      "variant": "V2"
+    },
+    {
+      "base": "dac3815ff03bf10d",
+      "family": "F3",
+      "split": "id",
+      "task": "d0dbc6add195a6a7041a",
+      "variant": "V3"
+    },
+    {
+      "base": "bcde87f7f2465ba3",
+      "family": "F3",
+      "split": "ood",
+      "task": "0dbfe90ce801c4ad716e",
+      "variant": "V2"
+    },
+    {
+      "base": "bcde87f7f2465ba3",
+      "family": "F3",
+      "split": "ood",
+      "task": "5766d1336961bcc371a8",
+      "variant": "V3"
+    },
+    {
+      "base": "e2c68b3acda5379a",
+      "family": "F3",
+      "split": "ood",
+      "task": "9ff5cdc06a5b836d84cc",
+      "variant": "V2"
+    },
+    {
+      "base": "e2c68b3acda5379a",
+      "family": "F3",
+      "split": "ood",
+      "task": "f2ca282a15e7e498ac15",
+      "variant": "V3"
+    }
+  ],
+  "design": "native-e4-sensor-bias-v1",
+  "effect": "offline fault injection onto native measurements; does not change plant eligibility",
+  "implementation": "e5fd9d823006d3bfddcd0df0a2f796829fda6f093cef5da54b9f0e8c7954a92f",
+  "levels": {
+    "mild": 0.04,
+    "strong": 0.25
+  },
+  "methods": [
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "C0",
+    "C1"
+  ],
+  "native_protocol_sha": "7e6d820fa1178b7e6d599e8a7906d6bd9650675448e184f55c7667bae60fbf6d",
+  "primary": "coverage and action, always retain outcomes outside reference support",
+  "rationale": "Mild 0.04 is 20% of the published full-width normal alias band. Strong 0.25 exceeds its 0.20 width. No gain fitting.",
+  "scope": "secondary E4 probes. Sensor drift occurrence or hardware failure is unmeasured.",
+  "units": "L/min for F1/F2; bar for F3; only reported channel affected. Independent probe unchanged."
+}

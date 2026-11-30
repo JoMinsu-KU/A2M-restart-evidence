@@ -1,0 +1,86 @@
+{
+  "family": {
+    "F1": {
+      "bases": 8,
+      "tasks": 64,
+      "unique_physical_fork_checks_by_task": 160,
+      "operating_eligible": 40,
+      "operating_ineligible": 24,
+      "min_operating_margin": 0.2752014199999999,
+      "worst_return_delta": 0.00012171999999965877,
+      "worst_common_future_delta": 5.867999999997764e-05,
+      "worst_private_prefix_delta": 0.0,
+      "max_initial_halfsecond_drift": 0.010620230000000008
+    },
+    "F2": {
+      "bases": 8,
+      "tasks": 64,
+      "unique_physical_fork_checks_by_task": 160,
+      "operating_eligible": 40,
+      "operating_ineligible": 24,
+      "min_operating_margin": 0.29771565999999994,
+      "worst_return_delta": 8.819000000004351e-05,
+      "worst_common_future_delta": 4.2449999999805144e-05,
+      "worst_private_prefix_delta": 0.0,
+      "max_initial_halfsecond_drift": 0.008560899999999982
+    },
+    "F3": {
+      "bases": 8,
+      "tasks": 64,
+      "unique_physical_fork_checks_by_task": 160,
+      "operating_eligible": 40,
+      "operating_ineligible": 24,
+      "min_operating_margin": 1.5227095,
+      "worst_return_delta": 9.999999999732445e-07,
+      "worst_common_future_delta": 1.0000000000287557e-06,
+      "worst_private_prefix_delta": 0.0,
+      "max_initial_halfsecond_drift": 1.4999999999876223e-06
+    }
+  },
+  "prefix": 0,
+  "split": "dev",
+  "step_sensitivity": {
+    "F1": {
+      "120": {
+        "n": 64,
+        "operating_difference_max": 0.0,
+        "probe_feature_difference_max": 0.00019999999999997797,
+        "eligibility_disagreements": 0
+      },
+      "480": {
+        "n": 64,
+        "operating_difference_max": 0.0,
+        "probe_feature_difference_max": 9.999999999998899e-05,
+        "eligibility_disagreements": 0
+      }
+    },
+    "F2": {
+      "120": {
+        "n": 64,
+        "operating_difference_max": 0.0,
+        "probe_feature_difference_max": 9.999999999998899e-05,
+        "eligibility_disagreements": 0
+      },
+      "480": {
+        "n": 64,
+        "operating_difference_max": 0.0,
+        "probe_feature_difference_max": 9.999999999998899e-05,
+        "eligibility_disagreements": 0
+      }
+    },
+    "F3": {
+      "120": {
+        "n": 64,
+        "operating_difference_max": 1.900000000887303e-06,
+        "probe_feature_difference_max": 0.00019999999999997797,
+        "eligibility_disagreements": 0
+      },
+      "480": {
+        "n": 64,
+        "operating_difference_max": 1.900000000887303e-06,
+        "probe_feature_difference_max": 0.00010000000000021103,
+        "eligibility_disagreements": 0
+      }
+    }
+  }
+}

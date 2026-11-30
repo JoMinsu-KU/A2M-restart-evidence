@@ -1,0 +1,58 @@
+{
+  "release_function": "Retrospective command index; each digest points to the actual earlier freeze. This file did not preregister new conditions.",
+  "study_id": "A2M-DI-20261125",
+  "seed": 20261125,
+  "physical_plc_allowed": false,
+  "allowed_external_api_fee_usd": 0,
+  "runtime": "Isaac Sim 4.5.0, PhysX 240 Hz and two lumped-flow plants; llama.cpp b12722",
+  "split_counts": {
+    "dev": 24,
+    "pilot": 12,
+    "id": 30,
+    "ood": 30
+  },
+  "variants_per_base": 8,
+  "max_model_turns": 12,
+  "max_logical_tool_calls": 20,
+  "max_physical_probes": 8,
+  "max_output_tokens_per_call": 256,
+  "context_tokens_per_slot": 8192,
+  "analysis": {
+    "two_primary_contrasts": [
+      "R2 minus R1 changed-path DCR",
+      "R3 minus R2 changed-path DCR"
+    ],
+    "configuration_clusters": 60,
+    "bootstrap_draws": 10000,
+    "percentiles": [
+      1.25,
+      98.75
+    ],
+    "practical_reference_pp": 10
+  },
+  "one_gpu_hours_cap": 36,
+  "extra_disk_gib_cap": 100,
+  "frozen_sources": {
+    "registry/bases.jsonl": "c59996243ecb82ffe5f8851c69f72fe41523d0839065bda6562a6eb799d9f6fe",
+    "registry/tasks.jsonl": "6e66578f8dd130947e546ee0b7c6a6eea1952fdbaf5184adc4bdeccdd0f819e3",
+    "registry/planned.jsonl": "fcfc8c75f88ca2868ba5106f722bce302e6a27117dc577f8878ff83ac1dbcbbd",
+    "registry/judges.jsonl": "9a84c9675382fcd29489100cee6a279ba7cad71878ec7c75e14ef43de027e0bb",
+    "finite/native_records/protocol.json": "7e6d820fa1178b7e6d599e8a7906d6bd9650675448e184f55c7667bae60fbf6d",
+    "protocols/main.json": "5c637ebfa7fdbd3a2e8fb8dcb1aa61b4f7547c38350af3f72259bb528530a951",
+    "protocols/main_rescue.json": "4c4159a336134a1ca599ae20153aff640d4248bcc493a27f38e26a0373040434",
+    "protocols/main_admission.json": "56a2796d0eb180e05ad199609dd9a0899f577caf7c4c2a496f45c9179aae6bfa",
+    "protocols/runtime_environment.json": "3d1f4ceb32fbfdb8765f791473355348e92adb0c65c9be5951c2418d080bebcf"
+  },
+  "artifacts": {
+    "public_observations": "physics/observations",
+    "private_reference": "physics/private",
+    "independent_outcomes": "physics/dispatch",
+    "raw_decisions": "live",
+    "api_requests_and_responses": "responses",
+    "primary": "analysis/main_rescue/primary.json",
+    "timing_and_cost": "analysis/main/overall.csv",
+    "bench_judge": "data/aob/main",
+    "figures": "paper/figures",
+    "release": "analysis/release"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "design_id": "EOL-external-v1",
+  "master_seed": 20261125,
+  "split_unit": "source acquisition (all three sensor/PLC channels and every time window)",
+  "target_calendar": "two latest unique recorded acquisition dates in version 2",
+  "exclusion": "all previously published Bridge target and distractor acquisitions, in every role",
+  "selection": "SHA256 of master seed, namespace and acquisition ID, ascending; first 32 eligible",
+  "eligibility": "target has two other PLC phases with valid paired sensor windows and one distinct earlier-day historical acquisition not previously assigned to another target; choose with stable seeded hash orders",
+  "negative_sources": "earlier than both holdout dates; one old acquisition reserved exclusively per base",
+  "window": "first qualifying 350-ms time span for each nonzero phase, 35-ms guard on both sides, 30 or more samples of both channels, maximum adjacent gap 25 ms",
+  "derived_tasks": ["matching record competes with an alternate phase","alternate phases","older acquisition, matching phase","source unavailable"],
+  "primary_use": "external provenance/phase/time replay only, separate from F1--F3",
+  "benchmark": "two policies x two independently selected models x one replicate per derived task; no lower-level repetitions count as new acquisitions",
+  "offline_checks": ["enumerate all candidate observations", "use the first available candidate only"],
+  "independent_outcome_rule": "requested target and correct PLC phase and exact unmodified acquisition interval; unavailable/deviating records require a new check",
+  "disallowed": ["creating synthetic fresh measurements","guessing future interventions","reusing old acquisition IDs","treating provenance acceptance as production restart"]
+}

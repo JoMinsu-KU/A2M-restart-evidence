@@ -1,0 +1,30 @@
+{
+  "scope": "post hoc positive control designed after autonomous E6 showed zero retrievals; excluded from its 512 observations",
+  "analysis_before_this_control": "measure ability to use already-supplied authentic observations while preserving E6 model, screen, budget, decoding and terminal options",
+  "n": 8,
+  "clusters": [
+    "ad8bf20f35e2f09018a5",
+    "2c446c6ac41442f5b186",
+    "a01017ac6a441812624e",
+    "83c11d0b6f8dc503e7f8",
+    "2960e4a61cbe18939cee",
+    "64788a8a51a2b37b3885",
+    "e28b31800b6b394af445",
+    "69398972760de112476d"
+  ],
+  "tasks": 32,
+  "models": [
+    "qwen",
+    "granite"
+  ],
+  "policies": [
+    "L0",
+    "L1"
+  ],
+  "rollouts": 128,
+  "treatment": "research harness, not agent, reads all candidate records in their original presentation order; retain same per-policy serialization and shared original prompt",
+  "expected_exposure": "no unread records after externally delivered returns; only standard terminal actions remain",
+  "interpretation": "paired difference from the frozen initial decisions on these same tasks; one intervention bundles exogenous information and removal of optional future reads",
+  "frozen_main_sha256": "59e56b5a33426eb0d5cbbdadff9a686608faa2ef6cf9d1ca6645011750a09a2f",
+  "script_sha256": "f57b7cfe98a94342639d298b948905d562ea2f047d53a1f5abca61f6e42f575e"
+}

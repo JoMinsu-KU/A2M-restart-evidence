@@ -1,0 +1,60 @@
+{
+  "budgets": {
+    "external_usd": 0,
+    "logical": 20,
+    "model_turns": 12,
+    "per_call_output_tokens": 256,
+    "physical": 8
+  },
+  "control": "fixed mild versus strong; no policy-specific input rewriting",
+  "design": "E4 sensor bias on independently acquired main-split native records",
+  "endpoints": [
+    "counterfactual correct action",
+    "initial, available and selected-evidence model coverage",
+    "unsupported decisive action",
+    "conditional QDR on resolvable cases, reported with denominator",
+    "validated simulator command when receipt available"
+  ],
+  "hashes": {
+    "finite/native_contract.py": "23eaaf90ae1e1a9c0bcbcc971381cb0a23bc41b43e8310737affe581fccee88d",
+    "finite/native_records/stress/protocol.json": "80100b44bb4ad33b3534915392f40eb3ffc7beb2cff7a79df2218af08de19215",
+    "finite/native_score.py": "03b031d0d67113f1f6f1852526c98abb4aca05a6fc3e024a7b4aa9cd0ef32790",
+    "finite/native_stress.py": "e5fd9d823006d3bfddcd0df0a2f796829fda6f093cef5da54b9f0e8c7954a92f",
+    "finite/stress/run.py": "0e6805be661e32197700fae0b3d8efb9dd070596747939658777d389c0351406",
+    "finite/stress/score.py": "266142dec0797a92690ebf43936a5b168f190c96b21591bc32692e22af4224c8",
+    "protocols/main_admission.json": "56a2796d0eb180e05ad199609dd9a0899f577caf7c4c2a496f45c9179aae6bfa",
+    "tools/local_models.py": "815b812f1492071dc4415a96d6e267adff962cfdf41bfd9740f843d9daa60d82",
+    "tools/measurements.py": "2cf933a479300a134e02d10e08d70f189826523b10ee14378d84ee374a40de04",
+    "tools/model_run.py": "2ca21525f37fab68a291df9079f208e52fd66116b8a78e1c4fcdc5628914ddd0",
+    "tools/provider.py": "ae296be9657093ac628f2d624e9895a9730140a174087f8c6e7adb9abfd36568"
+  },
+  "jobs": 192,
+  "model_snapshots": {
+    "granite": [
+      "ibm-granite/granite-3.3-2b-instruct-GGUF",
+      "7cdf86ccd1f1bb3491c9b7017b033f2e51367397",
+      "granite-3.3-2b-instruct-Q4_K_M.gguf",
+      "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852"
+    ],
+    "qwen": [
+      "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+    ]
+  },
+  "paired_seed": "same base/variant/model/repeat/turn seed as main, independent fresh inference in each stress arm",
+  "prompt_revision": "di-agent-3",
+  "repeat": 0,
+  "schedule": "42e8ffc986a599e9ad9e85c7248af1c0efeaaf63f60ac1e1cef8d763b19df931",
+  "slots": {
+    "M0": [
+      "qwen",
+      18321
+    ],
+    "M1": [
+      "granite",
+      18322
+    ]
+  }
+}

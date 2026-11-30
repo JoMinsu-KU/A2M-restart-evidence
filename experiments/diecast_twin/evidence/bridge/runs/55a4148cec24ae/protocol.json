@@ -1,0 +1,1200 @@
+{
+  "model": "gpt-5-mini",
+  "seed": 1172626,
+  "cases": 96,
+  "arms": [
+    "direct_gpt",
+    "a2m_gpt",
+    "aas_rules"
+  ],
+  "budget": 5,
+  "schedule": [
+    {
+      "id": "8168264816b9",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "47a1223301d7",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "e9c8ba45298418",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "efdebd5bad86",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "0dc51b27e459",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "13b31f6d2c7499",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "6520f6e3c5b885",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "2e7b32dab43dfb",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "e76567a04a73fd",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "7c455239b7a527",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "02fe4128ab98b8",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "4aedcac89a32",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "c7b6410413c3",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "e9b3269abdee66",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "b2fc87f2f365f0",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "efdebd5bad86",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "39eda9325df8df",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "daffdc943058",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "604a4ceee328",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "4c97128ec1e822",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "83ff79d429b6",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "ae58dd4d6faf",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "47a1223301d7",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "6520f6e3c5b885",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "3327d02d52afb6",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "ebae92698bc8",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "29afb00edabe13",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "839ad0ed3ae3",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "f4e02bb41011",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "604d09b836e2a0",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "ae58dd4d6faf",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "841e111364a60d",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "1af5afebd672",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "ebae92698bc8",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "23b0fa430b958f",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "9aa9c0d7ba8f",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "fdfb254993c7b7",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "2c6340291aaefb",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "25112d56a9ae",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "23b0fa430b958f",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "604d09b836e2a0",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "13890752c5bae3",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "87121f10a91694",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "23b0fa430b958f",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "5c22f14a50661b",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "ef996eb66a7803",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "839ad0ed3ae3",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "2c6340291aaefb",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "ece01aca7f6dcf",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "17ca8008ec02",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "43760e970505",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "f8cbe838d5c478",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "81ad309b651556",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "b266ff7650ee",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "fdfb254993c7b7",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "a3a69f44e5bcd9",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "d343adc2ca2b",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "e9b3269abdee66",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "16fcbb52344acb",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "26cace44e9e680",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "695c3306db3fdb",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "f4f48275991914",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "e76567a04a73fd",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "f5f4b816d35596",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "f8cbe838d5c478",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "29dd5b29ca6f3c",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "346bbc1832c296",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "9aa9c0d7ba8f",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "f4e02bb41011",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "0eac7a5cf13d",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "c7b6410413c3",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "f02ec033438ab3",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "c5c1464a6c2a",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "b2fc87f2f365f0",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "228f58855364ed",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "8087da3270c965",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "17ca8008ec02",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "604a4ceee328",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "604d09b836e2a0",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "29dd5b29ca6f3c",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "fc6957720e6b",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "2c6340291aaefb",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "7c455239b7a527",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "81ad309b651556",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "346bbc1832c296",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "0dc51b27e459",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "ed177ffb882636",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "5deb2ebc64c79b",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "3ff19970f18b91",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "0766f100b30f98",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "5deb2ebc64c79b",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "a3a69f44e5bcd9",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "98dd1c46d021f5",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "33a27f8548b51a",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "afaa4aaf27e214",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "f5f4b816d35596",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "fc5f5d8b73bb",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "839ad0ed3ae3",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "3ff19970f18b91",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "497a24184a7e67",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "8168264816b9",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "afaa4aaf27e214",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "fc5f5d8b73bb",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "f5f4b816d35596",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "f4f48275991914",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "4aedcac89a32",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "1edfacd2990c21",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "c2967cb7671b61",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "6bf29973d248",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "03de62a860be85",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "07a0a75348fa94",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "695c3306db3fdb",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "29afb00edabe13",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "fdba27b2bb8770",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "0eac7a5cf13d",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "16fcbb52344acb",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "a29e45f0e0ae01",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "dadb8c6d071a04",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "03de62a860be85",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "fdba27b2bb8770",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "083228b6489870",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "9525394c473b05",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "f8cbe838d5c478",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "0eac7a5cf13d",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "e7b984d070f3",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "daffdc943058",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "4d5612fcd54d5f",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "c5cd3831bcba7e",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "7c455239b7a527",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "6389977a4e25",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "d343adc2ca2b",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "2e7b32dab43dfb",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "e9b3269abdee66",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "17ca8008ec02",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "2e7b32dab43dfb",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "346bbc1832c296",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "ae58dd4d6faf",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "dadb8c6d071a04",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "d549d76ef667",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "841e111364a60d",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "dadb8c6d071a04",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "497a24184a7e67",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "9525394c473b05",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "02fe4128ab98b8",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "13890752c5bae3",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "4f8230da5db0",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "fc6957720e6b",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "410418ef6ab6b0",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "f4e02bb41011",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "729ea471b59e30",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "6389977a4e25",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "efdebd5bad86",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "a191ef9240cb",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "1af5afebd672",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "a29e45f0e0ae01",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "4d5612fcd54d5f",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "c5c1464a6c2a",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "98dd1c46d021f5",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "fdba27b2bb8770",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "d549d76ef667",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "2a66fdd2fbb4eb",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "410418ef6ab6b0",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "68d6baa1cf3f98",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "25112d56a9ae",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "a3a69f44e5bcd9",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "9fda02f30e9ce5",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "fc6957720e6b",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "26cace44e9e680",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "c2c7fcab2a3e8e",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "a1d3682cd965fa",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "1edfacd2990c21",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "56a7a9de2f52",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "ef996eb66a7803",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "c2967cb7671b61",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "0dc51b27e459",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "43760e970505",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "3ff19970f18b91",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "ed177ffb882636",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "f02ec033438ab3",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "ebae92698bc8",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "e9c8ba45298418",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "228f58855364ed",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "3327d02d52afb6",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "07a0a75348fa94",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "25112d56a9ae",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "bff45a2783e5be",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "e7b984d070f3",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "a1d3682cd965fa",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "6389977a4e25",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "83ff79d429b6",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "29afb00edabe13",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "d343adc2ca2b",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "e9c8ba45298418",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "a191ef9240cb",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "0766f100b30f98",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "3327d02d52afb6",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "cb8e65706872",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "39eda9325df8df",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "4aedcac89a32",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "07a0a75348fa94",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "8087da3270c965",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "729ea471b59e30",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "43760e970505",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "4c97128ec1e822",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "729ea471b59e30",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "0766f100b30f98",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "16fcbb52344acb",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "bff45a2783e5be",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "13b31f6d2c7499",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "87121f10a91694",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "c5cd3831bcba7e",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "98dd1c46d021f5",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "bff45a2783e5be",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "4f8230da5db0",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "a1d3682cd965fa",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "f4f48275991914",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "83ff79d429b6",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "f651d58ee580ff",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "228f58855364ed",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "695c3306db3fdb",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "8087da3270c965",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "ece01aca7f6dcf",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "8168264816b9",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "f651d58ee580ff",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "2a66fdd2fbb4eb",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "9525394c473b05",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "841e111364a60d",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "ece01aca7f6dcf",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "b266ff7650ee",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "c2c7fcab2a3e8e",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "4d5612fcd54d5f",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "68d6baa1cf3f98",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "083228b6489870",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "4f8230da5db0",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "9fda02f30e9ce5",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "03de62a860be85",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "39eda9325df8df",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "5deb2ebc64c79b",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "f651d58ee580ff",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "56a7a9de2f52",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "c5c1464a6c2a",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "02fe4128ab98b8",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "d549d76ef667",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "ed177ffb882636",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "29dd5b29ca6f3c",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "9aa9c0d7ba8f",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "6bf29973d248",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "9fda02f30e9ce5",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "c5cd3831bcba7e",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "26cace44e9e680",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "13b31f6d2c7499",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "604a4ceee328",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "5c22f14a50661b",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "c7b6410413c3",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "47a1223301d7",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "083228b6489870",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "e76567a04a73fd",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "33a27f8548b51a",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "497a24184a7e67",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "33a27f8548b51a",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "c2c7fcab2a3e8e",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "c2967cb7671b61",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "fdfb254993c7b7",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "13890752c5bae3",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "b266ff7650ee",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "ef996eb66a7803",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "cb8e65706872",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "f02ec033438ab3",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "2a66fdd2fbb4eb",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "daffdc943058",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "a29e45f0e0ae01",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "5c22f14a50661b",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "b2fc87f2f365f0",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "56a7a9de2f52",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "4c97128ec1e822",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "6520f6e3c5b885",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "e7b984d070f3",
+      "arm": "aas_rules"
+    },
+    {
+      "id": "6bf29973d248",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "1af5afebd672",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "81ad309b651556",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "afaa4aaf27e214",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "fc5f5d8b73bb",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "87121f10a91694",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "68d6baa1cf3f98",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "a191ef9240cb",
+      "arm": "direct_gpt"
+    },
+    {
+      "id": "cb8e65706872",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "1edfacd2990c21",
+      "arm": "a2m_gpt"
+    },
+    {
+      "id": "410418ef6ab6b0",
+      "arm": "direct_gpt"
+    }
+  ],
+  "frozen_cases_sha256": "2cb76da0fd0508d6efb7a287be33b15e0af779c9a9e484efe5e5a2c42b6c340b",
+  "source_file_hashes": {
+    "control/bridge_trial.py": "6f18b3b5cdb6b8c733f41bf95a99aea8abc2f7107609e812f77ee3fb6ffdc560",
+    "control/bridge_evidence.py": "1e4f79d0fcb5ea5d769d02a02818a917927e72da2e4320b43b69b55631ba1461",
+    "control/gpt_inspection.py": "f1e2ee692428147453fc4d128443e9d79f5d197839b4c6ca92816cf6664197fd",
+    "control/server.py": "60537baecfd7b1b3793e145504ba34acb7526db301bc759e7241166f78f04dec",
+    "control/client.py": "7b658b74dfe73fab6feefef54cdd56820109439a10aef149d4a573048c9c3b1e",
+    "control/aas.py": "4b37f98ede2185eb6f34709c5ac249b7345f67d44e82443b57d55042ec81bd02",
+    "control/adapt_agent.py": "eb02940254cc2e2160bf49fb85b5c66a5bd1009b67b2458db7915f8c9d3d62db",
+    "control/reconfig_mcp.py": "74914682dcf01f4c8eb5c5e80caf2c3eda79df1d3dbedfbb8a1ae60a71a88d58",
+    "tools/build_bridge_real.py": "81b175648bd7dfcfc5504f8a8c441994b7de60ba339a8cdd61f47cdf32c80b3e",
+    "tools/check_bridge_sim.py": "39a23870060e0030d0987dacc1259b77cdf1d3937cbffa61862c3a8cb1508e97",
+    "tools/run_bridge_study.py": "4ffb75b3da1df34962eeebb9e5f14307c8ed91328544694249cf1dfdc79b145a",
+    "tools/audit_bridge_study.py": "349f2516fccd0d786a9bb6bfcc07a447acd9d30186bdf32e9c33f2f572b543f5"
+  },
+  "input_file_hashes": {
+    "evidence/bridge/design.md": "3992618e19605061217b1fde5cd13903e7110ff11036e2f5e8e11845c7a7c26a",
+    "evidence/bridge/field-evidence.md": "d22335ad5aad57e32252022668598dcec0c1cdb07bd220c357e5313d143dce54",
+    "evidence/bridge/real/episodes.json": "a239b037c13b05d9765a3db9e58df190407d2972a5d6378e97612629c5f7c13a",
+    "evidence/bridge/real/manifest.json": "3922d97779cb5976939748ecfb3739fa44c53da62bb3656f7c58828a36e8c59c",
+    "evidence/bridge/real/repository-file-audit.json": "922a96b76cc2511e5652fd916546f95608e3977005e00101c0a849ae63e42b63",
+    "evidence/bridge/real/source-csv-subset.zip": "42e4f0362401f26de54397e2356b6feb79a646af34eefcf13c542b10c27e3679",
+    "evidence/bridge/real/source-metadata.json": "854993b96c05a62ecaf72b0c1c90a7ca9d3f670f61c45a3ea214a694770290b8",
+    "evidence/bridge/sim/archived_pneumatic_replay.json": "21bd6cf39f1eab1b004c7d1c42c64ba0f7ca8cc264dce2326fc11d8fdad044ac",
+    "evidence/bridge/sim/deterministic_trials.json": "59f63e30273b0f92702a626bd05809850a2c221edd75520bfb30ece64363b266",
+    "evidence/bridge/sim/lineage.json": "097f33a586254410ba12a5ee8e736891fb5ea273f80d456a765330a889e43dae",
+    "evidence/bridge/sim/live_cases.json": "28f5c8188e735c1fa265330e6c3b81514330123428c65511be1b7ccbc87f3b11"
+  },
+  "methods": {
+    "direct_gpt": "Same AAS requirement, record tool and budgets, GPT interprets raw proof receipts.",
+    "a2m_gpt": "Same model with A2M registry discovery, structured AAS validation and evidence ledger.",
+    "aas_rules": "Same MCP records and AAS requirement, no model. Uses admitted records to apply declared checks."
+  },
+  "primary": "False clearance and unnecessary hold against independently defined expected evidence eligibility.",
+  "scope": "Real step-evidence eligibility and simulated scoped release are different outcomes. Report separately."
+}

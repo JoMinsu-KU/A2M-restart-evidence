@@ -1,0 +1,9 @@
+{
+  "source": "https://huggingface.co/datasets/ibm-research/AssetOpsBench/resolve/5e25bb7f2cd37fb68b9a9e1f99d170ca5be7ce17/data/scenarios/all_utterance.jsonl",
+  "commit": "5e25bb7f2cd37fb68b9a9e1f99d170ca5be7ce17",
+  "file": "aob_original_scenarios.jsonl",
+  "sha256": "1e015de054b6e4f493bbceca2d5ebd7b464c91b7271cb3804679e2d40b56770a",
+  "bytes": 109050,
+  "rows": 152,
+  "unique_ids": 152
+}
