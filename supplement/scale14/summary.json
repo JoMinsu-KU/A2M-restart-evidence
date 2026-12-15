@@ -1,0 +1,240 @@
+{
+  "configurations": 60,
+  "schedules": 480,
+  "valid_responses": 1440,
+  "responses": 1440,
+  "reset_histories": 0,
+  "started_utc": "2026-12-15T10:21:17.748914+00:00",
+  "last_request_utc": "2026-12-15T10:58:28.787137+00:00",
+  "max_total_tokens": 3005,
+  "all": {
+    "core": {
+      "correct": 112,
+      "V2": {
+        "n": 240,
+        "resume": 112,
+        "handoff": 128
+      },
+      "V3": {
+        "n": 240,
+        "handoff": 130,
+        "resume": 110
+      }
+    },
+    "R1": {
+      "correct": 164,
+      "V2": {
+        "n": 240,
+        "resume": 164,
+        "handoff": 75,
+        "reject": 1
+      },
+      "V3": {
+        "n": 240,
+        "resume": 167,
+        "handoff": 73
+      }
+    },
+    "R2": {
+      "correct": 424,
+      "V2": {
+        "n": 240,
+        "resume": 214,
+        "reject": 26
+      },
+      "V3": {
+        "n": 240,
+        "reject": 210,
+        "resume": 30
+      }
+    }
+  },
+  "R2_minus_R1_95pct": {
+    "accuracy": {
+      "effect_pp": 54.16667,
+      "lower_pp": 50.20833,
+      "upper_pp": 58.125
+    },
+    "eligible_restart": {
+      "effect_pp": 20.83333,
+      "lower_pp": 14.16667,
+      "upper_pp": 27.5
+    },
+    "wrong_restart": {
+      "effect_pp": -57.08333,
+      "lower_pp": -64.58333,
+      "upper_pp": -49.16667
+    },
+    "state_gap": {
+      "effect_pp": 77.91667,
+      "lower_pp": 70.41667,
+      "upper_pp": 85.41667
+    }
+  },
+  "new_48_configurations": {
+    "core": {
+      "correct": 85,
+      "V2": {
+        "n": 192,
+        "resume": 85,
+        "handoff": 107
+      },
+      "V3": {
+        "n": 192,
+        "handoff": 107,
+        "resume": 85
+      }
+    },
+    "R1": {
+      "correct": 127,
+      "V2": {
+        "n": 192,
+        "resume": 127,
+        "handoff": 64,
+        "reject": 1
+      },
+      "V3": {
+        "n": 192,
+        "resume": 132,
+        "handoff": 60
+      }
+    },
+    "R2": {
+      "correct": 340,
+      "V2": {
+        "n": 192,
+        "resume": 171,
+        "reject": 21
+      },
+      "V3": {
+        "n": 192,
+        "reject": 169,
+        "resume": 23
+      }
+    }
+  },
+  "original_12_configurations_new_generations": {
+    "core": {
+      "correct": 27,
+      "V2": {
+        "n": 48,
+        "resume": 27,
+        "handoff": 21
+      },
+      "V3": {
+        "n": 48,
+        "handoff": 23,
+        "resume": 25
+      }
+    },
+    "R1": {
+      "correct": 37,
+      "V2": {
+        "n": 48,
+        "resume": 37,
+        "handoff": 11
+      },
+      "V3": {
+        "n": 48,
+        "handoff": 13,
+        "resume": 35
+      }
+    },
+    "R2": {
+      "correct": 84,
+      "V2": {
+        "n": 48,
+        "resume": 43,
+        "reject": 5
+      },
+      "V3": {
+        "n": 48,
+        "reject": 41,
+        "resume": 7
+      }
+    }
+  },
+  "L0": {
+    "core": {
+      "correct": 77,
+      "V2": {
+        "n": 120,
+        "resume": 77,
+        "handoff": 43
+      },
+      "V3": {
+        "n": 120,
+        "resume": 77,
+        "handoff": 43
+      }
+    },
+    "R1": {
+      "correct": 91,
+      "V2": {
+        "n": 120,
+        "resume": 91,
+        "handoff": 29
+      },
+      "V3": {
+        "n": 120,
+        "resume": 99,
+        "handoff": 21
+      }
+    },
+    "R2": {
+      "correct": 211,
+      "V2": {
+        "n": 120,
+        "resume": 109,
+        "reject": 11
+      },
+      "V3": {
+        "n": 120,
+        "reject": 102,
+        "resume": 18
+      }
+    }
+  },
+  "L1": {
+    "core": {
+      "correct": 35,
+      "V2": {
+        "n": 120,
+        "handoff": 85,
+        "resume": 35
+      },
+      "V3": {
+        "n": 120,
+        "handoff": 87,
+        "resume": 33
+      }
+    },
+    "R1": {
+      "correct": 73,
+      "V2": {
+        "n": 120,
+        "handoff": 46,
+        "resume": 73,
+        "reject": 1
+      },
+      "V3": {
+        "n": 120,
+        "resume": 68,
+        "handoff": 52
+      }
+    },
+    "R2": {
+      "correct": 213,
+      "V2": {
+        "n": 120,
+        "resume": 105,
+        "reject": 15
+      },
+      "V3": {
+        "n": 120,
+        "reject": 108,
+        "resume": 12
+      }
+    }
+  }
+}

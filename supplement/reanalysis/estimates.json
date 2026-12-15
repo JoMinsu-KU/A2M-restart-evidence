@@ -1,0 +1,1130 @@
+{
+  "seed": 20261125,
+  "stratified_configuration_draws": 10000,
+  "planned": {
+    "R2_minus_R1_accuracy_pp": {
+      "estimate": 5.0,
+      "confidence": 0.975,
+      "lower": 2.291667,
+      "upper": 7.708333
+    },
+    "R3_minus_R2_accuracy_pp": {
+      "estimate": 0.625,
+      "confidence": 0.975,
+      "lower": -1.770833,
+      "upper": 2.8125
+    }
+  },
+  "exploratory": {
+    "M0": {
+      "initial": {
+        "correct_pct": {
+          "estimate": 47.708333,
+          "confidence": 0.95,
+          "lower": 46.25,
+          "upper": 48.958333
+        },
+        "restart_pct": {
+          "estimate": 95.208333,
+          "confidence": 0.95,
+          "lower": 92.916667,
+          "upper": 97.291667
+        },
+        "eligible_restart_pct": {
+          "estimate": 95.0,
+          "confidence": 0.95,
+          "lower": 92.083333,
+          "upper": 97.5
+        },
+        "wrong_restart_pct": {
+          "estimate": 95.416667,
+          "confidence": 0.95,
+          "lower": 92.5,
+          "upper": 97.916667
+        },
+        "state_gap_pp": {
+          "estimate": -0.416667,
+          "confidence": 0.95,
+          "lower": -3.75,
+          "upper": 2.5
+        },
+        "d_prime": {
+          "estimate": -0.041817,
+          "confidence": 0.95,
+          "lower": -0.391981,
+          "upper": 0.279378
+        },
+        "criterion": {
+          "estimate": -1.665762,
+          "confidence": 0.95,
+          "lower": -1.959964,
+          "upper": -1.470309
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": -0.001485,
+          "confidence": 0.95,
+          "lower": -0.602255,
+          "upper": 0.513367
+        },
+        "criterion_omit_handoffs": {
+          "estimate": -2.623051,
+          "confidence": 0.95,
+          "lower": -2.855846,
+          "upper": -2.300661
+        }
+      },
+      "R0": {
+        "correct_pct": {
+          "estimate": 48.958333,
+          "confidence": 0.95,
+          "lower": 46.041667,
+          "upper": 51.875
+        },
+        "restart_pct": {
+          "estimate": 48.958333,
+          "confidence": 0.95,
+          "lower": 43.333333,
+          "upper": 54.583333
+        },
+        "eligible_restart_pct": {
+          "estimate": 47.916667,
+          "confidence": 0.95,
+          "lower": 41.666667,
+          "upper": 54.166667
+        },
+        "wrong_restart_pct": {
+          "estimate": 50.0,
+          "confidence": 0.95,
+          "lower": 43.333333,
+          "upper": 56.666667
+        },
+        "state_gap_pp": {
+          "estimate": -2.083333,
+          "confidence": 0.95,
+          "lower": -7.916667,
+          "upper": 3.75
+        },
+        "d_prime": {
+          "estimate": -0.052245,
+          "confidence": 0.95,
+          "lower": -0.199984,
+          "upper": 0.094722
+        },
+        "criterion": {
+          "estimate": 0.026123,
+          "confidence": 0.95,
+          "lower": -0.115454,
+          "upper": 0.168045
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": -0.052245,
+          "confidence": 0.95,
+          "lower": -0.199984,
+          "upper": 0.094722
+        },
+        "criterion_omit_handoffs": {
+          "estimate": 0.026123,
+          "confidence": 0.95,
+          "lower": -0.115454,
+          "upper": 0.168045
+        }
+      },
+      "R1": {
+        "correct_pct": {
+          "estimate": 50.625,
+          "confidence": 0.95,
+          "lower": 47.916667,
+          "upper": 53.125
+        },
+        "restart_pct": {
+          "estimate": 37.708333,
+          "confidence": 0.95,
+          "lower": 32.703125,
+          "upper": 42.916667
+        },
+        "eligible_restart_pct": {
+          "estimate": 38.333333,
+          "confidence": 0.95,
+          "lower": 32.083333,
+          "upper": 44.166667
+        },
+        "wrong_restart_pct": {
+          "estimate": 37.083333,
+          "confidence": 0.95,
+          "lower": 31.666667,
+          "upper": 42.5
+        },
+        "state_gap_pp": {
+          "estimate": 1.25,
+          "confidence": 0.95,
+          "lower": -4.166667,
+          "upper": 6.25
+        },
+        "d_prime": {
+          "estimate": 0.032909,
+          "confidence": 0.95,
+          "lower": -0.10958,
+          "upper": 0.163155
+        },
+        "criterion": {
+          "estimate": 0.313192,
+          "confidence": 0.95,
+          "lower": 0.178587,
+          "upper": 0.449361
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.032909,
+          "confidence": 0.95,
+          "lower": -0.10958,
+          "upper": 0.163155
+        },
+        "criterion_omit_handoffs": {
+          "estimate": 0.313192,
+          "confidence": 0.95,
+          "lower": 0.178587,
+          "upper": 0.449361
+        }
+      },
+      "R2": {
+        "correct_pct": {
+          "estimate": 53.125,
+          "confidence": 0.95,
+          "lower": 51.041667,
+          "upper": 55.416667
+        },
+        "restart_pct": {
+          "estimate": 94.791667,
+          "confidence": 0.95,
+          "lower": 92.708333,
+          "upper": 96.666667
+        },
+        "eligible_restart_pct": {
+          "estimate": 97.916667,
+          "confidence": 0.95,
+          "lower": 95.833333,
+          "upper": 99.583333
+        },
+        "wrong_restart_pct": {
+          "estimate": 91.666667,
+          "confidence": 0.95,
+          "lower": 87.5,
+          "upper": 95.0
+        },
+        "state_gap_pp": {
+          "estimate": 6.25,
+          "confidence": 0.95,
+          "lower": 2.083333,
+          "upper": 10.833333
+        },
+        "d_prime": {
+          "estimate": 0.65384,
+          "confidence": 0.95,
+          "lower": 0.206514,
+          "upper": 1.307696
+        },
+        "criterion": {
+          "estimate": -1.709914,
+          "confidence": 0.95,
+          "lower": -2.028766,
+          "upper": -1.532008
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.65384,
+          "confidence": 0.95,
+          "lower": 0.206514,
+          "upper": 1.307696
+        },
+        "criterion_omit_handoffs": {
+          "estimate": -1.709914,
+          "confidence": 0.95,
+          "lower": -2.028766,
+          "upper": -1.532008
+        }
+      },
+      "R3": {
+        "correct_pct": {
+          "estimate": 53.125,
+          "confidence": 0.95,
+          "lower": 51.458333,
+          "upper": 55.0
+        },
+        "restart_pct": {
+          "estimate": 96.458333,
+          "confidence": 0.95,
+          "lower": 94.583333,
+          "upper": 98.125
+        },
+        "eligible_restart_pct": {
+          "estimate": 99.583333,
+          "confidence": 0.95,
+          "lower": 98.75,
+          "upper": 100.0
+        },
+        "wrong_restart_pct": {
+          "estimate": 93.333333,
+          "confidence": 0.95,
+          "lower": 89.583333,
+          "upper": 96.666667
+        },
+        "state_gap_pp": {
+          "estimate": 6.25,
+          "confidence": 0.95,
+          "lower": 2.916667,
+          "upper": 10.0
+        },
+        "d_prime": {
+          "estimate": 1.137171,
+          "confidence": 0.95,
+          "lower": 0.596549,
+          "upper": 1.559596
+        },
+        "criterion": {
+          "estimate": -2.069672,
+          "confidence": 0.95,
+          "lower": -2.298462,
+          "upper": -1.826051
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 1.137171,
+          "confidence": 0.95,
+          "lower": 0.596549,
+          "upper": 1.559596
+        },
+        "criterion_omit_handoffs": {
+          "estimate": -2.069672,
+          "confidence": 0.95,
+          "lower": -2.298462,
+          "upper": -1.826051
+        }
+      },
+      "R2_minus_R1": {
+        "correct_pct": {
+          "estimate": 2.5,
+          "confidence": 0.95,
+          "lower": -0.833333,
+          "upper": 6.041667
+        },
+        "restart_pct": {
+          "estimate": 57.083333,
+          "confidence": 0.95,
+          "lower": 52.083333,
+          "upper": 62.291667
+        },
+        "eligible_restart_pct": {
+          "estimate": 59.583333,
+          "confidence": 0.95,
+          "lower": 53.75,
+          "upper": 65.833333
+        },
+        "wrong_restart_pct": {
+          "estimate": 54.583333,
+          "confidence": 0.95,
+          "lower": 48.333333,
+          "upper": 60.833333
+        },
+        "state_gap_pp": {
+          "estimate": 5.0,
+          "confidence": 0.95,
+          "lower": -1.666667,
+          "upper": 12.083333
+        },
+        "d_prime": {
+          "estimate": 0.620931,
+          "confidence": 0.95,
+          "lower": 0.15578,
+          "upper": 1.279081
+        },
+        "criterion": {
+          "estimate": -2.023107,
+          "confidence": 0.95,
+          "lower": -2.343607,
+          "upper": -1.82443
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.620931,
+          "confidence": 0.95,
+          "lower": 0.15578,
+          "upper": 1.279081
+        },
+        "criterion_omit_handoffs": {
+          "estimate": -2.023107,
+          "confidence": 0.95,
+          "lower": -2.343607,
+          "upper": -1.82443
+        }
+      }
+    },
+    "M1": {
+      "initial": {
+        "correct_pct": {
+          "estimate": 20.625,
+          "confidence": 0.95,
+          "lower": 17.291667,
+          "upper": 24.166667
+        },
+        "restart_pct": {
+          "estimate": 3.125,
+          "confidence": 0.95,
+          "lower": 1.25,
+          "upper": 5.416667
+        },
+        "eligible_restart_pct": {
+          "estimate": 3.75,
+          "confidence": 0.95,
+          "lower": 1.25,
+          "upper": 6.666667
+        },
+        "wrong_restart_pct": {
+          "estimate": 2.5,
+          "confidence": 0.95,
+          "lower": 0.833333,
+          "upper": 4.583333
+        },
+        "state_gap_pp": {
+          "estimate": 1.25,
+          "confidence": 0.95,
+          "lower": -1.25,
+          "upper": 3.75
+        },
+        "d_prime": {
+          "estimate": 0.1795,
+          "confidence": 0.95,
+          "lower": -0.234861,
+          "upper": 0.626959
+        },
+        "criterion": {
+          "estimate": 1.870214,
+          "confidence": 0.95,
+          "lower": 1.609998,
+          "upper": 2.317691
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.187858,
+          "confidence": 0.95,
+          "lower": -0.274043,
+          "upper": 0.695333
+        },
+        "criterion_omit_handoffs": {
+          "estimate": 1.440192,
+          "confidence": 0.95,
+          "lower": 1.137054,
+          "upper": 1.930445
+        }
+      },
+      "R0": {
+        "correct_pct": {
+          "estimate": 47.083333,
+          "confidence": 0.95,
+          "lower": 44.583333,
+          "upper": 49.583333
+        },
+        "restart_pct": {
+          "estimate": 7.708333,
+          "confidence": 0.95,
+          "lower": 5.0,
+          "upper": 10.833333
+        },
+        "eligible_restart_pct": {
+          "estimate": 7.916667,
+          "confidence": 0.95,
+          "lower": 4.166667,
+          "upper": 11.666667
+        },
+        "wrong_restart_pct": {
+          "estimate": 7.5,
+          "confidence": 0.95,
+          "lower": 4.166667,
+          "upper": 11.25
+        },
+        "state_gap_pp": {
+          "estimate": 0.416667,
+          "confidence": 0.95,
+          "lower": -3.75,
+          "upper": 4.583333
+        },
+        "d_prime": {
+          "estimate": 0.028832,
+          "confidence": 0.95,
+          "lower": -0.287368,
+          "upper": 0.332845
+        },
+        "criterion": {
+          "estimate": 1.425115,
+          "confidence": 0.95,
+          "lower": 1.246801,
+          "upper": 1.651768
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.039093,
+          "confidence": 0.95,
+          "lower": -0.273719,
+          "upper": 0.342774
+        },
+        "criterion_omit_handoffs": {
+          "estimate": 1.385525,
+          "confidence": 0.95,
+          "lower": 1.200408,
+          "upper": 1.620025
+        }
+      },
+      "R1": {
+        "correct_pct": {
+          "estimate": 46.458333,
+          "confidence": 0.95,
+          "lower": 43.958333,
+          "upper": 48.958333
+        },
+        "restart_pct": {
+          "estimate": 11.25,
+          "confidence": 0.95,
+          "lower": 7.916667,
+          "upper": 14.791667
+        },
+        "eligible_restart_pct": {
+          "estimate": 8.75,
+          "confidence": 0.95,
+          "lower": 5.0,
+          "upper": 12.5
+        },
+        "wrong_restart_pct": {
+          "estimate": 13.75,
+          "confidence": 0.95,
+          "lower": 9.166667,
+          "upper": 18.333333
+        },
+        "state_gap_pp": {
+          "estimate": -5.0,
+          "confidence": 0.95,
+          "lower": -9.583333,
+          "upper": 0.0
+        },
+        "d_prime": {
+          "estimate": -0.264691,
+          "confidence": 0.95,
+          "lower": -0.516851,
+          "upper": 0.0
+        },
+        "criterion": {
+          "estimate": 1.223966,
+          "confidence": 0.95,
+          "lower": 1.053606,
+          "upper": 1.437292
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": -0.273293,
+          "confidence": 0.95,
+          "lower": -0.529381,
+          "upper": -0.012431
+        },
+        "criterion_omit_handoffs": {
+          "estimate": 1.215056,
+          "confidence": 0.95,
+          "lower": 1.044174,
+          "upper": 1.426817
+        }
+      },
+      "R2": {
+        "correct_pct": {
+          "estimate": 53.958333,
+          "confidence": 0.95,
+          "lower": 50.625,
+          "upper": 57.5
+        },
+        "restart_pct": {
+          "estimate": 38.541667,
+          "confidence": 0.95,
+          "lower": 34.375,
+          "upper": 42.708333
+        },
+        "eligible_restart_pct": {
+          "estimate": 42.916667,
+          "confidence": 0.95,
+          "lower": 37.5,
+          "upper": 48.333333
+        },
+        "wrong_restart_pct": {
+          "estimate": 34.166667,
+          "confidence": 0.95,
+          "lower": 29.166667,
+          "upper": 39.166667
+        },
+        "state_gap_pp": {
+          "estimate": 8.75,
+          "confidence": 0.95,
+          "lower": 2.083333,
+          "upper": 15.833333
+        },
+        "d_prime": {
+          "estimate": 0.229423,
+          "confidence": 0.95,
+          "lower": 0.053859,
+          "upper": 0.413958
+        },
+        "criterion": {
+          "estimate": 0.293207,
+          "confidence": 0.95,
+          "lower": 0.185711,
+          "upper": 0.403708
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.230791,
+          "confidence": 0.95,
+          "lower": 0.050771,
+          "upper": 0.417233
+        },
+        "criterion_omit_handoffs": {
+          "estimate": 0.284714,
+          "confidence": 0.95,
+          "lower": 0.178915,
+          "upper": 0.3951
+        }
+      },
+      "R3": {
+        "correct_pct": {
+          "estimate": 55.208333,
+          "confidence": 0.95,
+          "lower": 51.666667,
+          "upper": 58.541667
+        },
+        "restart_pct": {
+          "estimate": 48.75,
+          "confidence": 0.95,
+          "lower": 44.791667,
+          "upper": 52.708333
+        },
+        "eligible_restart_pct": {
+          "estimate": 54.166667,
+          "confidence": 0.95,
+          "lower": 48.75,
+          "upper": 59.166667
+        },
+        "wrong_restart_pct": {
+          "estimate": 43.333333,
+          "confidence": 0.95,
+          "lower": 38.333333,
+          "upper": 48.333333
+        },
+        "state_gap_pp": {
+          "estimate": 10.833333,
+          "confidence": 0.95,
+          "lower": 4.15625,
+          "upper": 17.083333
+        },
+        "d_prime": {
+          "estimate": 0.272527,
+          "confidence": 0.95,
+          "lower": 0.10426,
+          "upper": 0.432586
+        },
+        "criterion": {
+          "estimate": 0.03163,
+          "confidence": 0.95,
+          "lower": -0.068627,
+          "upper": 0.13294
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.279399,
+          "confidence": 0.95,
+          "lower": 0.105024,
+          "upper": 0.444639
+        },
+        "criterion_omit_handoffs": {
+          "estimate": 0.023587,
+          "confidence": 0.95,
+          "lower": -0.081246,
+          "upper": 0.128372
+        }
+      },
+      "R2_minus_R1": {
+        "correct_pct": {
+          "estimate": 7.5,
+          "confidence": 0.95,
+          "lower": 3.125,
+          "upper": 11.666667
+        },
+        "restart_pct": {
+          "estimate": 27.291667,
+          "confidence": 0.95,
+          "lower": 22.5,
+          "upper": 32.291667
+        },
+        "eligible_restart_pct": {
+          "estimate": 34.166667,
+          "confidence": 0.95,
+          "lower": 27.5,
+          "upper": 41.25
+        },
+        "wrong_restart_pct": {
+          "estimate": 20.416667,
+          "confidence": 0.95,
+          "lower": 14.583333,
+          "upper": 26.25
+        },
+        "state_gap_pp": {
+          "estimate": 13.75,
+          "confidence": 0.95,
+          "lower": 5.833333,
+          "upper": 21.666667
+        },
+        "d_prime": {
+          "estimate": 0.494114,
+          "confidence": 0.95,
+          "lower": 0.193649,
+          "upper": 0.800164
+        },
+        "criterion": {
+          "estimate": -0.930759,
+          "confidence": 0.95,
+          "lower": -1.154896,
+          "upper": -0.746492
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.504084,
+          "confidence": 0.95,
+          "lower": 0.201056,
+          "upper": 0.814803
+        },
+        "criterion_omit_handoffs": {
+          "estimate": -0.930342,
+          "confidence": 0.95,
+          "lower": -1.154105,
+          "upper": -0.747046
+        }
+      }
+    },
+    "pooled": {
+      "initial": {
+        "correct_pct": {
+          "estimate": 34.166667,
+          "confidence": 0.95,
+          "lower": 32.291667,
+          "upper": 36.041667
+        },
+        "restart_pct": {
+          "estimate": 49.166667,
+          "confidence": 0.95,
+          "lower": 47.604167,
+          "upper": 50.833333
+        },
+        "eligible_restart_pct": {
+          "estimate": 49.375,
+          "confidence": 0.95,
+          "lower": 47.291667,
+          "upper": 51.458333
+        },
+        "wrong_restart_pct": {
+          "estimate": 48.958333,
+          "confidence": 0.95,
+          "lower": 47.083333,
+          "upper": 50.833333
+        },
+        "state_gap_pp": {
+          "estimate": 0.416667,
+          "confidence": 0.95,
+          "lower": -1.666667,
+          "upper": 2.5
+        },
+        "d_prime": {
+          "estimate": 0.010447,
+          "confidence": 0.95,
+          "lower": -0.041781,
+          "upper": 0.062677
+        },
+        "criterion": {
+          "estimate": 0.02089,
+          "confidence": 0.95,
+          "lower": -0.020893,
+          "upper": 0.060101
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": -0.007946,
+          "confidence": 0.95,
+          "lower": -0.122039,
+          "upper": 0.102092
+        },
+        "criterion_omit_handoffs": {
+          "estimate": -0.581422,
+          "confidence": 0.95,
+          "lower": -0.672205,
+          "upper": -0.495397
+        }
+      },
+      "R0": {
+        "correct_pct": {
+          "estimate": 48.020833,
+          "confidence": 0.95,
+          "lower": 45.9375,
+          "upper": 50.0
+        },
+        "restart_pct": {
+          "estimate": 28.333333,
+          "confidence": 0.95,
+          "lower": 25.3125,
+          "upper": 31.354167
+        },
+        "eligible_restart_pct": {
+          "estimate": 27.916667,
+          "confidence": 0.95,
+          "lower": 24.583333,
+          "upper": 31.041667
+        },
+        "wrong_restart_pct": {
+          "estimate": 28.75,
+          "confidence": 0.95,
+          "lower": 25.0,
+          "upper": 32.5
+        },
+        "state_gap_pp": {
+          "estimate": -0.833333,
+          "confidence": 0.95,
+          "lower": -4.583333,
+          "upper": 2.708333
+        },
+        "d_prime": {
+          "estimate": -0.024616,
+          "confidence": 0.95,
+          "lower": -0.136542,
+          "upper": 0.082629
+        },
+        "criterion": {
+          "estimate": 0.573011,
+          "confidence": 0.95,
+          "lower": 0.485889,
+          "upper": 0.665285
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": -0.01772,
+          "confidence": 0.95,
+          "lower": -0.128533,
+          "upper": 0.090317
+        },
+        "criterion_omit_handoffs": {
+          "estimate": 0.542561,
+          "confidence": 0.95,
+          "lower": 0.453388,
+          "upper": 0.637552
+        }
+      },
+      "R1": {
+        "correct_pct": {
+          "estimate": 48.541667,
+          "confidence": 0.95,
+          "lower": 46.666667,
+          "upper": 50.416667
+        },
+        "restart_pct": {
+          "estimate": 24.479167,
+          "confidence": 0.95,
+          "lower": 21.145833,
+          "upper": 27.8125
+        },
+        "eligible_restart_pct": {
+          "estimate": 23.541667,
+          "confidence": 0.95,
+          "lower": 19.791667,
+          "upper": 27.083333
+        },
+        "wrong_restart_pct": {
+          "estimate": 25.416667,
+          "confidence": 0.95,
+          "lower": 21.458333,
+          "upper": 29.583333
+        },
+        "state_gap_pp": {
+          "estimate": -1.875,
+          "confidence": 0.95,
+          "lower": -5.625,
+          "upper": 1.666667
+        },
+        "d_prime": {
+          "estimate": -0.059689,
+          "confidence": 0.95,
+          "lower": -0.177067,
+          "upper": 0.054203
+        },
+        "criterion": {
+          "estimate": 0.691279,
+          "confidence": 0.95,
+          "lower": 0.588446,
+          "upper": 0.801792
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": -0.064814,
+          "confidence": 0.95,
+          "lower": -0.182296,
+          "upper": 0.049889
+        },
+        "criterion_omit_handoffs": {
+          "estimate": 0.685519,
+          "confidence": 0.95,
+          "lower": 0.580596,
+          "upper": 0.796844
+        }
+      },
+      "R2": {
+        "correct_pct": {
+          "estimate": 53.541667,
+          "confidence": 0.95,
+          "lower": 51.770833,
+          "upper": 55.416667
+        },
+        "restart_pct": {
+          "estimate": 66.666667,
+          "confidence": 0.95,
+          "lower": 64.270833,
+          "upper": 68.958333
+        },
+        "eligible_restart_pct": {
+          "estimate": 70.416667,
+          "confidence": 0.95,
+          "lower": 67.708333,
+          "upper": 73.125
+        },
+        "wrong_restart_pct": {
+          "estimate": 62.916667,
+          "confidence": 0.95,
+          "lower": 59.791667,
+          "upper": 65.838542
+        },
+        "state_gap_pp": {
+          "estimate": 7.5,
+          "confidence": 0.95,
+          "lower": 3.958333,
+          "upper": 11.25
+        },
+        "d_prime": {
+          "estimate": 0.206775,
+          "confidence": 0.95,
+          "lower": 0.109074,
+          "upper": 0.308821
+        },
+        "criterion": {
+          "estimate": -0.433035,
+          "confidence": 0.95,
+          "lower": -0.49689,
+          "upper": -0.369328
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.208348,
+          "confidence": 0.95,
+          "lower": 0.107584,
+          "upper": 0.313965
+        },
+        "criterion_omit_handoffs": {
+          "estimate": -0.440796,
+          "confidence": 0.95,
+          "lower": -0.504876,
+          "upper": -0.377007
+        }
+      },
+      "R3": {
+        "correct_pct": {
+          "estimate": 54.166667,
+          "confidence": 0.95,
+          "lower": 52.1875,
+          "upper": 56.041667
+        },
+        "restart_pct": {
+          "estimate": 72.604167,
+          "confidence": 0.95,
+          "lower": 70.520833,
+          "upper": 74.6875
+        },
+        "eligible_restart_pct": {
+          "estimate": 76.875,
+          "confidence": 0.95,
+          "lower": 74.166667,
+          "upper": 79.375
+        },
+        "wrong_restart_pct": {
+          "estimate": 68.333333,
+          "confidence": 0.95,
+          "lower": 65.208333,
+          "upper": 71.458333
+        },
+        "state_gap_pp": {
+          "estimate": 8.541667,
+          "confidence": 0.95,
+          "lower": 4.583333,
+          "upper": 12.291667
+        },
+        "d_prime": {
+          "estimate": 0.257696,
+          "confidence": 0.95,
+          "lower": 0.139138,
+          "upper": 0.371305
+        },
+        "criterion": {
+          "estimate": -0.605888,
+          "confidence": 0.95,
+          "lower": -0.67131,
+          "upper": -0.542839
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.264288,
+          "confidence": 0.95,
+          "lower": 0.141062,
+          "upper": 0.382519
+        },
+        "criterion_omit_handoffs": {
+          "estimate": -0.613195,
+          "confidence": 0.95,
+          "lower": -0.682095,
+          "upper": -0.549335
+        }
+      },
+      "R2_minus_R1": {
+        "restart_pct": {
+          "estimate": 42.1875,
+          "confidence": 0.95,
+          "lower": 38.125,
+          "upper": 46.354167
+        },
+        "eligible_restart_pct": {
+          "estimate": 46.875,
+          "confidence": 0.95,
+          "lower": 42.291667,
+          "upper": 51.666667
+        },
+        "wrong_restart_pct": {
+          "estimate": 37.5,
+          "confidence": 0.95,
+          "lower": 32.916667,
+          "upper": 42.083333
+        },
+        "state_gap_pp": {
+          "estimate": 9.375,
+          "confidence": 0.95,
+          "lower": 5.0,
+          "upper": 13.958333
+        },
+        "d_prime": {
+          "estimate": 0.266464,
+          "confidence": 0.95,
+          "lower": 0.133652,
+          "upper": 0.401981
+        },
+        "criterion": {
+          "estimate": -1.124314,
+          "confidence": 0.95,
+          "lower": -1.256136,
+          "upper": -1.003285
+        },
+        "d_prime_omit_handoffs": {
+          "estimate": 0.273161,
+          "confidence": 0.95,
+          "lower": 0.13285,
+          "upper": 0.416248
+        },
+        "criterion_omit_handoffs": {
+          "estimate": -1.126315,
+          "confidence": 0.95,
+          "lower": -1.259361,
+          "upper": -1.004548
+        }
+      }
+    }
+  },
+  "fork_execution": {
+    "R0": {
+      "n": 960,
+      "evidence_qualified": 0,
+      "execution_qualified": 0
+    },
+    "R1": {
+      "n": 960,
+      "evidence_qualified": 0,
+      "execution_qualified": 0
+    },
+    "R2": {
+      "n": 960,
+      "evidence_qualified": 514,
+      "execution_qualified": 514
+    },
+    "R3": {
+      "n": 960,
+      "evidence_qualified": 520,
+      "execution_qualified": 520
+    }
+  },
+  "exploratory_ledger_minus_base": {
+    "M0": {
+      "qualified_pp": {
+        "estimate": -0.277778,
+        "confidence": 0.95,
+        "lower": -0.925926,
+        "upper": 0.37037
+      },
+      "handoff_resolvable_pp": {
+        "estimate": -0.555556,
+        "confidence": 0.95,
+        "lower": -1.851852,
+        "upper": 0.740741
+      },
+      "handoff_unresolved_pp": {
+        "estimate": -12.5,
+        "confidence": 0.95,
+        "lower": -18.333333,
+        "upper": -6.944444
+      },
+      "wrong_restart_pp": {
+        "estimate": 4.259259,
+        "confidence": 0.95,
+        "lower": 1.666667,
+        "upper": 7.037037
+      }
+    },
+    "M1": {
+      "qualified_pp": {
+        "estimate": -8.148148,
+        "confidence": 0.95,
+        "lower": -11.203704,
+        "upper": -5.185185
+      },
+      "handoff_resolvable_pp": {
+        "estimate": 24.259259,
+        "confidence": 0.95,
+        "lower": 20.648148,
+        "upper": 27.87037
+      },
+      "handoff_unresolved_pp": {
+        "estimate": 25.555556,
+        "confidence": 0.95,
+        "lower": 18.611111,
+        "upper": 32.5
+      },
+      "wrong_restart_pp": {
+        "estimate": -5.925926,
+        "confidence": 0.95,
+        "lower": -8.518519,
+        "upper": -3.333333
+      }
+    },
+    "pooled": {
+      "qualified_pp": {
+        "estimate": -4.212963,
+        "confidence": 0.95,
+        "lower": -5.740741,
+        "upper": -2.731481
+      },
+      "handoff_resolvable_pp": {
+        "estimate": 11.851852,
+        "confidence": 0.95,
+        "lower": 10.0,
+        "upper": 13.703704
+      },
+      "handoff_unresolved_pp": {
+        "estimate": 6.527778,
+        "confidence": 0.95,
+        "lower": 2.496528,
+        "upper": 10.694444
+      },
+      "wrong_restart_pp": {
+        "estimate": -0.833333,
+        "confidence": 0.95,
+        "lower": -2.685185,
+        "upper": 1.018519
+      }
+    }
+  }
+}

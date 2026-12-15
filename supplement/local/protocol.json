@@ -1,0 +1,80 @@
+{
+  "frozen_utc": "2026-12-15T10:20:13.180088+00:00",
+  "design": "Post-review diagnostic, original 960 scheduled V2/V3 histories. Within each history compare R1 and R2, then R2 and its twin-value swap. Swap the scalar, full response samples and, for displacement, its baseline together. Preserve record IDs, times, channel, units, applied command, wording, dialogue and response schema. The swap tests response to evidence, not operating correctness. Use two fresh seeds per history, shared across arms.",
+  "estimands": [
+    "P(restart|permissive values) minus P(restart|adverse values) within R2/swap",
+    "P(restart|R2) minus P(restart|R1), overall and by operating eligibility",
+    "action discordance under seed-only, report and swap contrasts"
+  ],
+  "intervals": "Exploratory 95% percentile intervals from 10,000 resamples of whole configurations within the six mechanism-by-split strata. Seed 20261125. Report by model and pooled.",
+  "service": "Pinned llama.cpp Vulkan binary, original four slots, 8192 tokens each and full GPU offload. One queue per slot. Routing slot supplied as server metadata. Order of arms and seeds rotated by hash.",
+  "errors": "Retry transport failures with identical request ID and seed. Retain completed generations, including invalid outputs, without replacement.",
+  "engines": {
+    "M0": {
+      "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+      "binary": "llama-server.exe",
+      "binary_sha256": "093f81a78aead57003426eed3cee60f47c97edd32f8656060e1bee368793a163",
+      "snapshot": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "args": [
+        "--alias",
+        "qwen-di",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "19781",
+        "-np",
+        "4",
+        "-c",
+        "32768",
+        "-ngl",
+        "99",
+        "--no-webui",
+        "--no-warmup",
+        "--metrics",
+        "--jinja",
+        "--threads",
+        "4",
+        "-b",
+        "1024",
+        "-ub",
+        "256"
+      ]
+    },
+    "M1": {
+      "file": "granite-3.3-2b-instruct-Q4_K_M.gguf",
+      "sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+      "binary": "llama-server.exe",
+      "binary_sha256": "093f81a78aead57003426eed3cee60f47c97edd32f8656060e1bee368793a163",
+      "snapshot": "7cdf86ccd1f1bb3491c9b7017b033f2e51367397",
+      "args": [
+        "--alias",
+        "granite-di",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "19782",
+        "-np",
+        "4",
+        "-c",
+        "32768",
+        "-ngl",
+        "99",
+        "--no-webui",
+        "--no-warmup",
+        "--metrics",
+        "--jinja",
+        "--threads",
+        "4",
+        "-b",
+        "1024",
+        "-ub",
+        "256"
+      ]
+    }
+  },
+  "draws": 5760,
+  "seed_domain": "value-control-20261215-v1",
+  "input_sha256": "db5069bfe69d0d138cfa69a1672b00625e3b1c0e466b098689ca3ffcc522b72f",
+  "script_sha256": "8e0e406b47dd19801d08c5cdadc9bf70d2d5f114a8fc838af9c41e6bd1a56bea"
+}

@@ -1,0 +1,14 @@
+{
+  "design": "Post-review exploratory matched reports on the frozen twelve configurations. One independent completion per arm and presentation. R1 = settled installed record, R2 additionally includes the independent result. Each call starts from the exact initial GPT prompt before any assistant or tool answer. Direct terminal elicitation, not a continuation of an autonomous GPT decision.",
+  "comparisons": "By true state, count resume, reject and handoff, then compare arms within task and presentation. Report the two presentation strata. A referral scores zero in strict decision accuracy. Do not infer population performance from the pilot.",
+  "amendment_before_first_completion": "GPT-5 mini and its 2025-08-07 snapshot returned HTTP 404 following retirement on 2026-12-11. GPT-5.4 mini is a distinct exploratory comparator. Do not combine the new results with historical autonomous GPT-5 mini trials.",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "effort": "low",
+  "max_completion_tokens": 2048,
+  "sampling": "provider default, no seed",
+  "calls": 96,
+  "cluster": "base",
+  "inputs_sha256": "673c687219975cae321f245f51f5bc128cafbebf5a25a667686a339d361a4322",
+  "locked_utc": "2026-12-15T10:22:04.998281+00:00",
+  "failure_rule": "Retry transient transport errors only. Preserve refusals, truncated responses and invalid outputs as nondecisions."
+}

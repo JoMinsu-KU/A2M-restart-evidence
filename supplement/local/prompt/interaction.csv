@@ -1,0 +1,10 @@
+model,estimate,n_histories,numerator,pp,lower95,upper95
+M0,original_R2_minus_R1,48,28,58.33333,47.91667,68.75
+M0,edited_R2_minus_R1,48,0,0.0,0.0,0.0
+M0,edited_minus_original_contrast,48,-28,-58.33333,-68.75,-47.91667
+M1,original_R2_minus_R1,48,18,37.5,25.0,50.0
+M1,edited_R2_minus_R1,48,7,14.58333,4.16667,25.0
+M1,edited_minus_original_contrast,48,-11,-22.91667,-35.41667,-10.41667
+pooled,original_R2_minus_R1,96,46,47.91667,37.5,58.33333
+pooled,edited_R2_minus_R1,96,7,7.29167,2.08333,12.5
+pooled,edited_minus_original_contrast,96,-39,-40.625,-51.04167,-30.20833

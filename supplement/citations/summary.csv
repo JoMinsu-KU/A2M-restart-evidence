@@ -1,0 +1,16 @@
+model,outcome,n,cited,not_cited
+M0,wrong_restart,220,213,7
+M0,correct,255,245,10
+M0,wrong_rejection,5,4,1
+M0,handoff,0,0,0
+M0,all,480,462,18
+M1,wrong_restart,82,60,22
+M1,correct,259,174,85
+M1,wrong_rejection,135,93,42
+M1,handoff,4,4,0
+M1,all,480,331,149
+pooled,wrong_restart,302,273,29
+pooled,correct,514,419,95
+pooled,wrong_rejection,140,97,43
+pooled,handoff,4,4,0
+pooled,all,960,793,167

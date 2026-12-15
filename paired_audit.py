@@ -81,7 +81,7 @@ def analyze():
     ineligible = [r for r in records if r["variant"] == "V3"]
     intervals = {"accuracy_R2_minus_R1": contrast_by_configuration(records, accuracy_diff, .975),
                  "accuracy_R3_minus_R2": contrast_by_configuration(records, lambda a: accuracy(a, "R3") - accuracy(a, "R2"), .975),
-                 "wrong_restart_R2_minus_R1": contrast_by_configuration(ineligible, increase, .975),
+                 "wrong_restart_R2_minus_R1": contrast_by_configuration(ineligible, increase, .95),
                  "restart_R2_minus_R1": contrast_by_configuration(records, increase, .95),
                  "eligible_minus_ineligible_restart_R2": contrast_by_configuration(records, state_separation, .95),
                  "eligible_minus_ineligible_restart_R1": contrast_by_configuration(records, lambda a: state_separation(a,"R1"), .95),

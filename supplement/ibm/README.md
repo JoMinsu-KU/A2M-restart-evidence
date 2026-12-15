@@ -1,5 +1,9 @@
 # Sensor-interval audit of the bundled IBM demos
 
+Run 'python -B rescore_reference.py' with Python 3.10+ and Pydantic 2 to score the same procedural answer twice. The first reference is from the original release. The second changes only its end time, using [the proposed patch](https://github.com/ibm-opensource/AssetOpsBench/pull/758) at commit 95c0c3f82d12e778eea4fd39e4898e265f00cf79. On December 15, 2026 the patch was open with [tracking issue 764](https://github.com/ibm-opensource/AssetOpsBench/issues/764). Another contributor proposed the change.
+
+The directory 'pinned_ibm' contains the unchanged IBM 'src/evaluation/models.py' and 'src/evaluation/scorers/static_json.py' at commit 075bd1a, plus the proposed scenario 3 reference and the upstream Apache-2.0 license. The local package initializer supplies only a registry for the standalone scorer. The answer uses the previously recorded detector output. The two scores are in 'rescore_results.json'.
+
 Run `python -B audit_ibm_intervals.py` from this directory. Python 3.10+ and the standard library suffice. The script inventories the numbered demos under `src/couchdb/scenarios_data` at IBM AssetOpsBench commit `075bd1aed039cdc54ae99091cc0b551e42b294a8`, classifies their reference formats, filters observations by asset and named sensor, and recomputes the observed endpoints. `verified_intervals.json` contains the expected result. Supplying `--checkout PATH` also checks the inventory and every included file against the original Git objects, independent of Git checkout line endings.
 
 The numbered demos are scenarios 1, 2 and 3. The first two have scalar count references. Scenario 3 asks for observations of a single named channel throughout its full available history. The default, unnumbered prompt has no reference file. The suite runner accepts an external corpus. Its selectors, later releases and separate Hugging Face task descriptions are outside this file-based census.

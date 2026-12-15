@@ -1,0 +1,21 @@
+{
+  "scorer_commit": "075bd1aed039cdc54ae99091cc0b551e42b294a8",
+  "answer_sha256": "ae11c117847ce9f538d518a38770016dd6ba3a1c1310d13204b0bdaac6747467",
+  "only_changed_field": "end",
+  "results": {
+    "075bd1aed039cdc54ae99091cc0b551e42b294a8": {
+      "end": "2020-06-26T11:14:36",
+      "passed": false,
+      "score": 0.857,
+      "accepted": 6,
+      "total": 7
+    },
+    "95c0c3f82d12e778eea4fd39e4898e265f00cf79": {
+      "end": "2020-06-30T23:45:00",
+      "passed": true,
+      "score": 1.0,
+      "accepted": 7,
+      "total": 7
+    }
+  }
+}

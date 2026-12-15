@@ -1,6 +1,32 @@
-# Separating Decision Correction from Evidence Qualification in Manufacturing Agents
+# Restart Propensity and State Discrimination in Two Small Language Models
 
-This repository contains the experimental source and analysis for a study of manufacturing-agent restart decisions. At each matched checkpoint both continuations underwent the same test. R1 received a fresh reading from the installed channel. R2 also received the independent test result.
+Experiment code and recorded results for AAAI-27 Bridge B2, *From Agent Benchmarks to Deployment Evidence*. The [original release](https://github.com/JoMinsu-KU/A2M-restart-evidence/tree/bd447c03e090a8db7ecc53ec9418c28692fea021) remains available. This revision adds 7,488 model responses and the scripts that reproduce the follow-up analyses.
+
+The restart decisions concern three simulated mechanisms. The [factory measurements](supplement/outcomes/README.md) test record retrieval. The [IBM AssetOpsBench replay](supplement/ibm/README.md) tests the scorer against its reference. Neither public dataset supplies the restart labels.
+
+## Verify all results offline
+
+Use Python 3.12 from the repository root. The first command installs the tested dependencies. The second reads a temporary copy of the recorded data, runs 15 checks and makes no model calls. No API key, GPU, model weights or simulator are needed for verification. See the [replay guide](supplement/README.md) for individual checks and the data sources.
+
+~~~sh
+python -m pip install -r requirements-verification.txt
+python -B verify_all.py
+~~~
+
+## Follow-up experiments
+
+| Experiment | New responses | Code and results |
+| --- | ---: | --- |
+| Qwen 3B and Granite 2B, 960 histories × 3 report conditions × 2 seeds | 5,760 | [Inputs and runner](supplement/local/README.md) · [Contrasts and intervals](supplement/local/effects.csv) · [Actions](supplement/local/actions.csv) |
+| Final-decision wording, 96 matched histories × 2 reports | 192 | [Paired outcomes](supplement/local/prompt/results.csv) · [Interaction by model](supplement/local/prompt/interaction.csv) |
+| Qwen2.5-14B, 480 autonomous sessions and 960 report continuations | 1,440 | [Runner and audit](supplement/scale14/README.md) · [Results](supplement/scale14/summary.json) |
+| GPT-5.4 mini, 48 task and presentation combinations × 2 reports | 96 | [Protocol and replay](supplement/gpt/README.md) · [Actions](supplement/gpt/actions.csv) |
+
+Adding the full measurement record raised the pooled restart rate of the two small models by 41.9 percentage points on fresh seeds. Swapping adverse values for favorable ones within otherwise identical reports raised it by 3.5 points. On twelve configurations, removing two instructions to issue a final decision reduced the disclosure contrast from 47.9 to 7.3 points. The additional model responses reuse the simulated configurations from the original experiment.
+
+Qwen2.5-14B requested no independent tests in 480 autonomous sessions. With the result supplied, its wrong restart requests fell from 167 to 30 of 240 ineligible cases. The [original GPT-5 mini autonomous sessions](supplement/outcomes/gpt12.csv) and the new GPT-5.4 mini report experiment used different models and protocols. Their results are reported separately.
+
+Additional audits cover [the internal design timeline](supplement/schedules/timeline), [decision costs and execution receipts](supplement/reanalysis/README.md), [record citations](supplement/citations/README.md) and [the two-reference IBM comparison](supplement/ibm/rescore_results.json). The original accuracy contrasts use 97.5% intervals. The exploratory intervals use 95% coverage.
 
 ## Review checks for state discrimination
 

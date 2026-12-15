@@ -1,0 +1,36 @@
+{
+  "fixed_utc": "2026-12-15T10:24:24.696567+00:00",
+  "designation": "Exploratory post-review ablation, scheduled separately from the value experiment.",
+  "inputs": "First original replicate, first fresh draw, 12 configurations from the original 14B subset, both states, models, report formats and R1/R2.",
+  "source_sha256": "315771d43ed66e56d86979e492f71611a6f3d26b9d019f1183f80360b10063b1",
+  "bases": [
+    "0362fe91c84d0939",
+    "1638a4018a716860",
+    "24d8cb0f6ad32d21",
+    "3b314c7df46c3b1c",
+    "5c2a12ac7aa4adbd",
+    "6572920dda5b82a7",
+    "a28dfd776f3b8de7",
+    "aca2c08f0ae145a8",
+    "c7f93e0f5eccc613",
+    "cf7d0896c8227a96",
+    "dac3815ff03bf10d",
+    "e86899463e318fea"
+  ],
+  "preserve": "A permitted independent test was applied and removed in every report condition.",
+  "remove": [
+    " The next decision is final.",
+    " Return one final decision now."
+  ],
+  "unchanged": "Full history, intervention notice, numeric data, output schema including handoff, generation seed, runtime, slot and weight hashes.",
+  "estimands": "Handoff incidence, restart incidence, and action discordance, paired by original history, arm and seed. Handoff is always a nominal option. This manipulation addresses wording only, not the transition to a terminal response schema or to the completed test.",
+  "inference": "Descriptive 95% percentile bootstrap, 10,000 resamples of configurations within mechanism and split using seed 20261125.",
+  "schedule_hash": "db04bfcad02c8d385197b7e91f0f4b54f9774373a40618cbec00efc98e105228",
+  "expected_n": 192,
+  "code_sha256": "f0130573e623ba2b93ab94da08d7917f6c72b2ff3ce6501393bc8db17b1b4c1a",
+  "parent_protocol_sha256": "c39d5a98259f8fb09142f3dcc1d5354d3206826480ba6e654ae8208a0cb0b3df",
+  "ports": {
+    "M0": 19783,
+    "M1": 19784
+  }
+}
